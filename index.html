@@ -1,0 +1,1983 @@
+<!doctype html>
+<html class="transparentSkybridgeBackground desktopSkybridge light" lang="en-US" data-theme="light" style="color-scheme: light; --safe-area-inset-top: 0px; --safe-area-inset-bottom: 0px; --safe-area-inset-left: 0px; --safe-area-inset-right: 0px;"><head><style>@layer sandbox-defaults{html,body,#root{margin:0;padding:0}}</style><meta charset="utf8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><style>html, body, #root {
+      margin-top: 0; margin-bottom: 0; padding-top: 0; padding-bottom: 0;
+      
+    }
+html,body,#root{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}html,body{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen,Ubuntu,Cantarell,Helvetica Neue,Arial,sans-serif!important}button,input,textarea,select{font-family:inherit}html{background-color:transparent}html.chatgptOled.dark,html.mobileSkybridge.dark{background-color:#000}@supports (font: -apple-system-body){html.mobileSkybridge{font:-apple-system-body}}html.desktopSkybridge.dark{background-color:#1e1e1e}html.transparentSkybridgeBackground,html.transparentSkybridgeBackground.dark{background-color:transparent}html.androidSkybridge,html.androidSkybridge body,html.androidSkybridge *{-webkit-tap-highlight-color:rgba(255,255,255,0)}html.androidSkybridge *::selection,html.androidSkybridge *::-moz-selection{background:#fff0;color:inherit}</style></head><body class="">
+<title>Shivangi Srivastava Portfolio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Data analyst portfolio of Shivangi Srivastava: Excel, Power BI, SQL and Python projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+<style>
+/* Layout: an analyst's workbook. Cool paper page, navy ink from the CV, and an amber
+   highlighter for the numbers that matter. Each project opens like a workbook with tabs. */
+:root {
+  --paper: #f4f6f9;
+  --surface: #ffffff;
+  --sunken: #edf1f6;
+  --ink: #14223a;
+  --ink-2: #47556d;
+  --ink-3: #66738a;
+  --line: #dbe1ea;
+  --navy: #1f3b64;
+  --link: #1d5fae;
+  --hl: #fbdf8a;
+  --hl-ink: #14223a;
+  --band: rgba(37, 125, 224, 0.08);
+  --s1: #257de0;
+  --s2: #f47230;
+  --s-muted: #b4bdcb;
+  --grid: #e6e9ef;
+  --base: #c2c8d2;
+  --age1: #84b9f3; --age2: #338ced; --age3: #2370cd; --age4: #0f4a96;
+  --good: #0a7a1d;
+  --good-bg: #e3f4e5;
+  --code-bg: #101b2c;
+  --code-ink: #dfe7f3;
+  --code-kw: #8fc1ff;
+  --code-str: #f3c47a;
+  --code-cm: #8592a8;
+  --code-num: #b4e0a6;
+  --shadow: 0 1px 2px rgba(20, 34, 58, 0.06), 0 8px 24px rgba(20, 34, 58, 0.06);
+  --f-display: "Archivo", "Arial Narrow", system-ui, sans-serif;
+  --f-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0d121a; --surface: #141b26; --sunken: #1a2330; --ink: #e5ebf4; --ink-2: #a6b2c4;
+    --ink-3: #8794a8; --line: #263142; --navy: #a7c4f0; --link: #8cbcff; --hl: #6a5113;
+    --hl-ink: #fff3d3; --band: rgba(51, 140, 237, 0.12); --s1: #338ced; --s2: #e76624;
+    --s-muted: #4b5668; --grid: #242d3a; --base: #3d4757;
+    --age1: #6aabf1; --age2: #338ced; --age3: #2370cd; --age4: #1757ac;
+    --good: #5fcf63; --good-bg: #16301b; --code-bg: #0a111c;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.25);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #0d121a; --surface: #141b26; --sunken: #1a2330; --ink: #e5ebf4; --ink-2: #a6b2c4;
+  --ink-3: #8794a8; --line: #263142; --navy: #a7c4f0; --link: #8cbcff; --hl: #6a5113;
+  --hl-ink: #fff3d3; --band: rgba(51, 140, 237, 0.12); --s1: #338ced; --s2: #e76624;
+  --s-muted: #4b5668; --grid: #242d3a; --base: #3d4757;
+  --age1: #6aabf1; --age2: #338ced; --age3: #2370cd; --age4: #1757ac;
+  --good: #5fcf63; --good-bg: #16301b; --code-bg: #0a111c;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.25);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  background: var(--paper); color: var(--ink);
+  font: 400 16px/1.6 var(--f-body);
+  -webkit-font-smoothing: antialiased;
+}
+body::before {
+  content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px);
+  z-index: 10; background: var(--paper);
+}
+a { color: var(--link); text-underline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--s1); outline-offset: 2px; border-radius: 4px; }
+h1, h2, h3 { font-family: var(--f-display); text-wrap: balance; margin: 0; color: var(--ink); }
+p { margin: 0; }
+.wrap {
+  max-width: 1120px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.eyebrow {
+  font: 500 12px/1.3 var(--f-mono); letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--ink-3);
+}
+mark {
+  color: var(--hl-ink); background: linear-gradient(transparent 52%, var(--hl) 52%, var(--hl) 92%, transparent 92%);
+  background-repeat: no-repeat; background-size: 100% 100%; padding: 0 2px;
+}
+.hero mark { animation: sweep 0.9s cubic-bezier(.2,.7,.2,1) 0.35s both; }
+@keyframes sweep { from { background-size: 0% 100%; } to { background-size: 100% 100%; } }
+@media (prefers-reduced-motion: reduce) { .hero mark { animation: none; } }
+
+/* ---------- top bar ---------- */
+.top {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20;
+  background: color-mix(in srgb, var(--paper) 88%, transparent);
+  backdrop-filter: saturate(1.4) blur(10px); -webkit-backdrop-filter: saturate(1.4) blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.top .wrap { display: flex; align-items: center; gap: 20px; height: 58px; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); flex: none; }
+.mono {
+  width: 32px; height: 32px; border-radius: 8px; background: var(--navy); color: var(--paper);
+  display: grid; place-items: center; font: 800 13px/1 var(--f-display); font-stretch: 112%; letter-spacing: 0.02em;
+}
+.brand b { font: 700 15px/1.2 var(--f-display); font-stretch: 105%; }
+.nav { display: flex; gap: 4px; overflow-x: auto; min-width: 0; margin-left: auto; scrollbar-width: none; }
+.nav::-webkit-scrollbar { display: none; }
+.nav a {
+  flex: none; padding: 7px 11px; border-radius: 8px; font-size: 14px; font-weight: 500;
+  color: var(--ink-2); text-decoration: none; white-space: nowrap;
+}
+.nav a:hover { background: var(--sunken); color: var(--ink); }
+.nav a.proj { color: var(--ink); }
+.nav .sep { flex: none; width: 1px; background: var(--line); margin: 8px 4px; }
+@media (max-width: 720px) { .brand b { display: none; } .top .wrap { gap: 10px; } }
+
+/* ---------- hero ---------- */
+.hero { padding-block: 64px 56px; }
+.hero .wrap { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 48px; align-items: center; }
+.hero h1 {
+  font-size: clamp(40px, 6.4vw, 72px); line-height: 0.98; font-weight: 800; font-stretch: 112%;
+  letter-spacing: -0.02em; margin: 14px 0 20px; color: var(--navy);
+}
+.hero .lead { font-size: 19px; line-height: 1.55; color: var(--ink-2); max-width: 34em; }
+.hero .lead strong { color: var(--ink); font-weight: 600; }
+.cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 8px; height: 42px; padding: 0 16px; border-radius: 10px;
+  font: 600 15px/1 var(--f-body); text-decoration: none; cursor: pointer; border: 1px solid var(--line);
+  background: var(--surface); color: var(--ink);
+}
+.btn:hover { border-color: var(--ink-3); }
+.btn.primary { background: var(--navy); border-color: var(--navy); color: var(--paper); }
+.btn.primary:hover { filter: brightness(1.1); }
+.btn svg { width: 16px; height: 16px; flex: none; }
+.facts { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; color: var(--ink-2); }
+.facts span { display: inline-flex; align-items: center; gap: 8px; }
+.facts span::before { content: ""; width: 6px; height: 6px; border-radius: 2px; background: var(--s1); }
+
+.query {
+  background: var(--code-bg); color: var(--code-ink); border-radius: 14px; overflow: hidden;
+  box-shadow: var(--shadow); font: 400 13.5px/1.65 var(--f-mono); min-width: 0;
+}
+.query .bar { display: flex; justify-content: space-between; gap: 12px; padding: 10px 16px; border-bottom: 1px solid rgba(255,255,255,0.08); font-size: 12px; color: var(--code-cm); }
+.query pre { margin: 0; padding: 16px 18px; overflow-x: auto; }
+.query .res { display: grid; gap: 10px; padding: 14px 18px 18px; border-top: 1px solid rgba(255,255,255,0.08); background: rgba(255,255,255,0.03); }
+.query .res .row1 { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; font-family: var(--f-body); }
+.query .res .ok { color: #7fd889; font: 500 12px/1 var(--f-mono); }
+.query .res .big { font: 700 26px/1 var(--f-display); color: #fff; }
+.query .res .note { color: #b9c5d6; font: 400 14px/1.5 var(--f-body); }
+.query .res a { color: #9cc8ff; font: 500 13px/1.4 var(--f-body); }
+@media (max-width: 860px) { .hero .wrap { grid-template-columns: minmax(0, 1fr); gap: 36px; } .hero { padding-block: 40px 40px; } }
+
+/* ---------- sections ---------- */
+section { scroll-margin-top: 70px; }
+.sec { padding-block: 64px; border-top: 1px solid var(--line); }
+.sec-head { display: grid; gap: 8px; margin-bottom: 28px; }
+.sec-head h2 { font-size: clamp(28px, 3.6vw, 38px); font-weight: 800; font-stretch: 108%; letter-spacing: -0.01em; }
+.sec-head p { color: var(--ink-2); max-width: 62ch; }
+
+/* project overview cards */
+.pcards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.pcard { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 16px; box-shadow: var(--shadow); }
+.pcard h3 { font-size: 23px; line-height: 1.2; font-weight: 700; font-stretch: 104%; }
+.pcard p { color: var(--ink-2); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { font: 500 12px/1 var(--f-mono); padding: 6px 9px; border-radius: 6px; background: var(--sunken); color: var(--ink-2); }
+.stats3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; padding: 14px 0; border-block: 1px solid var(--line); }
+.stats3 b { display: block; font: 700 22px/1.15 var(--f-display); color: var(--ink); }
+.stats3 span { font-size: 13px; line-height: 1.35; color: var(--ink-3); display: block; margin-top: 4px; }
+.jump { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
+.jump a { font-size: 14px; font-weight: 500; }
+.jump .btn { height: 38px; font-size: 14px; }
+@media (max-width: 860px) { .pcards { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 420px) { .stats3 b { font-size: 19px; } }
+
+/* ---------- case study ---------- */
+.case { padding-block: 64px; border-top: 1px solid var(--line); }
+.case-head { display: grid; gap: 10px; margin-bottom: 24px; }
+.case-head h2 { font-size: clamp(28px, 3.8vw, 40px); font-weight: 800; font-stretch: 108%; letter-spacing: -0.01em; line-height: 1.08; }
+.brief { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; margin: 18px 0 28px; }
+.brief div { background: var(--surface); padding: 16px 18px; display: grid; gap: 6px; align-content: start; min-width: 0; }
+.brief dt { font: 500 11px/1.3 var(--f-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
+.brief dd { margin: 0; font-size: 14.5px; line-height: 1.5; color: var(--ink-2); }
+.brief dd strong { color: var(--ink); font-weight: 600; }
+@media (max-width: 900px) { .brief { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .brief { grid-template-columns: minmax(0, 1fr); } }
+
+.tabs { display: flex; gap: 2px; border-bottom: 1px solid var(--line); overflow-x: auto; scrollbar-width: none; }
+.tabs::-webkit-scrollbar { display: none; }
+.tab {
+  flex: none; appearance: none; border: 0; background: none; cursor: pointer;
+  font: 600 14.5px/1 var(--f-body); color: var(--ink-3); padding: 12px 14px 13px;
+  border-bottom: 2px solid transparent; margin-bottom: -1px; display: inline-flex; align-items: center; gap: 8px;
+}
+.tab:hover { color: var(--ink); }
+.tab[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--navy); }
+.tab .k { font: 500 11px/1 var(--f-mono); color: var(--ink-3); background: var(--sunken); padding: 3px 5px; border-radius: 4px; }
+.panel { padding-top: 24px; }
+
+.filters { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-bottom: 18px; }
+.filters label, .filters .lbl { font-size: 13px; font-weight: 600; color: var(--ink-2); }
+.seg { display: inline-flex; flex-wrap: wrap; gap: 2px; padding: 3px; background: var(--sunken); border-radius: 10px; }
+.seg button { appearance: none; border: 0; background: none; cursor: pointer; font: 500 13.5px/1 var(--f-body); color: var(--ink-2); padding: 8px 12px; border-radius: 7px; }
+.seg button[aria-pressed="true"] { background: var(--surface); color: var(--ink); box-shadow: 0 1px 2px rgba(20,34,58,.12); font-weight: 600; }
+select { font: 500 14px/1 var(--f-body); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 9px; height: 38px; padding: 0 34px 0 12px; max-width: 100%; }
+.asof { font: 400 12.5px/1.4 var(--f-mono); color: var(--ink-3); margin-left: auto; }
+
+.kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 16px; }
+.kpi { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px; display: grid; gap: 6px; align-content: start; min-width: 0; }
+.kpi .l { font-size: 13px; color: var(--ink-2); font-weight: 500; }
+.kpi .v { font: 700 28px/1.1 var(--f-display); color: var(--ink); }
+.kpi .s { font-size: 12.5px; line-height: 1.4; color: var(--ink-3); }
+.kpi.hot { border-color: color-mix(in srgb, var(--s2) 55%, var(--line)); }
+.kpi.hot .v mark { padding: 0 3px; }
+@media (max-width: 860px) { .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+.grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 12px; }
+.grid2 .wide { grid-column: 1 / -1; }
+@media (max-width: 860px) { .grid2 { grid-template-columns: minmax(0, 1fr); } }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px; min-width: 0; }
+.card h3 { font: 600 15px/1.35 var(--f-body); color: var(--ink); }
+.card .sub { font-size: 13px; color: var(--ink-3); margin-top: 2px; }
+.chart { margin-top: 14px; min-height: 60px; width: 100%; }
+.chart svg { display: block; overflow: visible; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 12.5px; color: var(--ink-2); margin-top: 10px; }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.t-lab { font: 500 12.5px var(--f-body); fill: var(--ink-2); }
+.t-val { font: 600 12.5px var(--f-body); fill: var(--ink); font-variant-numeric: tabular-nums; }
+.t-tick { font: 400 11.5px var(--f-body); fill: var(--ink-3); font-variant-numeric: tabular-nums; }
+.t-note { font: 500 11.5px var(--f-body); fill: var(--ink-2); }
+.g-grid { stroke: var(--grid); stroke-width: 1; }
+.g-base { stroke: var(--base); stroke-width: 1; }
+.g-ref { stroke: var(--ink-3); stroke-width: 1; }
+.mark { cursor: default; outline: none; }
+.mark:focus-visible path, .mark:focus-visible circle { stroke: var(--ink); stroke-width: 2; }
+.mark:hover path { filter: brightness(1.08); }
+details.tv { margin-top: 10px; }
+details.tv summary { cursor: pointer; font-size: 12.5px; color: var(--link); width: max-content; }
+details.tv .tw { margin-top: 8px; }
+
+.tw { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th { text-align: left; font: 600 12px/1.3 var(--f-body); color: var(--ink-3); text-transform: uppercase; letter-spacing: 0.04em; padding: 8px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+td { padding: 9px 10px; border-bottom: 1px solid var(--line); color: var(--ink-2); vertical-align: top; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+td.id { font: 500 12.5px/1.6 var(--f-mono); color: var(--ink); white-space: nowrap; }
+td strong { color: var(--ink); font-weight: 600; }
+tr:last-child td { border-bottom: 0; }
+.pill { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 500; color: var(--ink); white-space: nowrap; }
+.pill i { width: 8px; height: 8px; border-radius: 50%; flex: none; }
+.pass { display: inline-flex; align-items: center; gap: 5px; font: 600 12px/1 var(--f-body); color: var(--good); background: var(--good-bg); padding: 5px 8px; border-radius: 6px; }
+.tbl-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 10px; margin-bottom: 8px; }
+
+/* code viewer */
+.code { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 12px; }
+.files { display: grid; gap: 4px; align-content: start; }
+.files button { appearance: none; text-align: left; border: 1px solid transparent; background: none; cursor: pointer; padding: 9px 11px; border-radius: 9px; font: 500 13px/1.35 var(--f-mono); color: var(--ink-2); }
+.files button:hover { background: var(--sunken); }
+.files button[aria-pressed="true"] { background: var(--surface); border-color: var(--line); color: var(--ink); box-shadow: 0 1px 2px rgba(20,34,58,.08); }
+.files button small { display: block; font: 400 12px/1.35 var(--f-body); color: var(--ink-3); margin-top: 2px; }
+.viewer { background: var(--code-bg); border-radius: 12px; overflow: hidden; min-width: 0; }
+.viewer .bar { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 8px 10px 8px 16px; border-bottom: 1px solid rgba(255,255,255,0.08); font: 500 12px/1 var(--f-mono); color: var(--code-cm); }
+.viewer .bar button { appearance: none; border: 1px solid rgba(255,255,255,0.16); background: transparent; color: var(--code-ink); font: 500 12px/1 var(--f-body); padding: 7px 10px; border-radius: 7px; cursor: pointer; }
+.viewer pre { margin: 0; padding: 16px; overflow: auto; max-height: 520px; font: 400 13px/1.65 var(--f-mono); color: var(--code-ink); tab-size: 4; }
+.c-kw { color: var(--code-kw); } .c-str { color: var(--code-str); } .c-cm { color: var(--code-cm); font-style: italic; } .c-num { color: var(--code-num); }
+@media (max-width: 760px) { .code { grid-template-columns: minmax(0, 1fr); } .files { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); } .files button small { display: none; } }
+
+/* data model */
+.model { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; position: relative; }
+.tbl { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; min-width: 0; }
+.tbl header { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; padding: 10px 14px; background: var(--sunken); border-bottom: 1px solid var(--line); }
+.tbl header b { font: 600 13.5px/1.3 var(--f-mono); color: var(--ink); }
+.tbl header span { font-size: 12px; color: var(--ink-3); white-space: nowrap; }
+.tbl ul { list-style: none; margin: 0; padding: 8px 14px 12px; display: grid; gap: 3px; }
+.tbl li { font: 400 12.5px/1.5 var(--f-mono); color: var(--ink-2); overflow-wrap: anywhere; }
+.tbl li.k { color: var(--ink); font-weight: 500; }
+.tbl li.k::after { content: " key"; font: 500 10.5px var(--f-body); color: var(--ink-3); }
+.tbl li.f::after { content: " link"; font: 500 10.5px var(--f-body); color: var(--ink-3); }
+@media (max-width: 860px) { .model { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 460px) { .model { grid-template-columns: minmax(0, 1fr); } }
+.flow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: 0 0 14px; font: 500 13px/1.4 var(--f-mono); color: var(--ink-2); }
+.flow b { color: var(--ink); background: var(--surface); border: 1px solid var(--line); padding: 4px 9px; border-radius: 7px; font-weight: 500; }
+.note { font-size: 13.5px; color: var(--ink-3); margin-top: 14px; max-width: 75ch; }
+
+/* findings */
+.findings { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 28px; }
+.findings h3 { font: 700 18px/1.3 var(--f-display); margin-bottom: 12px; }
+.findings ul, .findings ol { margin: 0; padding-left: 20px; display: grid; gap: 12px; color: var(--ink-2); }
+.findings li strong { color: var(--ink); }
+.findings li::marker { color: var(--ink-3); font-weight: 600; }
+.recs { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 22px; align-self: start; }
+@media (max-width: 860px) { .findings { grid-template-columns: minmax(0, 1fr); } }
+
+/* skills, experience, education */
+.skills { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 12px; }
+.skill { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px; display: grid; gap: 12px; align-content: start; }
+.skill h3 { font: 600 15px/1.3 var(--f-body); }
+.skill .chips .chip { font-family: var(--f-body); font-size: 13px; }
+.where { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; padding: 0; max-width: 760px; }
+.where h3 { font: 700 20px/1.3 var(--f-display); margin-bottom: 2px; }
+.where .org { color: var(--ink-2); margin-bottom: 12px; }
+.where ul { margin: 0; padding-left: 20px; display: grid; gap: 6px; color: var(--ink-2); }
+.edu { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.edu .card h3 { font: 700 18px/1.3 var(--f-display); }
+.edu .card p { color: var(--ink-2); margin-top: 4px; }
+.edu .yr { font: 500 12.5px/1 var(--f-mono); color: var(--ink-3); }
+.edu ul { margin: 10px 0 0; padding-left: 18px; color: var(--ink-2); display: grid; gap: 6px; }
+.edu .school { display: grid; gap: 10px; margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); }
+.edu .school div { display: flex; justify-content: space-between; gap: 12px; font-size: 14.5px; color: var(--ink-2); }
+@media (max-width: 760px) { .edu { grid-template-columns: minmax(0, 1fr); } }
+
+/* contact */
+.contact { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.ct { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px; display: grid; gap: 10px; min-width: 0; }
+.ct .l { font: 500 11.5px/1 var(--f-mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
+.ct .v { font-size: 16px; font-weight: 600; color: var(--ink); overflow-wrap: anywhere; user-select: all; }
+.ct .btn { height: 36px; font-size: 13.5px; width: max-content; }
+@media (max-width: 860px) { .contact { grid-template-columns: minmax(0, 1fr); } }
+footer { border-top: 1px solid var(--line); padding-block: 28px 40px; font-size: 13px; color: var(--ink-3); }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; }
+
+#tip {
+  position: fixed; left: 0; top: 0; z-index: 50; pointer-events: none; max-width: 260px;
+  background: var(--ink); color: var(--paper); font: 400 12.5px/1.45 var(--f-body);
+  padding: 8px 10px; border-radius: 8px; box-shadow: 0 6px 20px rgba(0,0,0,.18);
+}
+#tip b { font-weight: 600; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+</style>
+
+<div id="tip" role="tooltip" hidden=""></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Shivangi Srivastava, back to top"><span class="mono">SS</span><b>Shivangi Srivastava</b></a>
+    <nav class="nav" aria-label="Sections">
+      <a class="proj" href="#revenue-leakage">Revenue leakage</a>
+      <a class="proj" href="#complaint-analysis">Complaints</a>
+      <span class="sep" aria-hidden="true"></span>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top" contenteditable="false">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Data Analyst · Excel · Power BI · SQL · Python</p>
+      <h1>Shivangi Srivastava</h1>
+      <p class="lead">I clean and check data, then turn it into reports and dashboards that show a team <font color="#14223a">what to fix first</font>. My focus is <strong>accuracy</strong>: every number traced back to the rows behind it.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">See my projects
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+        <a class="btn" href="https://www.linkedin.com/in/shivangi-srivastava-94302b457" target="_blank" rel="noopener">LinkedIn
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6 3h7v7M13 3 4 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+        <button class="btn" type="button" id="copy-email-hero" data-copy="shivangisrivastava181100@gmail.com">Copy email</button>
+      </div>
+      <div class="facts">
+        <span>Integrated M.Tech in AI, VIT Bhopal (2025)</span>
+        <span>Data Analyst, Niftel Communications</span>
+        <span>3 data analytics certifications</span>
+      </div>
+    </div>
+    <div class="query" aria-label="Example SQL check from the revenue leakage project">
+      <div class="bar"><span>02_unbilled_orders.sql</span><span>SQLite</span></div>
+<pre id="hero-sql"><span class="c-kw">SELECT</span> o.order_id, o.order_amount
+<span class="c-kw">FROM</span> orders o
+<span class="c-kw">LEFT</span> <span class="c-kw">JOIN</span> invoices i
+       <span class="c-kw">ON</span> i.order_id = o.order_id
+<span class="c-kw">WHERE</span> o.status = <span class="c-str">'Delivered'</span>
+  <span class="c-kw">AND</span> i.invoice_id <span class="c-kw">IS</span> <span class="c-kw">NULL</span>;</pre>
+      <div class="res">
+        <div class="row1"><span class="ok">✓ 42 rows</span><span class="big" id="hero-amt">₹33.5 L</span></div>
+        <p class="note">of delivered orders that were never invoiced, found by one LEFT JOIN.</p>
+        <a href="#revenue-leakage" data-open="p1" data-tab="sql">Open the SQL checks →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="projects">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Projects</p>
+      <h2>Two end-to-end analyses</h2>
+      <p>Each one has a working dashboard, the full SQL or Python code, the data, and the findings. Jump straight to the part you want.</p>
+    </div>
+    <div class="pcards">
+      <article class="pcard">
+        <div class="chips"><span class="chip">SQL</span><span class="chip">Excel</span><span class="chip">Power BI</span></div>
+        <h3>Revenue Leakage and Payment Reconciliation</h3>
+        <p>Matched orders, invoices and payments to find money that was never billed, billed twice, or never collected.</p>
+        <div class="stats3">
+          <div><b>₹1.46 Cr</b><span>at risk across 253 exceptions</span></div>
+          <div><b>42</b><span>delivered orders never invoiced</span></div>
+          <div><b>100%</b><span>of planted errors caught, 0 false alarms</span></div>
+        </div>
+        <div class="jump">
+          <a class="btn primary" href="#revenue-leakage" data-open="p1" data-tab="dash">Open dashboard</a>
+          <a class="btn" href="#revenue-leakage" data-open="p1" data-tab="sql">SQL checks</a>
+          <a class="btn" href="#revenue-leakage" data-open="p1" data-tab="find">Findings</a>
+          <a class="btn" href="https://github.com/Shina918/revenue-leakage-reconciliation" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+        </div>
+      </article>
+      <article class="pcard">
+        <div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">Power BI</span></div>
+        <h3>Customer Complaint and Response Analysis</h3>
+        <p>Cleaned 4,890 messy complaint records to find recurring issues, monthly trends and where replies run late.</p>
+        <div class="stats3">
+          <div><b>17.1%</b><span>of complaints handled late (over 15 days)</span></div>
+          <div><b>57%</b><span>of late replies come from 3 issues</span></div>
+          <div><b>74</b><span>duplicates and 582 bad dates fixed</span></div>
+        </div>
+        <div class="jump">
+          <a class="btn primary" href="#complaint-analysis" data-open="p2" data-tab="dash">Open dashboard</a>
+          <a class="btn" href="#complaint-analysis" data-open="p2" data-tab="code">Python code</a>
+          <a class="btn" href="#complaint-analysis" data-open="p2" data-tab="find">Findings</a>
+          <a class="btn" href="https://github.com/Shina918/customer-complaint-analysis" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECT 1 ================= -->
+<section class="case" id="revenue-leakage">
+  <div class="wrap">
+    <div class="case-head">
+      <p class="eyebrow">Case study · SQL · Excel · Power BI</p>
+      <h2>Revenue Leakage and Payment Reconciliation</h2>
+      <a class="btn" href="https://github.com/Shina918/revenue-leakage-reconciliation" target="_blank" rel="noopener noreferrer">View project on GitHub ↗</a>
+    </div>
+    <dl class="brief">
+      <div><dt>Problem</dt><dd>A B2B supplier suspects it loses money somewhere between order, invoice and payment, but nobody can say <strong>how much or where</strong>.</dd></div>
+      <div><dt>Data</dt><dd>1,500 orders, 1,414 invoices and 1,425 payments for FY 2025-26. Sample data for a fictional company, with known errors planted to test the checks.</dd></div>
+      <div><dt>Method</dt><dd>SQL joins and GROUP BY checks in SQLite, an exception register in Excel, and a dashboard that tracks money at risk.</dd></div>
+      <div><dt>Result</dt><dd><strong>₹1.46 Cr at risk</strong> found across 253 exceptions. Every planted error caught, with no false alarms.</dd></div>
+    </dl>
+
+    <div class="tabs" role="tablist" aria-label="Revenue leakage project" data-group="p1">
+      <button class="tab" role="tab" id="p1-t-dash" aria-controls="p1-dash" aria-selected="true" data-tab="dash">Dashboard</button>
+      <button class="tab" role="tab" id="p1-t-sql" aria-controls="p1-sql" aria-selected="false" tabindex="-1" data-tab="sql">SQL checks <span class="k">7 files</span></button>
+      <button class="tab" role="tab" id="p1-t-data" aria-controls="p1-data" aria-selected="false" tabindex="-1" data-tab="data">Data</button>
+      <button class="tab" role="tab" id="p1-t-find" aria-controls="p1-find" aria-selected="false" tabindex="-1" data-tab="find">Findings</button>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p1-dash" aria-labelledby="p1-t-dash">
+      <div class="filters">
+        <span class="lbl" id="p1-reg-l">Region</span>
+        <div class="seg" role="group" aria-labelledby="p1-reg-l" id="p1-region"><button type="button" aria-pressed="true">All</button><button type="button" aria-pressed="false">North</button><button type="button" aria-pressed="false">South</button><button type="button" aria-pressed="false">East</button><button type="button" aria-pressed="false">West</button></div>
+        <span class="asof">Run date 30 Apr 2026 · FY 2025-26</span>
+      </div>
+      <div class="kpis">
+        <div class="kpi"><span class="l">Delivered order value</span><span class="v" id="k1a">₹12.45 Cr</span><span class="s" id="k1a-s">1,441 delivered orders</span></div>
+        <div class="kpi"><span class="l">Collected</span><span class="v" id="k1b">₹10.73 Cr</span><span class="s" id="k1b-s">89% of ₹12.08 Cr billed</span></div>
+        <div class="kpi hot"><span class="l">Amount at risk</span><span class="v"><mark id="k1c">₹1.46 Cr</mark></span><span class="s" id="k1c-s">11.7% of delivered order value</span></div>
+        <div class="kpi"><span class="l">Exceptions to act on</span><span class="v" id="k1d">253</span><span class="s" id="k1d-s">Plus 15 duplicate invoices (₹12.6 L) to cancel</span></div>
+      </div>
+      <div class="grid2">
+        <div class="card"><h3>Amount at risk by cause</h3><p class="sub">Duplicate invoices are counted separately, as receivables to cancel</p><div class="chart" id="c1-cause"><svg viewBox="0 0 625 186" width="625" height="186"><line x1="0.5" x2="0.5" y1="0" y2="186" class="g-base"></line><g class="mark" tabindex="0" role="img" aria-label=" Overdue, unpaid  ₹97.7 L · 109 records"><rect x="0" y="0" width="625" height="42" fill="transparent"></rect><text x="8" y="14" class="t-lab">Overdue, unpaid</text><path d="M1,21H544A4,4 0 0 1 548,25V33A4,4 0 0 1 544,37H1Z" style="fill:var(--s1)"></path><text x="555" y="33.5" class="t-val">₹97.7 L</text></g><g class="mark" tabindex="0" role="img" aria-label=" Unbilled order  ₹33.5 L · 42 records"><rect x="0" y="46" width="625" height="42" fill="transparent"></rect><text x="8" y="60" class="t-lab">Unbilled order</text><path d="M1,67H184.2860141499055A4,4 0 0 1 188.2860141499055,71V79A4,4 0 0 1 184.2860141499055,83H1Z" style="fill:var(--s1)"></path><text x="195.2860141499055" y="79.5" class="t-val">₹33.5 L</text></g><g class="mark" tabindex="0" role="img" aria-label=" Short payment  ₹11.1 L · 68 records"><rect x="0" y="92" width="625" height="42" fill="transparent"></rect><text x="8" y="106" class="t-lab">Short payment</text><path d="M1,113H59.066098050473386A4,4 0 0 1 63.066098050473386,117V125A4,4 0 0 1 59.066098050473386,129H1Z" style="fill:var(--s1)"></path><text x="70.06609805047339" y="125.5" class="t-val">₹11.1 L</text></g><g class="mark" tabindex="0" role="img" aria-label=" Under-billed  ₹3.8 L · 34 records"><rect x="0" y="138" width="625" height="42" fill="transparent"></rect><text x="8" y="152" class="t-lab">Under-billed</text><path d="M1,159H18.260643387789898A4,4 0 0 1 22.260643387789898,163V171A4,4 0 0 1 18.260643387789898,175H1Z" style="fill:var(--s1)"></path><text x="29.260643387789898" y="171.5" class="t-val">₹3.8 L</text></g></svg></div><details class="tv"><summary>View as table</summary><div class="tw" id="c1-cause-t"><table><thead><tr><th>Cause</th><th class="n">Records</th><th class="n">Amount</th></tr></thead><tbody><tr><td>Overdue, unpaid</td><td class="n">109</td><td class="n">₹97.7 L</td></tr><tr><td>Unbilled order</td><td class="n">42</td><td class="n">₹33.5 L</td></tr><tr><td>Short payment</td><td class="n">68</td><td class="n">₹11.1 L</td></tr><tr><td>Under-billed</td><td class="n">34</td><td class="n">₹3.8 L</td></tr><tr><td>Duplicate invoices</td><td class="n">15</td><td class="n">₹12.6 L</td></tr></tbody></table></div></details></div>
+        <div class="card"><h3>Overdue unpaid invoices by age</h3><p class="sub">Days past due date at the run date</p><div class="chart" id="c1-age"><svg viewBox="0 0 625 230" width="625" height="230"><line x1="46" x2="619" y1="204.5" y2="204.5" class="g-base"></line><text x="38" y="208" class="t-tick" text-anchor="end">0</text><line x1="46" x2="619" y1="158.5" y2="158.5" class="g-grid"></line><text x="38" y="162" class="t-tick" text-anchor="end">20 L</text><line x1="46" x2="619" y1="112.5" y2="112.5" class="g-grid"></line><text x="38" y="116" class="t-tick" text-anchor="end">40 L</text><line x1="46" x2="619" y1="66.5" y2="66.5" class="g-grid"></line><text x="38" y="70" class="t-tick" text-anchor="end">60 L</text><line x1="46" x2="619" y1="20.5" y2="20.5" class="g-grid"></line><text x="38" y="24" class="t-tick" text-anchor="end">80 L</text><g class="mark" tabindex="0" role="img" aria-label=" 1–30 days overdue  ₹21.6 L · 25 invoices"><rect x="46" y="20" width="143.25" height="184" fill="transparent"></rect><path d="M105.625,204V158.32229999999998A4,4 0 0 1 109.625,154.32229999999998H125.625A4,4 0 0 1 129.625,158.32229999999998V204Z" style="fill:var(--age1)"></path><text x="117.625" y="147.32229999999998" class="t-val" text-anchor="middle">₹21.6 L</text></g><text x="117.625" y="222" class="t-tick" text-anchor="middle">1–30 days</text><g class="mark" tabindex="0" role="img" aria-label=" 31–60 days overdue  ₹7.5 L · 9 invoices"><rect x="189.25" y="20" width="143.25" height="184" fill="transparent"></rect><path d="M248.875,204V190.73965A4,4 0 0 1 252.875,186.73965H268.875A4,4 0 0 1 272.875,190.73965V204Z" style="fill:var(--age2)"></path><text x="260.875" y="179.73965" class="t-val" text-anchor="middle">₹7.5 L</text></g><text x="260.875" y="222" class="t-tick" text-anchor="middle">31–60 days</text><g class="mark" tabindex="0" role="img" aria-label=" 61–90 days overdue  ₹4.4 L · 6 invoices"><rect x="332.5" y="20" width="143.25" height="184" fill="transparent"></rect><path d="M392.125,204V197.8202A4,4 0 0 1 396.125,193.8202H412.125A4,4 0 0 1 416.125,197.8202V204Z" style="fill:var(--age3)"></path><text x="404.125" y="186.8202" class="t-val" text-anchor="middle">₹4.4 L</text></g><text x="404.125" y="222" class="t-tick" text-anchor="middle">61–90 days</text><g class="mark" tabindex="0" role="img" aria-label=" 90+ days overdue  ₹64.2 L · 69 invoices"><rect x="475.75" y="20" width="143.25" height="184" fill="transparent"></rect><path d="M535.375,204V60.38278A4,4 0 0 1 539.375,56.38278H555.375A4,4 0 0 1 559.375,60.38278V204Z" style="fill:var(--age4)"></path><text x="547.375" y="49.38278" class="t-val" text-anchor="middle">₹64.2 L</text></g><text x="547.375" y="222" class="t-tick" text-anchor="middle">90+ days</text></svg></div><details class="tv"><summary>View as table</summary><div class="tw" id="c1-age-t"><table><thead><tr><th>Days overdue</th><th class="n">Invoices</th><th class="n">Amount</th></tr></thead><tbody><tr><td>1–30 days</td><td class="n">25</td><td class="n">₹21.6 L</td></tr><tr><td>31–60 days</td><td class="n">9</td><td class="n">₹7.5 L</td></tr><tr><td>61–90 days</td><td class="n">6</td><td class="n">₹4.4 L</td></tr><tr><td>90+ days</td><td class="n">69</td><td class="n">₹64.2 L</td></tr></tbody></table></div></details></div>
+        <div class="card wide"><h3>Amount at risk by month of order or invoice</h3><p class="sub">FY 2025-26, April to March</p><div class="chart" id="c1-month"><svg viewBox="0 0 625 230" width="625" height="230"><line x1="46" x2="619" y1="204.5" y2="204.5" class="g-base"></line><text x="38" y="208" class="t-tick" text-anchor="end">0</text><line x1="46" x2="619" y1="158.5" y2="158.5" class="g-grid"></line><text x="38" y="162" class="t-tick" text-anchor="end">5 L</text><line x1="46" x2="619" y1="112.5" y2="112.5" class="g-grid"></line><text x="38" y="116" class="t-tick" text-anchor="end">10 L</text><line x1="46" x2="619" y1="66.5" y2="66.5" class="g-grid"></line><text x="38" y="70" class="t-tick" text-anchor="end">15 L</text><line x1="46" x2="619" y1="20.5" y2="20.5" class="g-grid"></line><text x="38" y="24" class="t-tick" text-anchor="end">20 L</text><g class="mark" tabindex="0" role="img" aria-label=" Apr 2025  ₹6.0 L at risk · 8 exceptions"><rect x="46" y="20" width="47.75" height="184" fill="transparent"></rect><path d="M57.875,204V152.41084A4,4 0 0 1 61.875,148.41084H77.875A4,4 0 0 1 81.875,152.41084V204Z" style="fill:var(--s1)"></path></g><text x="69.875" y="222" class="t-tick" text-anchor="middle">Apr</text><g class="mark" tabindex="0" role="img" aria-label=" May 2025  ₹13.3 L at risk · 22 exceptions"><rect x="93.75" y="20" width="47.75" height="184" fill="transparent"></rect><path d="M105.625,204V85.88564000000001A4,4 0 0 1 109.625,81.88564000000001H125.625A4,4 0 0 1 129.625,85.88564000000001V204Z" style="fill:var(--s1)"></path></g><text x="117.625" y="222" class="t-tick" text-anchor="middle">May</text><g class="mark" tabindex="0" role="img" aria-label=" Jun 2025  ₹10.5 L at risk · 16 exceptions"><rect x="141.5" y="20" width="47.75" height="184" fill="transparent"></rect><path d="M153.375,204V111.4414A4,4 0 0 1 157.375,107.4414H173.375A4,4 0 0 1 177.375,111.4414V204Z" style="fill:var(--s1)"></path></g><text x="165.375" y="222" class="t-tick" text-anchor="middle">Jun</text><g class="mark" tabindex="0" role="img" aria-label=" Jul 2025  ₹10.2 L at risk · 20 exceptions"><rect x="189.25" y="20" width="47.75" height="184" fill="transparent"></rect><path d="M201.125,204V114.31088000000001A4,4 0 0 1 205.125,110.31088000000001H221.125A4,4 0 0 1 225.125,114.31088000000001V204Z" style="fill:var(--s1)"></path></g><text x="213.125" y="222" class="t-tick" text-anchor="middle">Jul</text><g class="mark" tabindex="0" role="img" aria-label=" Aug 2025  ₹12.6 L at risk · 17 exceptions"><rect x="237" y="20" width="47.75" height="184" fill="transparent"></rect><path d="M248.875,204V92.33392A4,4 0 0 1 252.875,88.33392H268.875A4,4 0 0 1 272.875,92.33392V204Z" style="fill:var(--s1)"></path></g><text x="260.875" y="222" class="t-tick" text-anchor="middle">Aug</text><g class="mark" tabindex="0" role="img" aria-label=" Sep 2025  ₹8.3 L at risk · 18 exceptions"><rect x="284.75" y="20" width="47.75" height="184" fill="transparent"></rect><path d="M296.625,204V131.35296A4,4 0 0 1 300.625,127.35296H316.625A4,4 0 0 1 320.625,131.35296V204Z" style="fill:var(--s1)"></path></g><text x="308.625" y="222" class="t-tick" text-anchor="middle">Sep</text><g class="mark" tabindex="0" role="img" aria-label=" Oct 2025  ₹17.9 L at risk · 26 exceptions"><rect x="332.5" y="20" width="47.75" height="184" fill="transparent"></rect><path d="M344.375,204V43.303439999999995A4,4 0 0 1 348.375,39.303439999999995H364.375A4,4 0 0 1 368.375,43.303439999999995V204Z" style="fill:var(--s1)"></path></g><text x="356.375" y="222" class="t-tick" text-anchor="middle">Oct</text><g class="mark" tabindex="0" role="img" aria-label=" Nov 2025  ₹17.0 L at risk · 27 exceptions"><rect x="380.25" y="20" width="47.75" height="184" fill="transparent"></rect><path d="M392.125,204V51.50984A4,4 0 0 1 396.125,47.50984H412.125A4,4 0 0 1 416.125,51.50984V204Z" style="fill:var(--s1)"></path></g><text x="404.125" y="222" class="t-tick" text-anchor="middle">Nov</text><g class="mark" tabindex="0" role="img" aria-label=" Dec 2025  ₹10.7 L at risk · 24 exceptions"><rect x="428" y="20" width="47.75" height="184" fill="transparent"></rect><path d="M439.875,204V109.53884A4,4 0 0 1 443.875,105.53884H459.875A4,4 0 0 1 463.875,109.53884V204Z" style="fill:var(--s1)"></path></g><text x="451.875" y="222" class="t-tick" text-anchor="middle">Dec</text><g class="mark" tabindex="0" role="img" aria-label=" Jan 2026  ₹5.2 L at risk · 17 exceptions"><rect x="475.75" y="20" width="47.75" height="184" fill="transparent"></rect><path d="M487.625,204V160.0404A4,4 0 0 1 491.625,156.0404H507.625A4,4 0 0 1 511.625,160.0404V204Z" style="fill:var(--s1)"></path></g><text x="499.625" y="222" class="t-tick" text-anchor="middle">Jan</text><g class="mark" tabindex="0" role="img" aria-label=" Feb 2026  ₹15.7 L at risk · 30 exceptions"><rect x="523.5" y="20" width="47.75" height="184" fill="transparent"></rect><path d="M535.375,204V63.65935999999999A4,4 0 0 1 539.375,59.65935999999999H555.375A4,4 0 0 1 559.375,63.65935999999999V204Z" style="fill:var(--s1)"></path></g><text x="547.375" y="222" class="t-tick" text-anchor="middle">Feb</text><g class="mark" tabindex="0" role="img" aria-label=" Mar 2026  ₹18.6 L at risk · 28 exceptions"><rect x="571.25" y="20" width="47.75" height="184" fill="transparent"></rect><path d="M583.125,204V36.546959999999984A4,4 0 0 1 587.125,32.546959999999984H603.125A4,4 0 0 1 607.125,36.546959999999984V204Z" style="fill:var(--s1)"></path><text x="595.125" y="25.546959999999984" class="t-val" text-anchor="middle">₹18.6 L</text></g><text x="595.125" y="222" class="t-tick" text-anchor="middle">Mar</text></svg></div><details class="tv"><summary>View as table</summary><div class="tw" id="c1-month-t"><table><thead><tr><th>Month</th><th class="n">Exceptions</th><th class="n">Amount at risk</th></tr></thead><tbody><tr><td>Apr 2025</td><td class="n">8</td><td class="n">₹6.0 L</td></tr><tr><td>May 2025</td><td class="n">22</td><td class="n">₹13.3 L</td></tr><tr><td>Jun 2025</td><td class="n">16</td><td class="n">₹10.5 L</td></tr><tr><td>Jul 2025</td><td class="n">20</td><td class="n">₹10.2 L</td></tr><tr><td>Aug 2025</td><td class="n">17</td><td class="n">₹12.6 L</td></tr><tr><td>Sep 2025</td><td class="n">18</td><td class="n">₹8.3 L</td></tr><tr><td>Oct 2025</td><td class="n">26</td><td class="n">₹17.9 L</td></tr><tr><td>Nov 2025</td><td class="n">27</td><td class="n">₹17.0 L</td></tr><tr><td>Dec 2025</td><td class="n">24</td><td class="n">₹10.7 L</td></tr><tr><td>Jan 2026</td><td class="n">17</td><td class="n">₹5.2 L</td></tr><tr><td>Feb 2026</td><td class="n">30</td><td class="n">₹15.7 L</td></tr><tr><td>Mar 2026</td><td class="n">28</td><td class="n">₹18.6 L</td></tr></tbody></table></div></details></div>
+      </div>
+      <div class="card">
+        <div class="tbl-head">
+          <div><h3>Exception register: largest items</h3><p class="sub" id="p1-tcount">Showing 12 of 268 records, largest first</p></div>
+          <div class="seg" role="group" aria-label="Filter by cause" id="p1-cause"><button type="button" aria-pressed="true">All</button><button type="button" aria-pressed="false">Overdue</button><button type="button" aria-pressed="false">Unbilled</button><button type="button" aria-pressed="false">Short paid</button><button type="button" aria-pressed="false">Under-billed</button><button type="button" aria-pressed="false">Duplicate</button></div>
+        </div>
+        <div class="tw"><table id="p1-table"><thead><tr><th>Record</th><th>Customer</th><th>Region</th><th>Cause</th><th>Month</th><th class="n">Amount</th></tr></thead><tbody><tr><td class="id"><span class="id">INV-01181</span></td><td>Shree Foods</td><td>South</td><td><span class="pill"><i style="background:var(--age4)"></i>Overdue, unpaid</span> <span style="color:var(--ink-3)">(39 days)</span></td><td>Feb 2026</td><td class="n"><strong>₹1.9 L</strong></td></tr><tr><td class="id"><span class="id">INV-00056</span></td><td>Metro Infotech</td><td>East</td><td><span class="pill"><i style="background:var(--age4)"></i>Overdue, unpaid</span> <span style="color:var(--ink-3)">(306 days)</span></td><td>Apr 2025</td><td class="n"><strong>₹1.8 L</strong></td></tr><tr><td class="id"><span class="id">INV-00848</span></td><td>Vertex Hospitals</td><td>East</td><td><span class="pill"><i style="background:var(--age4)"></i>Overdue, unpaid</span> <span style="color:var(--ink-3)">(96 days)</span></td><td>Nov 2025</td><td class="n"><strong>₹1.8 L</strong></td></tr><tr><td class="id"><span class="id">INV-00402</span></td><td>Zenith Retail</td><td>North</td><td><span class="pill"><i style="background:var(--s-muted)"></i>Duplicate invoice</span></td><td>Aug 2025</td><td class="n"><strong>₹1.7 L</strong></td></tr><tr><td class="id"><span class="id">INV-00174</span></td><td>Sunrise Pharma</td><td>South</td><td><span class="pill"><i style="background:var(--age4)"></i>Overdue, unpaid</span> <span style="color:var(--ink-3)">(305 days)</span></td><td>May 2025</td><td class="n"><strong>₹1.7 L</strong></td></tr><tr><td class="id"><span class="id">INV-00639</span></td><td>Pioneer Builders</td><td>South</td><td><span class="pill"><i style="background:var(--age4)"></i>Overdue, unpaid</span> <span style="color:var(--ink-3)">(163 days)</span></td><td>Oct 2025</td><td class="n"><strong>₹1.7 L</strong></td></tr><tr><td class="id"><span class="id">INV-00707</span></td><td>Orbit Retail</td><td>North</td><td><span class="pill"><i style="background:var(--age4)"></i>Overdue, unpaid</span> <span style="color:var(--ink-3)">(159 days)</span></td><td>Oct 2025</td><td class="n"><strong>₹1.7 L</strong></td></tr><tr><td class="id"><span class="id">INV-01318</span></td><td>Zenith Retail</td><td>North</td><td><span class="pill"><i style="background:var(--age4)"></i>Overdue, unpaid</span> <span style="color:var(--ink-3)">(20 days)</span></td><td>Mar 2026</td><td class="n"><strong>₹1.6 L</strong></td></tr><tr><td class="id"><span class="id">INV-00934</span></td><td>Lotus Infotech</td><td>North</td><td><span class="pill"><i style="background:var(--s-muted)"></i>Duplicate invoice</span></td><td>Dec 2025</td><td class="n"><strong>₹1.6 L</strong></td></tr><tr><td class="id"><span class="id">INV-01326</span></td><td>Zenith Enterprises</td><td>West</td><td><span class="pill"><i style="background:var(--age4)"></i>Overdue, unpaid</span> <span style="color:var(--ink-3)">(22 days)</span></td><td>Mar 2026</td><td class="n"><strong>₹1.6 L</strong></td></tr><tr><td class="id"><span class="id">INV-00388</span></td><td>Lotus Systems</td><td>South</td><td><span class="pill"><i style="background:var(--age4)"></i>Overdue, unpaid</span> <span style="color:var(--ink-3)">(237 days)</span></td><td>Aug 2025</td><td class="n"><strong>₹1.6 L</strong></td></tr><tr><td class="id"><span class="id">INV-01296</span></td><td>Nova Systems</td><td>North</td><td><span class="pill"><i style="background:var(--age4)"></i>Overdue, unpaid</span> <span style="color:var(--ink-3)">(12 days)</span></td><td>Mar 2026</td><td class="n"><strong>₹1.6 L</strong></td></tr></tbody></table></div>
+      </div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p1-sql" aria-labelledby="p1-t-sql" hidden="">
+      <div class="code">
+        <div class="files" id="p1-files"><button type="button" aria-pressed="true">01_create_tables.sql<small>Tables and two helper views</small></button><button type="button" aria-pressed="false">02_unbilled_orders.sql<small>Delivered, never invoiced</small></button><button type="button" aria-pressed="false">03_duplicate_invoices.sql<small>Same order billed twice</small></button><button type="button" aria-pressed="false">04_under_billed_orders.sql<small>Invoice below order value</small></button><button type="button" aria-pressed="false">05_short_payments.sql<small>Part paid, past due</small></button><button type="button" aria-pressed="false">06_overdue_aging.sql<small>Unpaid, by days overdue</small></button><button type="button" aria-pressed="false">07_leakage_summary.sql<small>All exceptions in one table</small></button></div>
+        <div class="viewer"><div class="bar"><span id="p1-fname">01_create_tables.sql</span><button type="button" id="p1-copy">Copy SQL</button></div><pre id="p1-code"><span class="c-cm">-- =============================================================</span>
+<span class="c-cm">-- 01  Tables and helper views</span>
+<span class="c-cm">-- Database: SQLite (the same SQL runs in MySQL/PostgreSQL with</span>
+<span class="c-cm">-- small date-function changes, noted where they appear)</span>
+<span class="c-cm">-- =============================================================</span>
+
+<span class="c-kw">DROP</span> <span class="c-kw">VIEW</span> <span class="c-kw">IF</span> <span class="c-kw">EXISTS</span> invoice_balance;
+<span class="c-kw">DROP</span> <span class="c-kw">VIEW</span> <span class="c-kw">IF</span> <span class="c-kw">EXISTS</span> primary_invoices;
+<span class="c-kw">DROP</span> <span class="c-kw">TABLE</span> <span class="c-kw">IF</span> <span class="c-kw">EXISTS</span> payments;
+<span class="c-kw">DROP</span> <span class="c-kw">TABLE</span> <span class="c-kw">IF</span> <span class="c-kw">EXISTS</span> invoices;
+<span class="c-kw">DROP</span> <span class="c-kw">TABLE</span> <span class="c-kw">IF</span> <span class="c-kw">EXISTS</span> orders;
+<span class="c-kw">DROP</span> <span class="c-kw">TABLE</span> <span class="c-kw">IF</span> <span class="c-kw">EXISTS</span> customers;
+
+<span class="c-kw">CREATE</span> <span class="c-kw">TABLE</span> customers (
+    customer_id        <span class="c-kw">TEXT</span> <span class="c-kw">PRIMARY</span> <span class="c-kw">KEY</span>,
+    customer_name      <span class="c-kw">TEXT</span> <span class="c-kw">NOT</span> <span class="c-kw">NULL</span>,
+    region             <span class="c-kw">TEXT</span> <span class="c-kw">NOT</span> <span class="c-kw">NULL</span>,
+    city               <span class="c-kw">TEXT</span>,
+    payment_terms_days <span class="c-kw">INTEGER</span> <span class="c-kw">NOT</span> <span class="c-kw">NULL</span>
+);
+
+<span class="c-kw">CREATE</span> <span class="c-kw">TABLE</span> orders (
+    order_id      <span class="c-kw">TEXT</span> <span class="c-kw">PRIMARY</span> <span class="c-kw">KEY</span>,
+    customer_id   <span class="c-kw">TEXT</span> <span class="c-kw">NOT</span> <span class="c-kw">NULL</span> <span class="c-kw">REFERENCES</span> customers(customer_id),
+    order_date    <span class="c-kw">DATE</span> <span class="c-kw">NOT</span> <span class="c-kw">NULL</span>,
+    product       <span class="c-kw">TEXT</span> <span class="c-kw">NOT</span> <span class="c-kw">NULL</span>,
+    quantity      <span class="c-kw">INTEGER</span> <span class="c-kw">NOT</span> <span class="c-kw">NULL</span>,
+    unit_price    <span class="c-kw">INTEGER</span> <span class="c-kw">NOT</span> <span class="c-kw">NULL</span>,
+    order_amount  <span class="c-kw">INTEGER</span> <span class="c-kw">NOT</span> <span class="c-kw">NULL</span>,      <span class="c-cm">-- INR</span>
+    status        <span class="c-kw">TEXT</span> <span class="c-kw">NOT</span> <span class="c-kw">NULL</span>          <span class="c-cm">-- Delivered / Cancelled</span>
+);
+
+<span class="c-kw">CREATE</span> <span class="c-kw">TABLE</span> invoices (
+    invoice_id      <span class="c-kw">TEXT</span> <span class="c-kw">PRIMARY</span> <span class="c-kw">KEY</span>,
+    order_id        <span class="c-kw">TEXT</span> <span class="c-kw">NOT</span> <span class="c-kw">NULL</span> <span class="c-kw">REFERENCES</span> orders(order_id),
+    customer_id     <span class="c-kw">TEXT</span> <span class="c-kw">NOT</span> <span class="c-kw">NULL</span> <span class="c-kw">REFERENCES</span> customers(customer_id),
+    invoice_date    <span class="c-kw">DATE</span> <span class="c-kw">NOT</span> <span class="c-kw">NULL</span>,
+    due_date        <span class="c-kw">DATE</span> <span class="c-kw">NOT</span> <span class="c-kw">NULL</span>,
+    invoice_amount  <span class="c-kw">INTEGER</span> <span class="c-kw">NOT</span> <span class="c-kw">NULL</span>     <span class="c-cm">-- INR</span>
+);
+
+<span class="c-kw">CREATE</span> <span class="c-kw">TABLE</span> payments (
+    payment_id    <span class="c-kw">TEXT</span> <span class="c-kw">PRIMARY</span> <span class="c-kw">KEY</span>,
+    invoice_id    <span class="c-kw">TEXT</span> <span class="c-kw">NOT</span> <span class="c-kw">NULL</span> <span class="c-kw">REFERENCES</span> invoices(invoice_id),
+    payment_date  <span class="c-kw">DATE</span> <span class="c-kw">NOT</span> <span class="c-kw">NULL</span>,
+    amount_paid   <span class="c-kw">INTEGER</span> <span class="c-kw">NOT</span> <span class="c-kw">NULL</span>,      <span class="c-cm">-- INR</span>
+    method        <span class="c-kw">TEXT</span>
+);
+
+<span class="c-cm">-- The first invoice raised for each order is the real one.</span>
+<span class="c-cm">-- Any later invoice for the same order is a duplicate (see 03).</span>
+<span class="c-kw">CREATE</span> <span class="c-kw">VIEW</span> primary_invoices <span class="c-kw">AS</span>
+<span class="c-kw">SELECT</span> *
+<span class="c-kw">FROM</span> invoices
+<span class="c-kw">WHERE</span> invoice_id <span class="c-kw">IN</span> (<span class="c-kw">SELECT</span> <span class="c-kw">MIN</span>(invoice_id) <span class="c-kw">FROM</span> invoices <span class="c-kw">GROUP</span> <span class="c-kw">BY</span> order_id);
+
+<span class="c-cm">-- One row per real invoice with the total received against it.</span>
+<span class="c-cm">-- LEFT JOIN keeps invoices that have no payment at all.</span>
+<span class="c-kw">CREATE</span> <span class="c-kw">VIEW</span> invoice_balance <span class="c-kw">AS</span>
+<span class="c-kw">SELECT</span>  i.invoice_id,
+        i.order_id,
+        i.customer_id,
+        i.invoice_date,
+        i.due_date,
+        i.invoice_amount,
+        <span class="c-kw">COALESCE</span>(<span class="c-kw">SUM</span>(p.amount_paid), <span class="c-num">0</span>)                    <span class="c-kw">AS</span> total_paid,
+        i.invoice_amount - <span class="c-kw">COALESCE</span>(<span class="c-kw">SUM</span>(p.amount_paid), <span class="c-num">0</span>) <span class="c-kw">AS</span> balance
+<span class="c-kw">FROM</span> primary_invoices i
+<span class="c-kw">LEFT</span> <span class="c-kw">JOIN</span> payments p <span class="c-kw">ON</span> p.invoice_id = i.invoice_id
+<span class="c-kw">GROUP</span> <span class="c-kw">BY</span> i.invoice_id, i.order_id, i.customer_id,
+         i.invoice_date, i.due_date, i.invoice_amount;
+</pre></div>
+      </div>
+      <div class="card" style="margin-top:16px">
+        <h3>Testing the checks</h3>
+        <p class="sub">Errors were planted in the sample data on purpose and logged in an answer key. Each query was then scored against that key.</p>
+        <div class="tw" style="margin-top:10px"><table id="p1-valid"><thead><tr><th>Check</th><th class="n">Planted</th><th class="n">Flagged</th><th class="n">Missed</th><th class="n">False alarms</th><th>Result</th></tr></thead><tbody><tr><td><strong>Unbilled orders</strong></td><td class="n">42</td><td class="n">42</td><td class="n">0</td><td class="n">0</td><td><span class="pass">✓ Pass</span></td></tr><tr><td><strong>Duplicate invoices</strong></td><td class="n">15</td><td class="n">15</td><td class="n">0</td><td class="n">0</td><td><span class="pass">✓ Pass</span></td></tr><tr><td><strong>Under-billed orders</strong></td><td class="n">34</td><td class="n">34</td><td class="n">0</td><td class="n">0</td><td><span class="pass">✓ Pass</span></td></tr><tr><td><strong>Short payments</strong></td><td class="n">68</td><td class="n">68</td><td class="n">0</td><td class="n">0</td><td><span class="pass">✓ Pass</span></td></tr></tbody></table></div>
+      </div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p1-data" aria-labelledby="p1-t-data" hidden="">
+      <div class="flow"><b>customers</b>→<b>orders</b>→<b>invoices</b>→<b>payments</b><span>one customer has many orders; one invoice can have several payments</span></div>
+      <div class="model">
+        <div class="tbl"><header><b>customers</b><span>120 rows</span></header><ul><li class="k">customer_id</li><li>customer_name</li><li>region</li><li>city</li><li>payment_terms_days</li></ul></div>
+        <div class="tbl"><header><b>orders</b><span>1,500 rows</span></header><ul><li class="k">order_id</li><li class="f">customer_id</li><li>order_date</li><li>product</li><li>quantity</li><li>unit_price</li><li>order_amount</li><li>status</li></ul></div>
+        <div class="tbl"><header><b>invoices</b><span>1,414 rows</span></header><ul><li class="k">invoice_id</li><li class="f">order_id</li><li class="f">customer_id</li><li>invoice_date</li><li>due_date</li><li>invoice_amount</li></ul></div>
+        <div class="tbl"><header><b>payments</b><span>1,425 rows</span></header><ul><li class="k">payment_id</li><li class="f">invoice_id</li><li>payment_date</li><li>amount_paid</li><li>method</li></ul></div>
+      </div>
+      <p class="note">Sample data for a fictional B2B supplier of network equipment and service plans, generated in Python for FY 2025-26 (April 2025 to March 2026). Amounts are in Indian rupees. Planted errors: delivered orders with no invoice, second invoices for the same order, wrong discounts at billing, part payments, and late or missing payments. Cancelled orders are included as a trap: they should not be billed and are not flagged.</p>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p1-find" aria-labelledby="p1-t-find" hidden="">
+      <div class="findings">
+        <div>
+          <h3>What the data says</h3>
+          <ul>
+            <li><strong>₹1.46 Cr is at risk, 11.7% of delivered order value,</strong> across 253 exceptions.</li>
+            <li><strong>Unpaid overdue invoices are two thirds of the risk</strong> (₹97.7 L). 69 of them are more than 90 days past due, worth ₹64.2 L.</li>
+            <li><strong>42 delivered orders were never invoiced.</strong> That is ₹33.5 L of revenue earned but never billed.</li>
+            <li><strong>12 customers hold 37% of the overdue amount,</strong> so collection effort can be focused.</li>
+            <li><strong>15 duplicate invoices</strong> overstate receivables by ₹12.6 L.</li>
+            <li><strong>South region carries the most risk</strong> at ₹48.6 L.</li>
+          </ul>
+        </div>
+        <div class="recs">
+          <h3>Recommendations, in order of impact</h3>
+          <ol>
+            <li>Chase the 69 invoices over 90 days, starting with the 12 customers who hold 37% of the overdue amount.</li>
+            <li>Bill the 42 unbilled orders now, and run the unbilled-orders query daily so every delivered order is invoiced within 5 days.</li>
+            <li>Follow up the 68 short payments (₹11.1 L) with a statement showing the balance due.</li>
+            <li>Cancel the 15 duplicate invoices and block a second invoice for the same order number.</li>
+            <li>Lock the price at order entry so billing can't apply a different discount (34 orders, ₹3.8 L).</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECT 2 ================= -->
+<section class="case" id="complaint-analysis">
+  <div class="wrap">
+    <div class="case-head">
+      <p class="eyebrow">Case study · Python · Pandas · Power BI</p>
+      <h2>Customer Complaint and Response Analysis</h2>
+      <a class="btn" href="https://github.com/Shina918/customer-complaint-analysis" target="_blank" rel="noopener noreferrer">View project on GitHub ↗</a>
+    </div>
+    <dl class="brief">
+      <div><dt>Problem</dt><dd>A service team receives thousands of complaints a year and needs to know <strong>which ones pile up, and why</strong>.</dd></div>
+      <div><dt>Data</dt><dd>4,890 raw complaint records for 2025 in the column layout of the public CFPB complaint database. Sample data, with real-world mess added.</dd></div>
+      <div><dt>Method</dt><dd>Cleaning and analysis with Pandas in a Jupyter notebook, a priority matrix, and a dashboard by product and channel.</dd></div>
+      <div><dt>Result</dt><dd><strong>3 issues cause 57% of late replies.</strong> An August to October spike pushed late replies on credit reports to 31%.</dd></div>
+    </dl>
+
+    <div class="tabs" role="tablist" aria-label="Complaint analysis project" data-group="p2">
+      <button class="tab" role="tab" id="p2-t-dash" aria-controls="p2-dash" aria-selected="true" data-tab="dash">Dashboard</button>
+      <button class="tab" role="tab" id="p2-t-code" aria-controls="p2-code-p" aria-selected="false" tabindex="-1" data-tab="code">Python code</button>
+      <button class="tab" role="tab" id="p2-t-clean" aria-controls="p2-clean" aria-selected="false" tabindex="-1" data-tab="clean">Data cleaning</button>
+      <button class="tab" role="tab" id="p2-t-find" aria-controls="p2-find" aria-selected="false" tabindex="-1" data-tab="find">Findings</button>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p2-dash" aria-labelledby="p2-t-dash">
+      <div class="filters">
+        <label for="p2-product">Product</label>
+        <select id="p2-product"><option value="-1">All products</option><option value="0">Credit reporting</option><option value="1">Debt collection</option><option value="2">Credit card</option><option value="3">Checking or savings account</option><option value="4">Mortgage</option><option value="5">Money transfer</option><option value="6">Student loan</option><option value="7">Vehicle loan or lease</option></select>
+        <span class="asof">Complaints received Jan to Dec 2025 · late = over 15 days</span>
+      </div>
+      <div class="kpis">
+        <div class="kpi"><span class="l">Complaints</span><span class="v" id="k2a">4,816</span><span class="s" id="k2a-s">After removing 74 duplicates</span></div>
+        <div class="kpi"><span class="l">Median days to reply</span><span class="v" id="k2b">7 days</span><span class="s">Half of replies are faster than this</span></div>
+        <div class="kpi hot"><span class="l">Handled late</span><span class="v"><mark id="k2c">17.1%</mark></span><span class="s" id="k2c-s">805 complaints over 15 days</span></div>
+        <div class="kpi"><span class="l">Still open on 31 Dec</span><span class="v" id="k2d">192</span><span class="s">No reply recorded yet</span></div>
+      </div>
+      <div class="grid2">
+        <div class="card"><h3>Complaints per month</h3><p class="sub">The shaded band marks the August to October spike</p><div class="chart" id="c2-vol"><svg viewBox="0 0 625 220" width="625" height="220"><rect x="362.04545454545456" y="8" width="148.63636363636363" height="186" style="fill:var(--band)"></rect><text x="368.04545454545456" y="19" class="t-note">Spike</text><line x1="40" x2="615" y1="194.5" y2="194.5" class="g-base"></line><text x="32" y="198" class="t-tick" text-anchor="end">0</text><line x1="40" x2="615" y1="137.16666666666669" y2="137.16666666666669" class="g-grid"></line><text x="32" y="140.66666666666669" class="t-tick" text-anchor="end">200</text><line x1="40" x2="615" y1="79.83333333333334" y2="79.83333333333334" class="g-grid"></line><text x="32" y="83.33333333333334" class="t-tick" text-anchor="end">400</text><line x1="40" x2="615" y1="22.5" y2="22.5" class="g-grid"></line><text x="32" y="26" class="t-tick" text-anchor="end">600</text><text x="40" y="212" class="t-tick" text-anchor="middle">Jan</text><text x="89.54545454545455" y="212" class="t-tick" text-anchor="middle">Feb</text><text x="139.0909090909091" y="212" class="t-tick" text-anchor="middle">Mar</text><text x="188.63636363636363" y="212" class="t-tick" text-anchor="middle">Apr</text><text x="238.1818181818182" y="212" class="t-tick" text-anchor="middle">May</text><text x="287.72727272727275" y="212" class="t-tick" text-anchor="middle">Jun</text><text x="337.27272727272725" y="212" class="t-tick" text-anchor="middle">Jul</text><text x="386.8181818181818" y="212" class="t-tick" text-anchor="middle">Aug</text><text x="436.3636363636364" y="212" class="t-tick" text-anchor="middle">Sep</text><text x="485.90909090909093" y="212" class="t-tick" text-anchor="middle">Oct</text><text x="535.4545454545455" y="212" class="t-tick" text-anchor="middle">Nov</text><text x="585" y="212" class="t-tick" text-anchor="middle">Dec</text><path d="M40.0,107.7L89.5,105.4L139.1,95.4L188.6,93.1L238.2,89.4L287.7,85.6L337.3,80.8L386.8,46.1L436.4,36.3L485.9,48.7L535.5,75.9L585.0,83.1" fill="none" style="stroke:var(--s1)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"></path><line y1="22" y2="194" class="g-ref" visibility="hidden"></line><circle r="4.5" style="fill:var(--s1);stroke:var(--surface)" stroke-width="2" visibility="hidden"></circle><circle cx="585" cy="83.06" r="4" style="fill:var(--s1);stroke:var(--surface)" stroke-width="2"></circle><text x="593" y="87.06" class="t-val">387</text><rect x="15.227272727272727" y="22" width="594.5454545454545" height="172" fill="transparent"></rect></svg></div><details class="tv"><summary>View as table</summary><div class="tw" id="c2-vol-t"><table><thead><tr><th>Month</th><th class="n">Complaints</th></tr></thead><tbody><tr><td>Jan 2025</td><td class="n">301</td></tr><tr><td>Feb 2025</td><td class="n">309</td></tr><tr><td>Mar 2025</td><td class="n">344</td></tr><tr><td>Apr 2025</td><td class="n">352</td></tr><tr><td>May 2025</td><td class="n">365</td></tr><tr><td>Jun 2025</td><td class="n">378</td></tr><tr><td>Jul 2025</td><td class="n">395</td></tr><tr><td>Aug 2025</td><td class="n">516</td></tr><tr><td>Sep 2025</td><td class="n">550</td></tr><tr><td>Oct 2025</td><td class="n">507</td></tr><tr><td>Nov 2025</td><td class="n">412</td></tr><tr><td>Dec 2025</td><td class="n">387</td></tr></tbody></table></div></details></div>
+        <div class="card"><h3>Share handled late, by month (%)</h3><p class="sub">The flat line is the company-wide rate, 17.1%</p><div class="chart" id="c2-late"><svg viewBox="0 0 625 220" width="625" height="220"><line x1="40" x2="615" y1="194.5" y2="194.5" class="g-base"></line><text x="32" y="198" class="t-tick" text-anchor="end">0%</text><line x1="40" x2="615" y1="137.16666666666669" y2="137.16666666666669" class="g-grid"></line><text x="32" y="140.66666666666669" class="t-tick" text-anchor="end">10%</text><line x1="40" x2="615" y1="79.83333333333334" y2="79.83333333333334" class="g-grid"></line><text x="32" y="83.33333333333334" class="t-tick" text-anchor="end">20%</text><line x1="40" x2="615" y1="22.5" y2="22.5" class="g-grid"></line><text x="32" y="26" class="t-tick" text-anchor="end">30%</text><line x1="40" x2="585" y1="96.46" y2="96.46" class="g-ref"></line><text x="40" y="212" class="t-tick" text-anchor="middle">Jan</text><text x="89.54545454545455" y="212" class="t-tick" text-anchor="middle">Feb</text><text x="139.0909090909091" y="212" class="t-tick" text-anchor="middle">Mar</text><text x="188.63636363636363" y="212" class="t-tick" text-anchor="middle">Apr</text><text x="238.1818181818182" y="212" class="t-tick" text-anchor="middle">May</text><text x="287.72727272727275" y="212" class="t-tick" text-anchor="middle">Jun</text><text x="337.27272727272725" y="212" class="t-tick" text-anchor="middle">Jul</text><text x="386.8181818181818" y="212" class="t-tick" text-anchor="middle">Aug</text><text x="436.3636363636364" y="212" class="t-tick" text-anchor="middle">Sep</text><text x="485.90909090909093" y="212" class="t-tick" text-anchor="middle">Oct</text><text x="535.4545454545455" y="212" class="t-tick" text-anchor="middle">Nov</text><text x="585" y="212" class="t-tick" text-anchor="middle">Dec</text><path d="M40.0,124.6L89.5,100.5L139.1,104.0L188.6,96.5L238.2,109.1L287.7,105.7L337.3,101.1L386.8,69.0L436.4,74.7L485.9,70.7L535.5,104.6L585.0,136.1" fill="none" style="stroke:var(--s2)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"></path><line y1="22" y2="194" class="g-ref" visibility="hidden"></line><circle r="4.5" style="fill:var(--s2);stroke:var(--surface)" stroke-width="2" visibility="hidden"></circle><circle cx="585" cy="136.09333333333333" r="4" style="fill:var(--s2);stroke:var(--surface)" stroke-width="2"></circle><text x="593" y="140.09333333333333" class="t-val">10.1%</text><rect x="15.227272727272727" y="22" width="594.5454545454545" height="172" fill="transparent"></rect></svg></div><details class="tv"><summary>View as table</summary><div class="tw" id="c2-late-t"><table><thead><tr><th>Month</th><th class="n">Late</th><th class="n">Timing known</th><th class="n">Late %</th></tr></thead><tbody><tr><td>Jan 2025</td><td class="n">36</td><td class="n">298</td><td class="n">12.1%</td></tr><tr><td>Feb 2025</td><td class="n">50</td><td class="n">306</td><td class="n">16.3%</td></tr><tr><td>Mar 2025</td><td class="n">54</td><td class="n">344</td><td class="n">15.7%</td></tr><tr><td>Apr 2025</td><td class="n">59</td><td class="n">348</td><td class="n">17%</td></tr><tr><td>May 2025</td><td class="n">54</td><td class="n">365</td><td class="n">14.8%</td></tr><tr><td>Jun 2025</td><td class="n">58</td><td class="n">377</td><td class="n">15.4%</td></tr><tr><td>Jul 2025</td><td class="n">64</td><td class="n">395</td><td class="n">16.2%</td></tr><tr><td>Aug 2025</td><td class="n">112</td><td class="n">514</td><td class="n">21.8%</td></tr><tr><td>Sep 2025</td><td class="n">114</td><td class="n">548</td><td class="n">20.8%</td></tr><tr><td>Oct 2025</td><td class="n">109</td><td class="n">506</td><td class="n">21.5%</td></tr><tr><td>Nov 2025</td><td class="n">64</td><td class="n">409</td><td class="n">15.6%</td></tr><tr><td>Dec 2025</td><td class="n">31</td><td class="n">306</td><td class="n">10.1%</td></tr></tbody></table></div></details></div>
+        <div class="card"><h3>Median days to reply, by channel</h3><p class="sub">Hover a bar for the late-reply rate</p><div class="chart" id="c2-chan"><svg viewBox="0 0 625 232" width="625" height="232"><line x1="0.5" x2="0.5" y1="0" y2="232" class="g-base"></line><g class="mark" tabindex="0" role="img" aria-label=" Postal mail  Median 12 days 25.8% handled late · 248 complaints"><rect x="0" y="0" width="625" height="42" fill="transparent"></rect><text x="8" y="14" class="t-lab">Postal mail</text><path d="M1,21H544A4,4 0 0 1 548,25V33A4,4 0 0 1 544,37H1Z" style="fill:var(--s1)"></path><text x="555" y="33.5" class="t-val">12 days</text></g><g class="mark" tabindex="0" role="img" aria-label=" Referral  Median 8 days 15.8% handled late · 430 complaints"><rect x="0" y="46" width="625" height="42" fill="transparent"></rect><text x="8" y="60" class="t-lab">Referral</text><path d="M1,67H361.6666666666667A4,4 0 0 1 365.6666666666667,71V79A4,4 0 0 1 361.6666666666667,83H1Z" style="fill:var(--s1)"></path><text x="372.6666666666667" y="79.5" class="t-val">8 days</text></g><g class="mark" tabindex="0" role="img" aria-label=" Email  Median 7 days 17.3% handled late · 283 complaints"><rect x="0" y="92" width="625" height="42" fill="transparent"></rect><text x="8" y="106" class="t-lab">Email</text><path d="M1,113H316.08333333333337A4,4 0 0 1 320.08333333333337,117V125A4,4 0 0 1 316.08333333333337,129H1Z" style="fill:var(--s1)"></path><text x="327.08333333333337" y="125.5" class="t-val">7 days</text></g><g class="mark" tabindex="0" role="img" aria-label=" Web  Median 6 days 16.5% handled late · 3,365 complaints"><rect x="0" y="138" width="625" height="42" fill="transparent"></rect><text x="8" y="152" class="t-lab">Web</text><path d="M1,159H270.5A4,4 0 0 1 274.5,163V171A4,4 0 0 1 270.5,175H1Z" style="fill:var(--s1)"></path><text x="281.5" y="171.5" class="t-val">6 days</text></g><g class="mark" tabindex="0" role="img" aria-label=" Phone  Median 6 days 17.4% handled late · 390 complaints"><rect x="0" y="184" width="625" height="42" fill="transparent"></rect><text x="8" y="198" class="t-lab">Phone</text><path d="M1,205H270.5A4,4 0 0 1 274.5,209V217A4,4 0 0 1 270.5,221H1Z" style="fill:var(--s1)"></path><text x="281.5" y="217.5" class="t-val">6 days</text></g></svg></div><details class="tv"><summary>View as table</summary><div class="tw" id="c2-chan-t"><table><thead><tr><th>Channel</th><th class="n">Complaints</th><th class="n">Median days</th><th class="n">Late %</th></tr></thead><tbody><tr><td>Postal mail</td><td class="n">248</td><td class="n">12</td><td class="n">25.8%</td></tr><tr><td>Referral</td><td class="n">430</td><td class="n">8</td><td class="n">15.8%</td></tr><tr><td>Email</td><td class="n">283</td><td class="n">7</td><td class="n">17.3%</td></tr><tr><td>Web</td><td class="n">3,365</td><td class="n">6</td><td class="n">16.5%</td></tr><tr><td>Phone</td><td class="n">390</td><td class="n">6</td><td class="n">17.4%</td></tr></tbody></table></div></details></div>
+        <div class="card"><h3>Priority matrix by issue</h3><p class="sub">Top right: many complaints and often late. Fix these first.</p><div class="chart" id="c2-matrix"><svg viewBox="0 0 625 300" width="625" height="300"><line x1="40" x2="611" y1="260.5" y2="260.5" class="g-base"></line><text x="32" y="264" class="t-tick" text-anchor="end">0%</text><line x1="40" x2="611" y1="199.5" y2="199.5" class="g-grid"></line><text x="32" y="203" class="t-tick" text-anchor="end">10%</text><line x1="40" x2="611" y1="138.5" y2="138.5" class="g-grid"></line><text x="32" y="142" class="t-tick" text-anchor="end">20%</text><line x1="40" x2="611" y1="77.5" y2="77.5" class="g-grid"></line><text x="32" y="81" class="t-tick" text-anchor="end">30%</text><line x1="40" x2="611" y1="16.5" y2="16.5" class="g-grid"></line><text x="32" y="20" class="t-tick" text-anchor="end">40%</text><text x="72.5700967564911" y="276" class="t-tick" text-anchor="middle">50</text><text x="173.74205805389468" y="276" class="t-tick" text-anchor="middle">100</text><text x="274.9140193512983" y="276" class="t-tick" text-anchor="middle">200</text><text x="408.65607740519283" y="276" class="t-tick" text-anchor="middle">500</text><text x="509.8280387025965" y="276" class="t-tick" text-anchor="middle">1K</text><text x="611" y="276" class="t-tick" text-anchor="middle">2K</text><text x="325.5" y="296" class="t-tick" text-anchor="middle">Complaints in 2025 (log scale)</text><line x1="226.9577830416225" x2="226.9577830416225" y1="16" y2="260" class="g-ref"></line><line x1="40" x2="611" y1="156.19" y2="156.19" class="g-ref"></line><text x="607" y="26" class="t-note" text-anchor="end">Fix first</text><text x="46" y="26" class="t-tick">Fix the process</text><text x="607" y="252" class="t-tick" text-anchor="end">Reduce volume</text><g class="mark" tabindex="0" role="img" aria-label=" Improper use of your report  Credit reporting 253 complaints · 13% late Reduce volume"><circle cx="309.2252137328852" cy="180.7" r="12" fill="transparent"></circle><circle cx="309.2252137328852" cy="180.7" r="5" style="fill:var(--s-muted);stroke:var(--surface)" stroke-width="2" opacity="1"></circle></g><g class="mark" tabindex="0" role="img" aria-label=" Struggling to pay mortgage  Mortgage 140 complaints · 20.7% late Fix process"><circle cx="222.85364222508383" cy="133.73000000000002" r="12" fill="transparent"></circle><circle cx="222.85364222508383" cy="133.73000000000002" r="5" style="fill:var(--s-muted);stroke:var(--surface)" stroke-width="2" opacity="1"></circle></g><g class="mark" tabindex="0" role="img" aria-label=" Problem with a purchase shown on your statement  Credit card 274 complaints · 9.5% late Reduce volume"><circle cx="320.8638852389059" cy="202.05" r="12" fill="transparent"></circle><circle cx="320.8638852389059" cy="202.05" r="5" style="fill:var(--s-muted);stroke:var(--surface)" stroke-width="2" opacity="1"></circle></g><g class="mark" tabindex="0" role="img" aria-label=" Trouble during payment process  Mortgage 140 complaints · 17.1% late Fix process"><circle cx="222.85364222508383" cy="155.69" r="12" fill="transparent"></circle><circle cx="222.85364222508383" cy="155.69" r="5" style="fill:var(--s-muted);stroke:var(--surface)" stroke-width="2" opacity="1"></circle></g><g class="mark" tabindex="0" role="img" aria-label=" Written notification about debt  Debt collection 155 complaints · 14.2% late Reduce volume"><circle cx="237.70987348198975" cy="173.38" r="12" fill="transparent"></circle><circle cx="237.70987348198975" cy="173.38" r="5" style="fill:var(--s-muted);stroke:var(--surface)" stroke-width="2" opacity="1"></circle></g><g class="mark" tabindex="0" role="img" aria-label=" Money was not received  Money transfer 123 complaints · 16.3% late Monitor"><circle cx="203.95790559733558" cy="160.57" r="12" fill="transparent"></circle><circle cx="203.95790559733558" cy="160.57" r="5" style="fill:var(--s-muted);stroke:var(--surface)" stroke-width="2" opacity="1"></circle></g><g class="mark" tabindex="0" role="img" aria-label=" Managing an account  Checking or savings account 268 complaints · 6.7% late Reduce volume"><circle cx="317.63216015489013" cy="219.13" r="12" fill="transparent"></circle><circle cx="317.63216015489013" cy="219.13" r="5" style="fill:var(--s-muted);stroke:var(--surface)" stroke-width="2" opacity="1"></circle></g><g class="mark" tabindex="0" role="img" aria-label=" Dealing with your lender or servicer  Student loan 125 complaints · 12% late Monitor"><circle cx="206.3121548103857" cy="186.8" r="12" fill="transparent"></circle><circle cx="206.3121548103857" cy="186.8" r="5" style="fill:var(--s-muted);stroke:var(--surface)" stroke-width="2" opacity="1"></circle></g><g class="mark" tabindex="0" role="img" aria-label=" Fees or interest  Credit card 171 complaints · 8.2% late Reduce volume"><circle cx="252.0487843023748" cy="209.98000000000002" r="12" fill="transparent"></circle><circle cx="252.0487843023748" cy="209.98000000000002" r="5" style="fill:var(--s-muted);stroke:var(--surface)" stroke-width="2" opacity="1"></circle></g><g class="mark" tabindex="0" role="img" aria-label=" Managing the loan or lease  Vehicle loan or lease 119 complaints · 11.8% late Monitor"><circle cx="199.13233265853293" cy="188.01999999999998" r="12" fill="transparent"></circle><circle cx="199.13233265853293" cy="188.01999999999998" r="5" style="fill:var(--s-muted);stroke:var(--surface)" stroke-width="2" opacity="1"></circle></g><g class="mark" tabindex="0" role="img" aria-label=" Closing an account  Checking or savings account 89 complaints · 12.4% late Monitor"><circle cx="156.73274880652593" cy="184.36" r="12" fill="transparent"></circle><circle cx="156.73274880652593" cy="184.36" r="5" style="fill:var(--s-muted);stroke:var(--surface)" stroke-width="2" opacity="1"></circle></g><g class="mark" tabindex="0" role="img" aria-label=" Getting a credit card  Credit card 149 complaints · 6.7% late Reduce volume"><circle cx="231.9475349081231" cy="219.13" r="12" fill="transparent"></circle><circle cx="231.9475349081231" cy="219.13" r="5" style="fill:var(--s-muted);stroke:var(--surface)" stroke-width="2" opacity="1"></circle></g><g class="mark" tabindex="0" role="img" aria-label=" Struggling to repay your loan  Student loan 63 complaints · 14.3% late Monitor"><circle cx="106.303229840572" cy="172.76999999999998" r="12" fill="transparent"></circle><circle cx="106.303229840572" cy="172.76999999999998" r="5" style="fill:var(--s-muted);stroke:var(--surface)" stroke-width="2" opacity="1"></circle></g><g class="mark" tabindex="0" role="img" aria-label=" Applying for a mortgage  Mortgage 77 complaints · 7.8% late Monitor"><circle cx="135.5931821107652" cy="212.42000000000002" r="12" fill="transparent"></circle><circle cx="135.5931821107652" cy="212.42000000000002" r="5" style="fill:var(--s-muted);stroke:var(--surface)" stroke-width="2" opacity="1"></circle></g><g class="mark" tabindex="0" role="img" aria-label=" Opening an account  Checking or savings account 122 complaints · 4.1% late Monitor"><circle cx="202.7663864348733" cy="234.99" r="12" fill="transparent"></circle><circle cx="202.7663864348733" cy="234.99" r="5" style="fill:var(--s-muted);stroke:var(--surface)" stroke-width="2" opacity="1"></circle></g><g class="mark" tabindex="0" role="img" aria-label=" Problems at the end of the loan or lease  Vehicle loan or lease 52 complaints · 7.7% late Monitor"><circle cx="78.2947632984438" cy="213.03" r="12" fill="transparent"></circle><circle cx="78.2947632984438" cy="213.03" r="5" style="fill:var(--s-muted);stroke:var(--surface)" stroke-width="2" opacity="1"></circle></g><g class="mark" tabindex="0" role="img" aria-label=" Other transaction problem  Money transfer 64 complaints · 4.7% late Monitor"><circle cx="108.60186454091247" cy="231.32999999999998" r="12" fill="transparent"></circle><circle cx="108.60186454091247" cy="231.32999999999998" r="5" style="fill:var(--s-muted);stroke:var(--surface)" stroke-width="2" opacity="1"></circle></g><g class="mark" tabindex="0" role="img" aria-label=" Incorrect information on your report  Credit reporting 1,181 complaints · 18.2% late Fix first"><circle cx="534.1102163938028" cy="148.98000000000002" r="12" fill="transparent"></circle><circle cx="534.1102163938028" cy="148.98000000000002" r="6" style="fill:var(--s2);stroke:var(--surface)" stroke-width="2" opacity="1"></circle></g><g class="mark" tabindex="0" role="img" aria-label=" Problem with a company's investigation  Credit reporting 446 complaints · 31.4% late Fix first"><circle cx="391.9744008135511" cy="68.46000000000001" r="12" fill="transparent"></circle><circle cx="391.9744008135511" cy="68.46000000000001" r="6" style="fill:var(--s2);stroke:var(--surface)" stroke-width="2" opacity="1"></circle></g><g class="mark" tabindex="0" role="img" aria-label=" Attempts to collect debt not owed  Debt collection 354 complaints · 28.2% late Fix first"><circle cx="358.2543577511677" cy="87.98000000000002" r="12" fill="transparent"></circle><circle cx="358.2543577511677" cy="87.98000000000002" r="6" style="fill:var(--s2);stroke:var(--surface)" stroke-width="2" opacity="1"></circle></g><g class="mark" tabindex="0" role="img" aria-label=" Fraud or scam  Money transfer 147 complaints · 32.7% late Fix first"><circle cx="229.9750685822625" cy="60.52999999999997" r="12" fill="transparent"></circle><circle cx="229.9750685822625" cy="60.52999999999997" r="6" style="fill:var(--s2);stroke:var(--surface)" stroke-width="2" opacity="1"></circle></g><g class="mark" tabindex="0" role="img" aria-label=" Communication tactics  Debt collection 170 complaints · 20.6% late Fix first"><circle cx="251.1927097847475" cy="134.34" r="12" fill="transparent"></circle><circle cx="251.1927097847475" cy="134.34" r="6" style="fill:var(--s2);stroke:var(--surface)" stroke-width="2" opacity="1"></circle></g></svg></div>
+          <div class="legend"><span><i style="background:var(--s2)"></i>Fix first</span><span><i style="background:var(--s-muted)"></i>Other issues</span></div></div>
+      </div>
+      <div class="card">
+        <div class="tbl-head"><div><h3>Issues ranked by late replies</h3><p class="sub" id="p2-tcount">Top 8 of all issues, by number of late replies</p></div></div>
+        <div class="tw"><table id="p2-table"><thead><tr><th>Issue</th><th>Product</th><th class="n">Complaints</th><th class="n">Late</th><th class="n">Late %</th><th>Action</th></tr></thead><tbody><tr><td><strong>Incorrect information on your report</strong></td><td>Credit reporting</td><td class="n">1,181</td><td class="n">215</td><td class="n">18.2%</td><td><span class="pill"><i style="background:var(--s2)"></i>Fix first</span></td></tr><tr><td><strong>Problem with a company's investigation</strong></td><td>Credit reporting</td><td class="n">446</td><td class="n">140</td><td class="n">31.4%</td><td><span class="pill"><i style="background:var(--s2)"></i>Fix first</span></td></tr><tr><td><strong>Attempts to collect debt not owed</strong></td><td>Debt collection</td><td class="n">354</td><td class="n">100</td><td class="n">28.2%</td><td><span class="pill"><i style="background:var(--s2)"></i>Fix first</span></td></tr><tr><td><strong>Fraud or scam</strong></td><td>Money transfer</td><td class="n">147</td><td class="n">48</td><td class="n">32.7%</td><td><span class="pill"><i style="background:var(--s2)"></i>Fix first</span></td></tr><tr><td><strong>Communication tactics</strong></td><td>Debt collection</td><td class="n">170</td><td class="n">35</td><td class="n">20.6%</td><td><span class="pill"><i style="background:var(--s2)"></i>Fix first</span></td></tr><tr><td><strong>Improper use of your report</strong></td><td>Credit reporting</td><td class="n">253</td><td class="n">33</td><td class="n">13%</td><td><span class="pill"><i style="background:var(--s-muted)"></i>Reduce volume</span></td></tr><tr><td><strong>Struggling to pay mortgage</strong></td><td>Mortgage</td><td class="n">140</td><td class="n">29</td><td class="n">20.7%</td><td><span class="pill"><i style="background:var(--s-muted)"></i>Fix process</span></td></tr><tr><td><strong>Problem with a purchase shown on your statement</strong></td><td>Credit card</td><td class="n">274</td><td class="n">26</td><td class="n">9.5%</td><td><span class="pill"><i style="background:var(--s-muted)"></i>Reduce volume</span></td></tr></tbody></table></div>
+      </div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p2-code-p" aria-labelledby="p2-t-code" hidden="">
+      <div class="code">
+        <div class="files" id="p2-files"><button type="button" aria-pressed="true">Load and check<small>Read the CSV, count problems</small></button><button type="button" aria-pressed="false">Clean<small>Fix duplicates, text and dates</small></button><button type="button" aria-pressed="false">Response time<small>Headline numbers</small></button><button type="button" aria-pressed="false">Delay by product<small>Late rate and chart</small></button><button type="button" aria-pressed="false">Priority matrix<small>Score and rank issues</small></button></div>
+        <div class="viewer"><div class="bar"><span id="p2-fname">Load and check · complaint_analysis.ipynb</span><button type="button" id="p2-copy">Copy code</button></div><pre id="p2-code"><span class="c-kw">import</span> pandas <span class="c-kw">as</span> pd
+<span class="c-kw">import</span> matplotlib.pyplot <span class="c-kw">as</span> plt
+
+BLUE, ORANGE, GREY = <span class="c-str">"#257de0"</span>, <span class="c-str">"#f47230"</span>, <span class="c-str">"#8a94a6"</span>
+plt.rcParams.update({<span class="c-str">"figure.dpi"</span>: <span class="c-num">110</span>, <span class="c-str">"axes.spines.top"</span>: <span class="c-kw">False</span>, <span class="c-str">"axes.spines.right"</span>: <span class="c-kw">False</span>,
+                     <span class="c-str">"axes.grid"</span>: <span class="c-kw">True</span>, <span class="c-str">"grid.color"</span>: <span class="c-str">"#e7e7e7"</span>, <span class="c-str">"axes.axisbelow"</span>: <span class="c-kw">True</span>,
+                     <span class="c-str">"font.size"</span>: <span class="c-num">10</span>})
+
+raw = pd.read_csv(<span class="c-str">"../data/raw/complaints_raw.csv"</span>, dtype={<span class="c-str">"complaint_id"</span>: str})
+print(raw.shape)
+raw.head()
+
+quality = pd.DataFrame({
+    <span class="c-str">"missing_values"</span>: raw.isna().sum(),
+    <span class="c-str">"distinct_values"</span>: raw.nunique(),
+})
+print(<span class="c-str">"Exact duplicate rows:"</span>, raw.duplicated().sum())
+print(<span class="c-str">"Spellings of 'product':"</span>, raw[<span class="c-str">"product"</span>].nunique(), <span class="c-str">"(should be 8)"</span>)
+print(<span class="c-str">"Spellings of 'submitted_via':"</span>, raw[<span class="c-str">"submitted_via"</span>].nunique(), <span class="c-str">"(should be 5)"</span>)
+print(<span class="c-str">"Dates written as MM/DD/YYYY:"</span>, raw[<span class="c-str">"date_received"</span>].str.contains(<span class="c-str">"/"</span>).sum())
+quality</pre></div>
+      </div>
+      <p class="note">Excerpts from <code>complaint_analysis.ipynb</code>. The full notebook, with every output and chart, is in the project files.</p>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p2-clean" aria-labelledby="p2-t-clean" hidden="">
+      <div class="card">
+        <h3>Before and after cleaning</h3>
+        <p class="sub">Every problem was counted first, then fixed, then counted again</p>
+        <div class="tw" style="margin-top:10px">
+          <table>
+            <thead><tr><th>Check</th><th class="n">Raw data</th><th class="n">Clean data</th><th>How it was fixed</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Rows</strong></td><td class="n">4,890</td><td class="n">4,816</td><td>Exact duplicate rows dropped</td></tr>
+              <tr><td><strong>Duplicate rows</strong></td><td class="n">74</td><td class="n">0</td><td><code>drop_duplicates()</code></td></tr>
+              <tr><td><strong>Spellings of product</strong></td><td class="n">32</td><td class="n">8</td><td>Trimmed spaces, fixed capital letters</td></tr>
+              <tr><td><strong>Spellings of channel</strong></td><td class="n">20</td><td class="n">5</td><td>Same as product</td></tr>
+              <tr><td><strong>Dates written MM/DD/YYYY</strong></td><td class="n">582</td><td class="n">0</td><td>Read both formats, kept one date type</td></tr>
+              <tr><td><strong>Missing state</strong></td><td class="n">133</td><td class="n">0</td><td>Labelled “Unknown” so rows stay in totals</td></tr>
+              <tr><td><strong>Missing issue</strong></td><td class="n">38</td><td class="n">0</td><td>Labelled “Not specified”, left out of the priority matrix</td></tr>
+              <tr><td><strong>Reply dated before complaint</strong></td><td class="n">19</td><td class="n">19</td><td>Kept in counts, left out of reply-time figures</td></tr>
+              <tr><td><strong>Still open at year end</strong></td><td class="n">192</td><td class="n">192</td><td>Open over 15 days counts as late; open 15 days or less is left out of the late rate</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <p class="note">Sample data built to follow the column layout of the CFPB Consumer Complaint Database (a public US dataset), with a response date added so reply time can be measured. The same notebook runs on the real CFPB export.</p>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p2-find" aria-labelledby="p2-t-find" hidden="">
+      <div class="findings">
+        <div>
+          <h3>What the data says</h3>
+          <ul>
+            <li><strong>One issue is a quarter of all complaints:</strong> incorrect information on a credit report.</li>
+            <li><strong>17.1% of complaints were handled late.</strong> The median reply takes 7 days, so most customers are fine and a minority wait a long time.</li>
+            <li><strong>Three issues hold 57% of late replies:</strong> incorrect credit report information, problems with a company's investigation, and debts the customer says they don't owe.</li>
+            <li><strong>The August to October spike caused a backlog.</strong> Volume rose about 50% above the January to July average. Credit report complaints more than doubled and their late rate rose from about 17% to between 26% and 31%.</li>
+            <li><strong>Fraud or scam complaints are late most often</strong> (32.7%), and they are the most harmful to leave waiting.</li>
+            <li><strong>Postal mail is the slowest channel:</strong> a median of 12 days against 6 for web complaints.</li>
+          </ul>
+        </div>
+        <div class="recs">
+          <h3>Recommendations, in order of impact</h3>
+          <ol>
+            <li>Set a volume trigger: when credit report complaints pass about 200 a month, add temporary staff to the dispute queue before replies slip.</li>
+            <li>Fast-track fraud or scam complaints with a 7-day reply target.</li>
+            <li>Give agents a debt-verification checklist for “debt not owed” complaints, the third biggest source of late replies.</li>
+            <li>Scan postal complaints into the web queue the day they arrive to remove the 6-day gap.</li>
+            <li>Track the late rate weekly by product and issue, so a backlog shows up within days.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section class="sec" id="skills">
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow">Skills</p><h2>Tools I use</h2></div>
+    <div class="skills">
+      <div class="skill"><h3>Spreadsheets</h3><div class="chips"><span class="chip">Microsoft Excel</span><span class="chip">Pivot Tables</span><span class="chip">LOOKUP</span><span class="chip">VLOOKUP</span><span class="chip">INDEX-MATCH</span><span class="chip">IF</span><span class="chip">COUNTIF</span><span class="chip">SUMIF</span><span class="chip">Charts</span><span class="chip">Conditional Formatting</span><span class="chip">Data Validation</span><span class="chip">Google Sheets</span></div></div>
+      <div class="skill"><h3>Data visualisation</h3><div class="chips"><span class="chip">Power BI</span><span class="chip">Interactive dashboards</span><span class="chip">Reports</span><span class="chip">Power Query</span><span class="chip">Basic DAX</span></div></div>
+      <div class="skill"><h3>SQL and programming</h3><div class="chips"><span class="chip">SQL</span><span class="chip">SELECT</span><span class="chip">WHERE</span><span class="chip">GROUP BY</span><span class="chip">ORDER BY</span><span class="chip">JOINs</span><span class="chip">Python</span><span class="chip">Pandas</span></div></div>
+      <div class="skill"><h3>Data analysis</h3><div class="chips"><span class="chip">Data cleaning</span><span class="chip">Exploratory data analysis</span><span class="chip">Descriptive statistics</span><span class="chip">Reporting</span><span class="chip">Accuracy checking</span></div></div>
+      <div class="skill"><h3>Working style</h3><div class="chips"><span class="chip">Attention to detail</span><span class="chip">Problem solving</span><span class="chip">Time management</span><span class="chip">Teamwork</span><span class="chip">Communication</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section class="sec" id="experience">
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow">Experience</p><h2>Work</h2></div>
+    <div class="where">
+      <div>
+        <h3>Data Analyst</h3>
+        <p class="org">Niftel Communications Pvt. Ltd.</p>
+        <ul>
+          <li>Collected, cleaned and organised data in Excel to keep records ready for reporting.</li>
+          <li>Checked datasets for duplicates, missing values and entry errors to improve accuracy.</li>
+          <li>Prepared routine reports and summaries using Pivot Tables, lookup formulas and charts.</li>
+          <li>Worked with team members to present data findings in a clear, easy-to-read format.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EDUCATION ================= -->
+<section class="sec" id="education">
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow">Education</p><h2>Education and certifications</h2></div>
+    <div class="edu">
+      <div class="card">
+        <span class="yr">2025</span>
+        <h3 style="margin-top:8px">Integrated M.Tech in Artificial Intelligence</h3>
+        <p>Vellore Institute of Technology (VIT), Bhopal</p>
+        <div class="school">
+          <div><span>Class XII, GBS Public School, Raebareli, Uttar Pradesh</span><span class="yr">2020</span></div>
+          <div><span>Class X, Dayawati Modi Public School, Raebareli, Uttar Pradesh</span><span class="yr">2017</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <span class="yr">Certifications</span>
+        <ul>
+          <li><strong>Power BI (Basic to Advanced)</strong>, Skill Course</li>
+          <li><strong>Excel Essentials for Data Analysis</strong>, Coursera</li>
+          <li><strong>Introduction to Data Analytics</strong>, Coursera</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="sec" id="contact">
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow">Contact</p><h2>Let's talk</h2><p>I'm looking for a data analyst role. The fastest way to reach me is email or LinkedIn.</p></div>
+    <div class="contact">
+      <div class="ct"><span class="l">Email</span><span class="v" id="ct-email">shivangisrivastava181100@gmail.com</span><button class="btn" type="button" data-copy="shivangisrivastava181100@gmail.com">Copy email</button></div>
+      <div class="ct"><span class="l">Phone</span><span class="v" id="ct-phone">+91 98382 64580</span><button class="btn" type="button" data-copy="+91 98382 64580">Copy number</button></div>
+      <div class="ct"><span class="l">LinkedIn</span><span class="v"><a href="https://www.linkedin.com/in/shivangi-srivastava-94302b457" target="_blank" rel="noopener">https://www.linkedin.com/in/shivangi-srivastava-94302b457</a></span><a class="btn" href="https://www.linkedin.com/in/shivangi-srivastava-94302b457" target="_blank" rel="noopener">Open profile</a></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>Shivangi Srivastava · Data Analyst</span><span>Project datasets are sample data built for practice. Company names in them are fictional.</span></div></footer>
+
+<script type="application/json" id="p1-json">{"regions":["North","South","East","West"],"causes":["Overdue, unpaid","Unbilled order","Short payment","Under-billed","Duplicate invoice"],"months":["2025-04","2025-05","2025-06","2025-07","2025-08","2025-09","2025-10","2025-11","2025-12","2026-01","2026-02","2026-03"],"totals":{"All":{"delivered":124487200,"billed":120761920,"collected":107257640,"orders":1441},"North":{"delivered":30525400,"billed":29675810,"collected":26736540,"orders":347},"South":{"delivered":36346000,"billed":35340940,"collected":30648570,"orders":403},"East":{"delivered":29281300,"billed":28543180,"collected":25691670,"orders":357},"West":{"delivered":28334500,"billed":27201990,"collected":24180860,"orders":334}},"ex":[[0,"INV-01181","Shree Foods",1,10,192000,39],[0,"INV-00056","Metro Infotech",2,0,180000,306],[0,"INV-00848","Vertex Hospitals",2,7,180000,96],[4,"INV-00402","Zenith Retail",0,4,172800,null],[0,"INV-00174","Sunrise Pharma",1,1,172800,305],[0,"INV-00639","Pioneer Builders",1,6,172800,163],[0,"INV-00707","Orbit Retail",0,6,168000,159],[0,"INV-01318","Zenith Retail",0,11,163200,20],[4,"INV-00934","Lotus Infotech",0,8,163200,null],[0,"INV-01326","Zenith Enterprises",3,11,158400,22],[0,"INV-00388","Lotus Systems",1,4,158400,237],[0,"INV-01296","Nova Systems",0,11,158400,12],[0,"INV-00820","Pioneer Motors",3,7,151200,130],[1,"SO-01267","Shree Logistics",0,1,148800,null],[1,"SO-00904","Vertex Motors",1,3,148800,null],[0,"INV-00905","Pioneer Logistics",1,8,148000,110],[1,"SO-00722","Orbit Systems",1,6,148000,null],[1,"SO-01469","Pioneer Traders",1,1,144000,null],[1,"SO-00306","Trident Pharma",2,2,144000,null],[0,"INV-01033","Trident Traders",0,9,144000,85],[1,"SO-01366","Zenith Foods",0,2,136800,null],[0,"INV-01374","Orbit Retail",0,11,136800,6],[0,"INV-00647","Lotus Retail",3,6,136800,170],[0,"INV-00411","Trident Foods",1,4,134400,200],[0,"INV-00206","Galaxy Traders",0,2,130000,289],[4,"INV-00969","Shree Motors",2,9,130000,null],[0,"INV-00508","Crest Infotech",2,5,130000,201],[0,"INV-00699","Indus Systems",2,6,130000,128],[0,"INV-01229","Nova Motors",3,10,130000,29],[0,"INV-01243","Zenith Hospitals",1,10,130000,39],[0,"INV-00972","Apex Enterprises",0,8,130000,97],[0,"INV-00490","Apex Textiles",3,5,130000,210],[0,"INV-00730","Lotus Pharma",0,6,130000,125],[1,"SO-00072","Metro Systems",3,0,130000,null],[0,"INV-00786","Metro Foods",2,7,130000,142],[0,"INV-00445","Pioneer Motors",3,4,130000,227],[0,"INV-01015","Trident Retail",1,9,130000,56],[4,"INV-00323","Shree Retail",3,3,130000,null],[0,"INV-00322","Shree Retail",3,3,130000,254],[1,"SO-00302","Prime Builders",3,10,130000,null],[1,"SO-00349","Apex Enterprises",0,7,129600,null],[1,"SO-00419","Nova Traders",2,0,129600,null],[0,"INV-00698","Pioneer Enterprises",1,6,129600,161],[0,"INV-01252","Shree Traders",1,10,129600,11],[1,"SO-01136","Pioneer Hospitals",0,1,129500,null],[0,"INV-00422","Metro Systems",3,4,129500,214],[1,"SO-01462","Metro Logistics",3,5,129500,null],[0,"INV-00634","Lotus Enterprises",1,6,128520,161],[0,"INV-01356","Crest Foods",1,11,124800,1],[0,"INV-00314","Crest Textiles",1,3,124800,225],[0,"INV-00125","Indus Motors",0,1,122400,315],[0,"INV-00231","Lotus Foods",1,2,122400,283],[0,"INV-01268","Sunrise Infotech",0,10,120000,6],[0,"INV-00706","Indus Motors",0,6,115200,161],[0,"INV-00610","Crest Infotech",2,6,111000,181],[0,"INV-00917","Orbit Retail",0,8,111000,112],[0,"INV-01329","Vertex Builders",1,11,110000,22],[1,"SO-01001","Shree Hospitals",2,11,110000,null],[0,"INV-00481","Orbit Retail",0,4,110000,216],[0,"INV-00864","Metro Infotech",2,7,110000,92],[0,"INV-01157","Nova Motors",3,10,108000,41],[1,"SO-00101","Lotus Retail",3,5,108000,null],[0,"INV-00350","Zenith Hospitals",1,3,105600,250],[4,"INV-00221","Zenith Retail",0,2,93600,null],[0,"INV-00433","Shree Infotech",2,4,93600,227],[1,"SO-00253","Crest Retail",1,7,93600,null],[0,"INV-00444","Nova Textiles",0,4,93600,223],[0,"INV-00337","Galaxy Retail",3,3,92500,252],[0,"INV-00432","Metro Enterprises",2,4,92500,226],[4,"INV-00836","Pioneer Builders",1,7,92500,null],[0,"INV-00835","Pioneer Builders",1,7,92500,111],[0,"INV-00980","Lotus Enterprises",1,8,91200,80],[0,"INV-01238","Apex Foods",2,10,88000,13],[0,"INV-00061","Crest Foods",1,1,88000,318],[0,"INV-00121","Crest Foods",1,1,88000,305],[0,"INV-01351","Apex Motors",0,11,88000,17],[0,"INV-01336","Nova Traders",2,11,88000,20],[0,"INV-01337","Nova Traders",2,11,88000,16],[1,"SO-00515","Galaxy Motors",2,6,86400,null],[0,"INV-01338","Shree Foods",1,11,86400,2],[0,"INV-00976","Nova Logistics",2,8,79200,95],[0,"INV-00202","Metro Logistics",3,2,78620,279],[0,"INV-00794","Shree Traders",1,7,76800,107],[0,"INV-00518","Metro Traders",3,5,74000,187],[1,"SO-00465","Trident Infotech",0,7,74000,null],[0,"INV-01232","Galaxy Textiles",3,10,74000,11],[1,"SO-00499","Lotus Pharma",0,10,74000,null],[1,"SO-00960","Galaxy Textiles",3,7,72000,null],[0,"INV-01173","Vertex Enterprises",2,10,72000,54],[1,"SO-00627","Trident Enterprises",1,0,72000,null],[1,"SO-00901","Sunrise Foods",3,0,72000,null],[1,"SO-00063","Vertex Foods",1,1,72000,null],[0,"INV-00797","Shree Traders",1,7,72000,104],[0,"INV-00879","Pioneer Enterprises",1,8,67200,115],[1,"SO-00867","Metro Traders",3,11,66000,null],[4,"INV-01226","Apex Retail",3,10,66000,null],[1,"SO-00084","Apex Retail",3,2,66000,null],[1,"SO-01118","Shree Motors",2,7,66000,null],[0,"INV-00800","Indus Infotech",0,7,65000,136],[4,"INV-00067","Zenith Retail",0,1,65000,null],[0,"INV-00682","Sunrise Pharma",1,6,65000,166],[1,"SO-00729","Apex Retail",3,2,65000,null],[1,"SO-00592","Nova Hospitals",3,4,65000,null],[0,"INV-00228","Zenith Motors",0,2,65000,285],[0,"INV-00757","Vertex Infotech",3,7,65000,143],[4,"INV-00844","Lotus Retail",3,7,65000,null],[4,"INV-00073","Metro Foods",2,1,65000,null],[0,"INV-01312","Orbit Traders",3,11,65000,26],[0,"INV-00984","Metro Hospitals",3,8,65000,79],[1,"SO-01050","Orbit Systems",1,3,65000,null],[0,"INV-00130","Indus Pharma",0,1,65000,300],[0,"INV-00172","Prime Retail",3,1,64800,276],[0,"INV-00911","Trident Motors",0,8,64800,109],[0,"INV-01355","Crest Pharma",1,11,64800,15],[0,"INV-00669","Crest Systems",1,6,62400,151],[0,"INV-01221","Sunrise Enterprises",0,10,60000,31],[0,"INV-01141","Indus Retail",1,9,60000,63],[0,"INV-01286","Lotus Logistics",3,11,60000,29],[0,"INV-00640","Lotus Foods",1,6,55500,174],[1,"SO-01298","Lotus Foods",1,2,55500,null],[0,"INV-00468","Vertex Foods",1,4,55500,205],[0,"INV-00312","Lotus Retail",3,3,55500,256],[2,"INV-00406","Apex Enterprises",0,4,53370,null],[0,"INV-00715","Nova Hospitals",3,6,50400,159],[4,"INV-00720","Lotus Enterprises",1,7,50400,null],[2,"INV-00426","Galaxy Infotech",2,4,48300,null],[0,"INV-00767","Shree Logistics",0,7,48000,130],[1,"SO-00005","Prime Retail",3,8,48000,null],[1,"SO-01466","Nova Retail",2,7,48000,null],[0,"INV-00531","Vertex Traders",2,5,48000,183],[4,"INV-00336","Indus Retail",1,4,48000,null],[4,"INV-00883","Nova Systems",0,8,48000,null],[1,"SO-00443","Metro Traders",3,7,44000,null],[0,"INV-01198","Galaxy Textiles",3,10,44000,22],[0,"INV-00094","Apex Systems",3,1,44000,324],[0,"INV-01293","Crest Systems",1,11,44000,11],[4,"INV-00807","Shree Foods",1,7,44000,null],[0,"INV-01006","Metro Pharma",2,8,44000,90],[1,"SO-01212","Galaxy Infotech",2,8,43200,null],[1,"SO-00475","Zenith Hospitals",1,7,43200,null],[0,"INV-00106","Nova Traders",2,1,43200,323],[2,"INV-00267","Shree Traders",1,2,40540,null],[2,"INV-00302","Crest Foods",1,3,39300,null],[0,"INV-00946","Galaxy Pharma",1,8,38400,73],[2,"INV-00832","Galaxy Systems",3,7,37690,null],[1,"SO-00824","Apex Logistics",2,5,37000,null],[1,"SO-00704","Trident Builders",1,9,37000,null],[0,"INV-01295","Crest Infotech",2,11,36000,29],[0,"INV-00288","Lotus Foods",1,3,36000,265],[0,"INV-01303","Nova Motors",3,11,36000,10],[0,"INV-01395","Zenith Hospitals",1,11,36000,4],[0,"INV-00300","Galaxy Motors",2,3,36000,259],[0,"INV-00310","Pioneer Motors",3,3,36000,258],[2,"INV-00805","Metro Logistics",3,7,35510,null],[2,"INV-00244","Crest Foods",1,2,35250,null],[2,"INV-01135","Trident Traders",0,9,34150,null],[0,"INV-00305","Crest Foods",1,3,33600,246],[2,"INV-00242","Sunrise Logistics",2,2,32990,null],[2,"INV-01400","Vertex Builders",1,11,32500,null],[2,"INV-00542","Crest Textiles",1,5,30930,null],[3,"SO-00861","Pioneer Builders",1,1,29600,null],[2,"INV-00203","Nova Builders",2,2,29570,null],[2,"INV-00169","Trident Builders",1,1,29280,null],[2,"INV-01314","Trident Systems",1,11,27750,null],[2,"INV-01103","Pioneer Motors",3,9,27060,null],[3,"SO-00417","Prime Logistics",0,10,26000,null],[3,"SO-01312","Prime Systems",2,5,26000,null],[2,"INV-00291","Pioneer Traders",1,3,25490,null],[2,"INV-00581","Pioneer Hospitals",0,5,25350,null],[2,"INV-00920","Nova Retail",2,8,24410,null],[0,"INV-00487","Metro Traders",3,4,24000,199],[1,"SO-00701","Zenith Retail",0,5,24000,null],[4,"INV-00124","Apex Retail",3,1,24000,null],[2,"INV-00965","Trident Enterprises",1,8,23250,null],[3,"SO-00549","Lotus Enterprises",1,6,22680,null],[1,"SO-00518","Metro Traders",3,3,22000,null],[1,"SO-01159","Sunrise Enterprises",0,2,22000,null],[1,"SO-00021","Apex Enterprises",0,4,22000,null],[0,"INV-01250","Orbit Retail",0,10,22000,42],[3,"SO-00064","Nova Hospitals",3,11,20520,null],[2,"INV-00155","Indus Systems",2,1,20420,null],[2,"INV-00875","Lotus Infotech",0,8,20410,null],[0,"INV-01159","Apex Motors",0,10,19800,56],[2,"INV-01156","Vertex Motors",1,9,19530,null],[3,"SO-00354","Trident Foods",1,7,19420,null],[0,"INV-00449","Sunrise Retail",1,4,18500,195],[0,"INV-01199","Nova Builders",2,10,18500,21],[2,"INV-00258","Crest Retail",1,3,18330,null],[3,"SO-01410","Galaxy Systems",3,3,18000,null],[2,"INV-00447","Shree Motors",2,4,17890,null],[2,"INV-01299","Shree Pharma",1,11,17700,null],[2,"INV-00083","Shree Foods",1,1,16980,null],[0,"INV-01274","Zenith Enterprises",3,10,16650,34],[2,"INV-00485","Galaxy Motors",2,5,16570,null],[2,"INV-00360","Nova Retail",2,3,16050,null],[2,"INV-01279","Apex Systems",3,10,15770,null],[3,"SO-01048","Apex Retail",3,9,15360,null],[2,"INV-00867","Trident Retail",1,7,14940,null],[3,"SO-01304","Vertex Traders",2,11,14400,null],[2,"INV-00045","Orbit Traders",3,0,14090,null],[3,"SO-01345","Metro Logistics",3,2,13880,null],[2,"INV-00650","Crest Enterprises",2,6,13440,null],[3,"SO-01097","Sunrise Infotech",0,10,13200,null],[3,"SO-00004","Galaxy Traders",0,1,12950,null],[2,"INV-01197","Zenith Foods",0,10,12690,null],[2,"INV-00533","Shree Textiles",0,5,12290,null],[1,"SO-00179","Apex Logistics",2,2,12000,null],[0,"INV-00678","Shree Infotech",2,6,12000,166],[0,"INV-01328","Pioneer Foods",2,11,12000,19],[1,"SO-00532","Metro Logistics",3,10,12000,null],[0,"INV-00900","Metro Foods",2,8,12000,114],[0,"INV-00603","Trident Traders",0,5,12000,183],[2,"INV-00957","Nova Textiles",0,8,11450,null],[2,"INV-01126","Pioneer Systems",0,9,11280,null],[2,"INV-01174","Prime Hospitals",3,10,11220,null],[2,"INV-01183","Metro Hospitals",3,10,11140,null],[3,"SO-00382","Trident Enterprises",1,6,11100,null],[3,"SO-00336","Lotus Pharma",0,10,11100,null],[2,"INV-00416","Apex Logistics",2,4,10680,null],[2,"INV-00968","Shree Motors",2,8,10110,null],[2,"INV-01225","Apex Retail",3,10,10080,null],[3,"SO-00059","Pioneer Traders",1,6,9900,null],[3,"SO-00082","Metro Pharma",2,5,9900,null],[3,"SO-00342","Galaxy Retail",3,7,9750,null],[3,"SO-00069","Shree Pharma",1,5,9720,null],[2,"INV-01001","Zenith Motors",0,8,9570,null],[2,"INV-01089","Zenith Motors",0,9,9440,null],[2,"INV-01114","Sunrise Logistics",2,9,8910,null],[3,"SO-00134","Galaxy Textiles",3,10,8800,null],[3,"SO-01263","Crest Textiles",1,7,8800,null],[3,"SO-00814","Apex Logistics",2,6,8320,null],[3,"SO-00667","Shree Textiles",0,1,8320,null],[2,"INV-00877","Pioneer Systems",0,8,8200,null],[3,"SO-00461","Apex Enterprises",0,1,7920,null],[2,"INV-00760","Vertex Builders",1,7,7800,null],[2,"INV-00665","Trident Enterprises",1,6,7610,null],[2,"INV-00318","Crest Traders",2,3,7430,null],[2,"INV-00152","Galaxy Retail",3,1,7360,null],[3,"SO-00449","Prime Retail",3,1,7200,null],[3,"SO-00954","Trident Motors",0,11,7200,null],[2,"INV-00991","Indus Systems",2,8,7060,null],[2,"INV-01399","Pioneer Traders",1,11,6990,null],[3,"SO-01499","Crest Textiles",1,8,6720,null],[2,"INV-01099","Trident Hospitals",2,9,6280,null],[2,"INV-00564","Apex Hospitals",2,5,5360,null],[2,"INV-01105","Zenith Retail",0,9,5300,null],[2,"INV-01059","Apex Foods",2,9,5290,null],[2,"INV-00687","Indus Systems",2,6,5090,null],[2,"INV-00123","Apex Retail",3,1,4800,null],[2,"INV-01322","Trident Pharma",2,11,4760,null],[2,"INV-00668","Vertex Foods",1,6,4610,null],[2,"INV-00286","Shree Pharma",1,3,4570,null],[2,"INV-00524","Lotus Logistics",3,5,4500,null],[3,"SO-00775","Trident Retail",1,7,4320,null],[2,"INV-00960","Zenith Hospitals",1,8,4240,null],[3,"SO-01171","Crest Retail",1,6,3700,null],[2,"INV-01182","Crest Pharma",1,10,3650,null],[3,"SO-01325","Prime Infotech",3,0,3600,null],[2,"INV-00306","Zenith Foods",0,3,3390,null],[3,"SO-01053","Metro Foods",2,9,3300,null],[2,"INV-00050","Sunrise Foods",3,0,2940,null],[2,"INV-01246","Lotus Pharma",0,10,2870,null],[2,"INV-00915","Apex Motors",0,8,2810,null],[3,"SO-01172","Apex Motors",0,9,2200,null],[3,"SO-00706","Nova Hospitals",3,9,2200,null],[2,"INV-00662","Crest Retail",1,6,2110,null],[3,"SO-00830","Zenith Enterprises",3,10,1850,null],[3,"SO-01248","Zenith Builders",3,7,1850,null]],"validation":[["Unbilled orders",42,42],["Duplicate invoices",15,15],["Under-billed orders",34,34],["Short payments",68,68]],"sql":{"01_create_tables.sql":"-- =============================================================\n-- 01  Tables and helper views\n-- Database: SQLite (the same SQL runs in MySQL/PostgreSQL with\n-- small date-function changes, noted where they appear)\n-- =============================================================\n\nDROP VIEW IF EXISTS invoice_balance;\nDROP VIEW IF EXISTS primary_invoices;\nDROP TABLE IF EXISTS payments;\nDROP TABLE IF EXISTS invoices;\nDROP TABLE IF EXISTS orders;\nDROP TABLE IF EXISTS customers;\n\nCREATE TABLE customers (\n    customer_id        TEXT PRIMARY KEY,\n    customer_name      TEXT NOT NULL,\n    region             TEXT NOT NULL,\n    city               TEXT,\n    payment_terms_days INTEGER NOT NULL\n);\n\nCREATE TABLE orders (\n    order_id      TEXT PRIMARY KEY,\n    customer_id   TEXT NOT NULL REFERENCES customers(customer_id),\n    order_date    DATE NOT NULL,\n    product       TEXT NOT NULL,\n    quantity      INTEGER NOT NULL,\n    unit_price    INTEGER NOT NULL,\n    order_amount  INTEGER NOT NULL,      -- INR\n    status        TEXT NOT NULL          -- Delivered / Cancelled\n);\n\nCREATE TABLE invoices (\n    invoice_id      TEXT PRIMARY KEY,\n    order_id        TEXT NOT NULL REFERENCES orders(order_id),\n    customer_id     TEXT NOT NULL REFERENCES customers(customer_id),\n    invoice_date    DATE NOT NULL,\n    due_date        DATE NOT NULL,\n    invoice_amount  INTEGER NOT NULL     -- INR\n);\n\nCREATE TABLE payments (\n    payment_id    TEXT PRIMARY KEY,\n    invoice_id    TEXT NOT NULL REFERENCES invoices(invoice_id),\n    payment_date  DATE NOT NULL,\n    amount_paid   INTEGER NOT NULL,      -- INR\n    method        TEXT\n);\n\n-- The first invoice raised for each order is the real one.\n-- Any later invoice for the same order is a duplicate (see 03).\nCREATE VIEW primary_invoices AS\nSELECT *\nFROM invoices\nWHERE invoice_id IN (SELECT MIN(invoice_id) FROM invoices GROUP BY order_id);\n\n-- One row per real invoice with the total received against it.\n-- LEFT JOIN keeps invoices that have no payment at all.\nCREATE VIEW invoice_balance AS\nSELECT  i.invoice_id,\n        i.order_id,\n        i.customer_id,\n        i.invoice_date,\n        i.due_date,\n        i.invoice_amount,\n        COALESCE(SUM(p.amount_paid), 0)                    AS total_paid,\n        i.invoice_amount - COALESCE(SUM(p.amount_paid), 0) AS balance\nFROM primary_invoices i\nLEFT JOIN payments p ON p.invoice_id = i.invoice_id\nGROUP BY i.invoice_id, i.order_id, i.customer_id,\n         i.invoice_date, i.due_date, i.invoice_amount;\n","02_unbilled_orders.sql":"-- =============================================================\n-- 02  Unbilled orders\n-- Delivered orders with no invoice: goods went out, no bill went out.\n-- Cancelled orders are excluded because they should not be billed.\n-- =============================================================\nSELECT  o.order_id,\n        o.customer_id,\n        c.customer_name,\n        c.region,\n        o.order_date,\n        o.product,\n        o.order_amount AS amount_at_risk\nFROM orders o\nJOIN customers c      ON c.customer_id = o.customer_id\nLEFT JOIN invoices i  ON i.order_id   = o.order_id\nWHERE o.status = 'Delivered'\n  AND i.invoice_id IS NULL          -- no matching invoice found\nORDER BY amount_at_risk DESC;\n","03_duplicate_invoices.sql":"-- =============================================================\n-- 03  Duplicate invoices\n-- Orders that were invoiced more than once. The first invoice is\n-- kept; every later one is flagged so finance can cancel it.\n-- These overstate receivables and annoy customers.\n-- =============================================================\nSELECT  i.invoice_id        AS duplicate_invoice_id,\n        d.first_invoice_id  AS original_invoice_id,\n        i.order_id,\n        i.customer_id,\n        c.customer_name,\n        c.region,\n        i.invoice_date,\n        i.invoice_amount    AS amount_overstated\nFROM invoices i\nJOIN (\n        SELECT  order_id,\n                MIN(invoice_id) AS first_invoice_id,\n                COUNT(*)        AS invoice_count\n        FROM invoices\n        GROUP BY order_id\n        HAVING COUNT(*) > 1                 -- billed more than once\n     ) d ON d.order_id = i.order_id\nJOIN customers c ON c.customer_id = i.customer_id\nWHERE i.invoice_id <> d.first_invoice_id\nORDER BY i.invoice_amount DESC;\n","04_under_billed_orders.sql":"-- =============================================================\n-- 04  Under-billed orders\n-- The invoice is for less than the order value, usually a wrong\n-- discount or price picked at billing time.\n-- =============================================================\nSELECT  o.order_id,\n        i.invoice_id,\n        o.customer_id,\n        c.customer_name,\n        c.region,\n        o.order_date,\n        o.product,\n        o.order_amount,\n        i.invoice_amount,\n        o.order_amount - i.invoice_amount AS amount_at_risk,\n        ROUND(100.0 * (o.order_amount - i.invoice_amount) / o.order_amount, 1)\n                                          AS pct_under_billed\nFROM orders o\nJOIN primary_invoices i ON i.order_id = o.order_id\nJOIN customers c        ON c.customer_id = o.customer_id\nWHERE i.invoice_amount < o.order_amount\nORDER BY amount_at_risk DESC;\n","05_short_payments.sql":"-- =============================================================\n-- 05  Short payments\n-- The customer paid something, but less than the invoice amount,\n-- and the due date has passed (run date 30 Apr 2026).\n-- Uses the invoice_balance view, which adds up split payments.\n-- =============================================================\nSELECT  b.invoice_id,\n        b.order_id,\n        b.customer_id,\n        c.customer_name,\n        c.region,\n        b.invoice_date,\n        b.due_date,\n        b.invoice_amount,\n        b.total_paid,\n        b.balance AS amount_at_risk\nFROM invoice_balance b\nJOIN customers c ON c.customer_id = b.customer_id\nWHERE b.total_paid > 0\n  AND b.total_paid < b.invoice_amount\n  AND b.due_date < '2026-04-30'     -- balance is past due\nORDER BY amount_at_risk DESC;\n","06_overdue_aging.sql":"-- =============================================================\n-- 06  Overdue invoices with no payment, grouped into aging buckets\n-- Reconciliation run date: 30 Apr 2026 (end of the month after FY 2025-26)\n-- julianday() is SQLite. MySQL: DATEDIFF('2026-04-30', due_date)\n--                       PostgreSQL: DATE '2026-04-30' - due_date\n-- =============================================================\nSELECT  b.invoice_id,\n        b.order_id,\n        b.customer_id,\n        c.customer_name,\n        c.region,\n        b.invoice_date,\n        b.due_date,\n        b.invoice_amount AS amount_at_risk,\n        CAST(julianday('2026-04-30') - julianday(b.due_date) AS INTEGER) AS days_overdue,\n        CASE\n            WHEN julianday('2026-04-30') - julianday(b.due_date) <= 30 THEN '1-30 days'\n            WHEN julianday('2026-04-30') - julianday(b.due_date) <= 60 THEN '31-60 days'\n            WHEN julianday('2026-04-30') - julianday(b.due_date) <= 90 THEN '61-90 days'\n            ELSE '90+ days'\n        END AS aging_bucket\nFROM invoice_balance b\nJOIN customers c ON c.customer_id = b.customer_id\nWHERE b.total_paid = 0\n  AND b.due_date < '2026-04-30'\nORDER BY days_overdue DESC;\n","07_leakage_summary.sql":"-- =============================================================\n-- 07  One list of every exception, then a summary by cause\n-- Each block re-uses the logic from files 02-06. UNION ALL stacks\n-- them into one table so the dashboard can slice by cause,\n-- region and month.\n-- =============================================================\nDROP VIEW IF EXISTS all_exceptions;\n\nCREATE VIEW all_exceptions AS\n-- Unbilled orders\nSELECT 'Unbilled order' AS cause, o.order_id AS record_id, o.customer_id,\n       substr(o.order_date, 1, 7) AS month, o.order_amount AS amount\nFROM orders o\nLEFT JOIN invoices i ON i.order_id = o.order_id\nWHERE o.status = 'Delivered' AND i.invoice_id IS NULL\n\nUNION ALL\n-- Under-billed orders\nSELECT 'Under-billed', o.order_id, o.customer_id,\n       substr(o.order_date, 1, 7), o.order_amount - i.invoice_amount\nFROM orders o\nJOIN primary_invoices i ON i.order_id = o.order_id\nWHERE i.invoice_amount < o.order_amount\n\nUNION ALL\n-- Short payments\nSELECT 'Short payment', b.invoice_id, b.customer_id,\n       substr(b.invoice_date, 1, 7), b.balance\nFROM invoice_balance b\nWHERE b.total_paid > 0 AND b.total_paid < b.invoice_amount\n  AND b.due_date < '2026-04-30'\n\nUNION ALL\n-- Overdue with nothing paid\nSELECT 'Overdue, unpaid', b.invoice_id, b.customer_id,\n       substr(b.invoice_date, 1, 7), b.invoice_amount\nFROM invoice_balance b\nWHERE b.total_paid = 0 AND b.due_date < '2026-04-30'\n\nUNION ALL\n-- Duplicate invoices (overstated receivable, to be cancelled)\nSELECT 'Duplicate invoice', i.invoice_id, i.customer_id,\n       substr(i.invoice_date, 1, 7), i.invoice_amount\nFROM invoices i\nWHERE i.invoice_id NOT IN (SELECT invoice_id FROM primary_invoices);\n\n-- Summary by cause\nSELECT  cause,\n        COUNT(*)    AS exceptions,\n        SUM(amount) AS total_amount\nFROM all_exceptions\nGROUP BY cause\nORDER BY total_amount DESC;\n"},"counts":{"customers":120,"orders":1500,"invoices":1414,"payments":1425}}</script>
+<script type="application/json" id="p2-json">{"products":["Credit reporting","Debt collection","Credit card","Checking or savings account","Mortgage","Money transfer","Student loan","Vehicle loan or lease"],"channels":["Web","Referral","Phone","Email","Postal mail"],"months":["2025-01","2025-02","2025-03","2025-04","2025-05","2025-06","2025-07","2025-08","2025-09","2025-10","2025-11","2025-12"],"cube":[[0,3,27,27,0],[0,2,40,40,1],[0,0,101,100,12],[0,1,55,55,14],[0,5,30,30,3],[0,4,19,18,0],[0,6,16,16,5],[0,7,13,12,1],[1,3,37,37,2],[1,2,37,37,3],[1,0,108,106,22],[1,1,48,47,9],[1,5,28,28,6],[1,4,30,30,5],[1,6,12,12,2],[1,7,9,9,1],[2,3,41,41,1],[2,2,37,37,5],[2,0,129,129,22],[2,1,67,67,14],[2,5,22,22,6],[2,4,22,22,4],[2,6,12,12,1],[2,7,14,14,1],[3,3,38,38,3],[3,2,43,43,3],[3,0,126,125,20],[3,1,62,61,15],[3,5,18,17,8],[3,4,29,28,4],[3,6,13,13,3],[3,7,23,23,3],[4,3,44,44,0],[4,2,51,51,6],[4,0,130,130,28],[4,1,52,52,8],[4,5,30,30,3],[4,4,29,29,7],[4,6,10,10,1],[4,7,19,19,1],[5,3,48,48,4],[5,2,48,48,4],[5,0,122,122,22],[5,1,66,65,15],[5,5,31,31,6],[5,4,32,32,5],[5,6,16,16,0],[5,7,15,15,2],[6,3,40,40,1],[6,2,60,60,6],[6,0,142,142,19],[6,1,65,65,25],[6,5,30,30,7],[6,4,26,26,3],[6,6,19,19,2],[6,7,13,13,1],[7,3,43,43,4],[7,2,62,62,5],[7,0,259,258,67],[7,1,63,63,15],[7,5,27,27,7],[7,4,37,37,9],[7,6,13,12,2],[7,7,12,12,3],[8,3,62,61,6],[8,2,70,70,4],[8,0,269,268,82],[8,1,49,49,9],[8,5,32,32,6],[8,4,28,28,3],[8,6,21,21,2],[8,7,19,19,2],[9,3,45,45,8],[9,2,47,47,5],[9,0,243,242,66],[9,1,57,57,12],[9,5,28,28,7],[9,4,47,47,7],[9,6,23,23,1],[9,7,17,17,3],[10,3,28,28,4],[10,2,61,61,6],[10,0,158,157,21],[10,1,54,53,11],[10,5,37,37,9],[10,4,40,39,9],[10,6,24,24,4],[10,7,10,10,0],[11,3,36,30,1],[11,2,50,40,2],[11,0,150,118,9],[11,1,62,48,10],[11,5,36,27,4],[11,4,28,23,4],[11,6,14,12,1],[11,7,11,8,0]],"chan":[[-1,0,3365,556,6.0],[-1,1,430,68,8.0],[-1,2,390,68,6.0],[-1,3,283,49,7.0],[-1,4,248,64,12.0],[0,0,1334,272,6.0],[0,1,175,34,8.0],[0,2,157,31,6.0],[0,3,117,23,7.0],[0,4,114,30,12.0],[1,0,495,109,6.0],[1,1,55,12,9.0],[1,2,58,15,6.5],[1,3,44,11,8.0],[1,4,30,10,12.5],[2,0,436,32,6.0],[2,1,62,8,8.0],[2,2,39,3,6.0],[2,3,33,1,6.0],[2,4,26,6,12.0],[3,0,349,26,6.0],[3,1,41,1,8.0],[3,2,45,0,6.0],[3,3,27,3,6.0],[3,4,20,4,11.5],[4,0,247,43,7.0],[4,1,37,6,9.0],[4,2,25,3,5.0],[4,3,26,3,7.0],[4,4,24,5,12.5],[5,0,245,47,6.0],[5,1,28,6,9.0],[5,2,34,10,7.5],[5,3,17,4,7.0],[5,4,15,5,13.0],[6,0,137,15,6.0],[6,1,19,1,8.0],[6,2,13,3,7.0],[6,3,8,2,9.0],[6,4,13,3,12.0],[7,0,122,12,5.5],[7,1,13,0,5.0],[7,2,19,3,7.0],[7,3,11,2,9.0],[7,4,6,1,13.0]],"pstats":[[-1,4816,7.0,192],[0,1937,7.0,68],[1,700,7.0,34],[2,606,6.0,25],[3,489,6.0,17],[4,367,7.0,13],[5,349,6.0,23],[6,193,7.0,7],[7,175,6.0,5]],"issues":[[0,"Incorrect information on your report",1181,215,18.2,"Fix first"],[0,"Problem with a company's investigation",446,140,31.4,"Fix first"],[1,"Attempts to collect debt not owed",354,100,28.2,"Fix first"],[5,"Fraud or scam",147,48,32.7,"Fix first"],[1,"Communication tactics",170,35,20.6,"Fix first"],[0,"Improper use of your report",253,33,13.0,"Reduce volume"],[4,"Struggling to pay mortgage",140,29,20.7,"Fix process"],[2,"Problem with a purchase shown on your statement",274,26,9.5,"Reduce volume"],[4,"Trouble during payment process",140,24,17.1,"Fix process"],[1,"Written notification about debt",155,22,14.2,"Reduce volume"],[5,"Money was not received",123,20,16.3,"Monitor"],[3,"Managing an account",268,18,6.7,"Reduce volume"],[6,"Dealing with your lender or servicer",125,15,12.0,"Monitor"],[2,"Fees or interest",171,14,8.2,"Reduce volume"],[7,"Managing the loan or lease",119,14,11.8,"Monitor"],[3,"Closing an account",89,11,12.4,"Monitor"],[2,"Getting a credit card",149,10,6.7,"Reduce volume"],[6,"Struggling to repay your loan",63,9,14.3,"Monitor"],[4,"Applying for a mortgage",77,6,7.8,"Monitor"],[3,"Opening an account",122,5,4.1,"Monitor"],[7,"Problems at the end of the loan or lease",52,4,7.7,"Monitor"],[5,"Other transaction problem",64,3,4.7,"Monitor"]],"code":{"Load and check":"import pandas as pd\nimport matplotlib.pyplot as plt\n\nBLUE, ORANGE, GREY = \"#257de0\", \"#f47230\", \"#8a94a6\"\nplt.rcParams.update({\"figure.dpi\": 110, \"axes.spines.top\": False, \"axes.spines.right\": False,\n                     \"axes.grid\": True, \"grid.color\": \"#e7e7e7\", \"axes.axisbelow\": True,\n                     \"font.size\": 10})\n\nraw = pd.read_csv(\"../data/raw/complaints_raw.csv\", dtype={\"complaint_id\": str})\nprint(raw.shape)\nraw.head()\n\nquality = pd.DataFrame({\n    \"missing_values\": raw.isna().sum(),\n    \"distinct_values\": raw.nunique(),\n})\nprint(\"Exact duplicate rows:\", raw.duplicated().sum())\nprint(\"Spellings of 'product':\", raw[\"product\"].nunique(), \"(should be 8)\")\nprint(\"Spellings of 'submitted_via':\", raw[\"submitted_via\"].nunique(), \"(should be 5)\")\nprint(\"Dates written as MM/DD/YYYY:\", raw[\"date_received\"].str.contains(\"/\").sum())\nquality","Clean":"df = raw.drop_duplicates().copy()\nprint(\"Rows after removing duplicates:\", len(df), f\"({len(raw) - len(df)} removed)\")\n\nfor col in [\"product\", \"submitted_via\"]:\n    df[col] = df[col].str.strip().str.capitalize()\n\niso = pd.to_datetime(df[\"date_received\"], format=\"%Y-%m-%d\", errors=\"coerce\")\nus = pd.to_datetime(df[\"date_received\"], format=\"%m/%d/%Y\", errors=\"coerce\")\ndf[\"date_received\"] = iso.fillna(us)\ndf[\"date_responded\"] = pd.to_datetime(df[\"date_responded\"], format=\"%Y-%m-%d\", errors=\"coerce\")\n\ndf[\"state\"] = df[\"state\"].fillna(\"Unknown\")\ndf[\"issue\"] = df[\"issue\"].fillna(\"Not specified\")\n\nAS_OF = pd.Timestamp(\"2025-12-31\")                     # data extract date\ndf[\"response_days\"] = (df[\"date_responded\"] - df[\"date_received\"]).dt.days\ndays_open = (AS_OF - df[\"date_received\"]).dt.days\nstill_open = df[\"date_responded\"].isna()\n\n# A complaint still open after 15 days is already late, so it counts as delayed.\n# Open for 15 days or less: we can't know yet, so it stays out of the delay rate.\ndf[\"is_delayed\"] = df[\"response_days\"].gt(15) | (still_open & days_open.gt(15))\ndf[\"timing_known\"] = df[\"response_days\"].ge(0) | (still_open & days_open.gt(15))\ndf[\"month\"] = df[\"date_received\"].dt.to_period(\"M\").astype(str)\n\nprint(\"Products now:\", df[\"product\"].nunique(), \"| Channels now:\", df[\"submitted_via\"].nunique())\nprint(\"Unreadable dates left:\", df[\"date_received\"].isna().sum())\nprint(\"Impossible reply dates (kept out of timing):\",\n      (df[\"response_days\"] < 0).sum())\nprint(\"Still open at 31 Dec:\", still_open.sum(), f\"({(still_open & days_open.gt(15)).sum()} of them open over 15 days)\")","Response time":"replied = df[df[\"response_days\"].ge(0)]     # for reply-time figures\ntimed = df[df[\"timing_known\"]]              # for delay rates\nsummary = pd.Series({\n    \"Complaints (clean)\": len(df),\n    \"Replied, with valid dates\": len(replied),\n    \"Median days to reply\": replied[\"response_days\"].median(),\n    \"Average days to reply\": round(replied[\"response_days\"].mean(), 1),\n    \"Delayed (>15 days or still open past 15)\": int(timed[\"is_delayed\"].sum()),\n    \"Delayed share %\": round(100 * timed[\"is_delayed\"].mean(), 1),\n})\nsummary","Delay by product":"by_product = (timed.groupby(\"product\")\n                .agg(complaints=(\"complaint_id\", \"count\"),\n                     delayed_pct=(\"is_delayed\", \"mean\"))\n                .join(replied.groupby(\"product\")[\"response_days\"].median().rename(\"median_days\"))\n                .sort_values(\"delayed_pct\", ascending=False))\nby_product[\"delayed_pct\"] = (by_product[\"delayed_pct\"] * 100).round(1)\n\nfig, ax = plt.subplots(figsize=(8, 3.4))\nax.barh(by_product.index[::-1], by_product[\"delayed_pct\"][::-1], color=ORANGE, height=0.55)\nax.set_title(\"Share of replies taking over 15 days, by product (%)\", loc=\"left\")\nplt.tight_layout()\nplt.show()\nby_product","Priority matrix":"issues = (timed[timed[\"issue\"] != \"Not specified\"]\n            .groupby([\"product\", \"issue\"])\n            .agg(complaints=(\"complaint_id\", \"count\"),\n                 delayed=(\"is_delayed\", \"sum\"))\n            .reset_index())\nissues[\"delayed_pct\"] = (100 * issues[\"delayed\"] / issues[\"complaints\"]).round(1)\nissues[\"priority_score\"] = issues[\"delayed\"]\nissues = issues.sort_values(\"priority_score\", ascending=False)\n\nvol_cut = issues[\"complaints\"].median()\ndelay_cut = round(100 * timed[\"is_delayed\"].mean(), 1)   # company-wide delay rate\nissues[\"quadrant\"] = \"Monitor\"\nissues.loc[(issues[\"complaints\"] >= vol_cut) & (issues[\"delayed_pct\"] >= delay_cut), \"quadrant\"] = \"Fix first\"\nissues.loc[(issues[\"complaints\"] < vol_cut) & (issues[\"delayed_pct\"] >= delay_cut), \"quadrant\"] = \"Fix process\"\nissues.loc[(issues[\"complaints\"] >= vol_cut) & (issues[\"delayed_pct\"] < delay_cut), \"quadrant\"] = \"Reduce volume\"\n\nfig, ax = plt.subplots(figsize=(7.5, 4.2))\nhot = issues[\"quadrant\"] == \"Fix first\"\nax.scatter(issues.loc[~hot, \"complaints\"], issues.loc[~hot, \"delayed_pct\"], s=40, color=GREY, label=\"Other issues\")\nax.scatter(issues.loc[hot, \"complaints\"], issues.loc[hot, \"delayed_pct\"], s=60, color=ORANGE, label=\"Fix first\")\nax.axvline(vol_cut, color=\"#c2c2c2\", lw=1)\nax.axhline(delay_cut, color=\"#c2c2c2\", lw=1)\nax.set_xscale(\"log\")\nax.set_xlabel(\"Complaints in 2025 (log scale)\")\nax.set_ylabel(\"Replies over 15 days (%)\")\nax.set_title(\"Priority matrix by issue\", loc=\"left\")\nax.legend(frameon=False)\nplt.tight_layout()\nplt.show()\nissues.head(8)"},"delayCut":17.1,"volCut":143.5}</script>
+<script>
+(function () {
+  "use strict";
+  var P1 = JSON.parse(document.getElementById("p1-json").textContent);
+  var P2 = JSON.parse(document.getElementById("p2-json").textContent);
+  var NS = "http://www.w3.org/2000/svg";
+  var MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+
+  /* ---------- formatting ---------- */
+  function inr(n) {
+    var a = Math.abs(n);
+    if (a >= 1e7) return "₹" + (n / 1e7).toFixed(2) + " Cr";
+    if (a >= 1e5) return "₹" + (n / 1e5).toFixed(1) + " L";
+    return "₹" + Math.round(n).toLocaleString("en-IN");
+  }
+  function inrAxis(n) {
+    if (n === 0) return "0";
+    if (n >= 1e7) return (n / 1e7).toFixed(1) + " Cr";
+    if (n >= 1e5) return (Math.round(n / 1e4) / 10) + " L";
+    return Math.round(n / 1000) + "K";
+  }
+  function num(n) { return Math.round(n).toLocaleString("en-IN"); }
+  function pct(x, d) { return (x * 100).toFixed(d == null ? 1 : d) + "%"; }
+  function sum(a) { var s = 0; for (var i = 0; i < a.length; i++) s += a[i]; return s; }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function $(id) { return document.getElementById(id); }
+  function monLabel(ym) { return MON[parseInt(ym.slice(5, 7), 10) - 1]; }
+  function monFull(ym) { return MON[parseInt(ym.slice(5, 7), 10) - 1] + " " + ym.slice(0, 4); }
+
+  /* ---------- tooltip ---------- */
+  var tip = $("tip");
+  function moveTip(x, y) {
+    var tw = tip.offsetWidth, th = tip.offsetHeight, px = x + 14, py = y - th - 12;
+    if (px + tw > window.innerWidth - 8) px = x - tw - 14;
+    if (px < 8) px = 8;
+    if (py < 8) py = y + 16;
+    tip.style.transform = "translate(" + px + "px," + py + "px)";
+  }
+  function showTip(html, x, y) { tip.innerHTML = html; tip.hidden = false; moveTip(x, y); }
+  function hideTip() { tip.hidden = true; }
+  function bindTip(node, html, label) {
+    node.setAttribute("tabindex", "0");
+    node.setAttribute("role", "img");
+    node.setAttribute("aria-label", label || html.replace(/<[^>]+>/g, " "));
+    node.addEventListener("pointerenter", function (e) { showTip(html, e.clientX, e.clientY); });
+    node.addEventListener("pointermove", function (e) { moveTip(e.clientX, e.clientY); });
+    node.addEventListener("pointerleave", hideTip);
+    node.addEventListener("focus", function () { var r = node.getBoundingClientRect(); showTip(html, r.left + r.width / 2, r.top); });
+    node.addEventListener("blur", hideTip);
+  }
+  window.addEventListener("scroll", hideTip, { passive: true });
+
+  /* ---------- svg helpers ---------- */
+  function el(tag, attrs, parent) {
+    var e = document.createElementNS(NS, tag);
+    for (var k in attrs) { if (k === "text") e.textContent = attrs[k]; else e.setAttribute(k, attrs[k]); }
+    if (parent) parent.appendChild(e);
+    return e;
+  }
+  function svgIn(box, h) {
+    var w = Math.floor(box.clientWidth);
+    if (!w) return null;
+    box.innerHTML = "";
+    var s = el("svg", { viewBox: "0 0 " + w + " " + h, width: w, height: h }, box);
+    return [s, w];
+  }
+  function niceTicks(max, n) {
+    if (max <= 0) return [0, 1];
+    var raw = max / n, p = Math.pow(10, Math.floor(Math.log10(raw))), f = raw / p;
+    var st = (f <= 1 ? 1 : f <= 2 ? 2 : f <= 2.5 ? 2.5 : f <= 5 ? 5 : 10) * p;
+    var top = Math.ceil(max / st - 1e-9) * st, t = [];
+    for (var v = 0; v <= top + st / 1e6; v += st) t.push(+v.toFixed(8));
+    return t;
+  }
+  function hbarPath(x, y, w, h) {
+    var r = Math.min(4, w, h / 2);
+    return "M" + x + "," + y + "H" + (x + w - r) + "A" + r + "," + r + " 0 0 1 " + (x + w) + "," + (y + r) +
+      "V" + (y + h - r) + "A" + r + "," + r + " 0 0 1 " + (x + w - r) + "," + (y + h) + "H" + x + "Z";
+  }
+  function colPath(x, yt, w, yb) {
+    var r = Math.min(4, w / 2, yb - yt);
+    return "M" + x + "," + yb + "V" + (yt + r) + "A" + r + "," + r + " 0 0 1 " + (x + r) + "," + yt +
+      "H" + (x + w - r) + "A" + r + "," + r + " 0 0 1 " + (x + w) + "," + (yt + r) + "V" + yb + "Z";
+  }
+  function table(target, head, rows, numCols) {
+    var h = "<table><thead><tr>" + head.map(function (c, i) { return "<th" + (numCols.indexOf(i) > -1 ? ' class="n"' : "") + ">" + c + "</th>"; }).join("") + "</tr></thead><tbody>";
+    rows.forEach(function (r) { h += "<tr>" + r.map(function (c, i) { return "<td" + (numCols.indexOf(i) > -1 ? ' class="n"' : "") + ">" + c + "</td>"; }).join("") + "</tr>"; });
+    target.innerHTML = h + "</tbody></table>";
+  }
+
+  /* ---------- chart: horizontal bars ---------- */
+  function hbar(box, items, fmt) {
+    var rowH = 46, h = items.length * rowH + 2, r = svgIn(box, h); if (!r) return;
+    var s = r[0], w = r[1], max = Math.max.apply(null, items.map(function (d) { return d.value; }).concat([1]));
+    var valW = 76, sc = (w - valW - 2) / max;
+    el("line", { x1: 0.5, x2: 0.5, y1: 0, y2: h, "class": "g-base" }, s);
+    items.forEach(function (d, i) {
+      var y = i * rowH, g = el("g", { "class": "mark" }, s);
+      el("rect", { x: 0, y: y, width: w, height: rowH - 4, fill: "transparent" }, g);
+      el("text", { x: 8, y: y + 14, "class": "t-lab", text: d.label }, g);
+      var bw = d.value > 0 ? Math.max(2, d.value * sc) : 0;
+      if (bw) el("path", { d: hbarPath(1, y + 21, bw, 16), style: "fill:" + (d.color || "var(--s1)") }, g);
+      el("text", { x: bw + 8, y: y + 33.5, "class": "t-val", text: fmt(d.value) }, g);
+      bindTip(g, d.tip);
+    });
+  }
+
+  /* ---------- chart: columns ---------- */
+  function cols(box, items, o) {
+    var h = o.h || 220, r = svgIn(box, h); if (!r) return;
+    var s = r[0], w = r[1], L = 46, R = 6, T = 20, B = 26, pw = w - L - R, ph = h - T - B;
+    var max = Math.max.apply(null, items.map(function (d) { return d.value; }).concat([1]));
+    var tk = niceTicks(max, 4), top = tk[tk.length - 1];
+    function y(v) { return T + ph - (v / top) * ph; }
+    tk.forEach(function (v) {
+      el("line", { x1: L, x2: w - R, y1: y(v) + 0.5, y2: y(v) + 0.5, "class": v === 0 ? "g-base" : "g-grid" }, s);
+      el("text", { x: L - 8, y: y(v) + 4, "class": "t-tick", "text-anchor": "end", text: o.axis(v) }, s);
+    });
+    var band = pw / items.length, bw = Math.min(24, band * 0.6), iMax = 0;
+    items.forEach(function (d, i) { if (d.value > items[iMax].value) iMax = i; });
+    items.forEach(function (d, i) {
+      var cx = L + band * i + band / 2, g = el("g", { "class": "mark" }, s), yt = y(d.value);
+      el("rect", { x: L + band * i, y: T, width: band, height: ph, fill: "transparent" }, g);
+      if (d.value > 0) el("path", { d: colPath(cx - bw / 2, yt, bw, T + ph), style: "fill:" + (d.color || "var(--s1)") }, g);
+      el("text", { x: cx, y: h - 8, "class": "t-tick", "text-anchor": "middle", text: d.label }, s);
+      if (o.labelAll || i === iMax) el("text", { x: cx, y: yt - 7, "class": "t-val", "text-anchor": "middle", text: o.fmt(d.value) }, g);
+      bindTip(g, d.tip);
+    });
+  }
+
+  /* ---------- chart: line ---------- */
+  function line(box, labels, values, o) {
+    var h = o.h || 220, r = svgIn(box, h); if (!r) return;
+    var s = r[0], w = r[1], L = 40, R = 40, T = 22, B = 26, pw = w - L - R, ph = h - T - B;
+    var max = o.yMax || Math.max.apply(null, values.concat(o.ref != null ? [o.ref] : []));
+    var tk = niceTicks(max, 4), top = tk[tk.length - 1], n = values.length, step = pw / (n - 1);
+    function x(i) { return L + i * step; }
+    function y(v) { return T + ph - (v / top) * ph; }
+    if (o.band) {
+      var bx = x(o.band[0]) - step / 2, bx2 = x(o.band[1]) + step / 2;
+      el("rect", { x: bx, y: T - 14, width: bx2 - bx, height: ph + 14, style: "fill:var(--band)" }, s);
+      el("text", { x: bx + 6, y: T - 3, "class": "t-note", text: "Spike" }, s);
+    }
+    tk.forEach(function (v) {
+      el("line", { x1: L, x2: w - R + 30, y1: y(v) + 0.5, y2: y(v) + 0.5, "class": v === 0 ? "g-base" : "g-grid" }, s);
+      el("text", { x: L - 8, y: y(v) + 4, "class": "t-tick", "text-anchor": "end", text: o.axis(v) }, s);
+    });
+    if (o.ref != null) {
+      el("line", { x1: L, x2: w - R, y1: y(o.ref) + 0.5, y2: y(o.ref) + 0.5, "class": "g-ref" }, s);
+    }
+    labels.forEach(function (lb, i) {
+      if (w < 420 && i % 2 === 1) return;
+      el("text", { x: x(i), y: h - 8, "class": "t-tick", "text-anchor": "middle", text: lb }, s);
+    });
+    var d = values.map(function (v, i) { return (i ? "L" : "M") + x(i).toFixed(1) + "," + y(v).toFixed(1); }).join("");
+    el("path", { d: d, fill: "none", style: "stroke:" + o.color, "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" }, s);
+    var cross = el("line", { y1: T, y2: T + ph, "class": "g-ref", visibility: "hidden" }, s);
+    var dot = el("circle", { r: 4.5, style: "fill:" + o.color + ";stroke:var(--surface)", "stroke-width": 2, visibility: "hidden" }, s);
+    var li = n - 1;
+    el("circle", { cx: x(li), cy: y(values[li]), r: 4, style: "fill:" + o.color + ";stroke:var(--surface)", "stroke-width": 2 }, s);
+    el("text", { x: x(li) + 8, y: y(values[li]) + 4, "class": "t-val", text: o.fmt(values[li]) }, s);
+    var hit = el("rect", { x: L - step / 2, y: T, width: pw + step, height: ph, fill: "transparent" }, s);
+    hit.addEventListener("pointermove", function (e) {
+      var rect = s.getBoundingClientRect(), px = (e.clientX - rect.left) * (w / rect.width);
+      var i = Math.max(0, Math.min(n - 1, Math.round((px - L) / step)));
+      cross.setAttribute("x1", x(i) + 0.5); cross.setAttribute("x2", x(i) + 0.5); cross.setAttribute("visibility", "visible");
+      dot.setAttribute("cx", x(i)); dot.setAttribute("cy", y(values[i])); dot.setAttribute("visibility", "visible");
+      showTip(o.tips[i], e.clientX, e.clientY);
+    });
+    hit.addEventListener("pointerleave", function () { cross.setAttribute("visibility", "hidden"); dot.setAttribute("visibility", "hidden"); hideTip(); });
+  }
+
+  /* ---------- chart: scatter (priority matrix) ---------- */
+  function scatter(box, pts, o) {
+    var h = 300, r = svgIn(box, h); if (!r) return;
+    var s = r[0], w = r[1], L = 40, R = 14, T = 16, B = 40, pw = w - L - R, ph = h - T - B;
+    var x0 = Math.log10(40), x1 = Math.log10(2000), yTop = 40;
+    function x(v) { return L + (Math.log10(v) - x0) / (x1 - x0) * pw; }
+    function y(v) { return T + ph - (v / yTop) * ph; }
+    [0, 10, 20, 30, 40].forEach(function (v) {
+      el("line", { x1: L, x2: w - R, y1: y(v) + 0.5, y2: y(v) + 0.5, "class": v === 0 ? "g-base" : "g-grid" }, s);
+      el("text", { x: L - 8, y: y(v) + 4, "class": "t-tick", "text-anchor": "end", text: v + "%" }, s);
+    });
+    [50, 100, 200, 500, 1000, 2000].forEach(function (v) {
+      if (w < 400 && (v === 200 || v === 2000)) return;
+      el("text", { x: x(v), y: T + ph + 16, "class": "t-tick", "text-anchor": "middle", text: v >= 1000 ? (v / 1000) + "K" : v }, s);
+    });
+    el("text", { x: L + pw / 2, y: h - 4, "class": "t-tick", "text-anchor": "middle", text: "Complaints in 2025 (log scale)" }, s);
+    el("line", { x1: x(o.volCut) + 0.5, x2: x(o.volCut) + 0.5, y1: T, y2: T + ph, "class": "g-ref" }, s);
+    el("line", { x1: L, x2: w - R, y1: y(o.delayCut) + 0.5, y2: y(o.delayCut) + 0.5, "class": "g-ref" }, s);
+    el("text", { x: w - R - 4, y: T + 10, "class": "t-note", "text-anchor": "end", text: "Fix first" }, s);
+    el("text", { x: L + 6, y: T + 10, "class": "t-tick", text: "Fix the process" }, s);
+    el("text", { x: w - R - 4, y: T + ph - 8, "class": "t-tick", "text-anchor": "end", text: "Reduce volume" }, s);
+    var order = pts.slice().sort(function (a, b) { return (a.hot - b.hot) || (a.dim ? -1 : 0); });
+    order.forEach(function (p) {
+      var g = el("g", { "class": "mark" }, s);
+      el("circle", { cx: x(p.n), cy: y(p.pct), r: 12, fill: "transparent" }, g);
+      el("circle", { cx: x(p.n), cy: y(p.pct), r: p.hot ? 6 : 5, style: "fill:" + (p.hot ? "var(--s2)" : "var(--s-muted)") + ";stroke:var(--surface)", "stroke-width": 2, opacity: p.dim ? 0.22 : 1 }, g);
+      bindTip(g, p.tip);
+    });
+  }
+
+  /* ---------- code highlighting ---------- */
+  var KW = {
+    sql: "select from where and or not null is in as on join left group by order having count sum min max case when then else end create table view drop if exists primary key references integer text date union all coalesce round cast desc asc".split(" "),
+    py: "import as from def return for in if else elif not and or is None True False lambda with".split(" ")
+  };
+  function hl(src, lang) {
+    var re = lang === "sql"
+      ? /(--[^\n]*)|('(?:[^']|'')*')|(\b\d+(?:\.\d+)?\b)|([A-Za-z_][A-Za-z0-9_]*)|([\s\S])/g
+      : /(#[^\n]*)|("(?:\\.|[^"\\\n])*"|'(?:\\.|[^'\\\n])*')|(\b\d+(?:\.\d+)?\b)|([A-Za-z_][A-Za-z0-9_]*)|([\s\S])/g;
+    var out = "", m, kw = KW[lang];
+    while ((m = re.exec(src))) {
+      if (m[1]) out += '<span class="c-cm">' + esc(m[1]) + "</span>";
+      else if (m[2]) out += '<span class="c-str">' + esc(m[2]) + "</span>";
+      else if (m[3]) out += '<span class="c-num">' + m[3] + "</span>";
+      else if (m[4]) {
+        var isK = lang === "sql" ? kw.indexOf(m[4].toLowerCase()) > -1 : kw.indexOf(m[4]) > -1;
+        out += isK ? '<span class="c-kw">' + m[4] + "</span>" : esc(m[4]);
+      } else out += esc(m[5]);
+    }
+    return out;
+  }
+
+  /* ---------- copy ---------- */
+  function copyText(text, btn) {
+    var old = btn.textContent;
+    function done(msg) { btn.textContent = msg; setTimeout(function () { btn.textContent = old; }, 1600); }
+    try {
+      navigator.clipboard.writeText(text).then(function () { done("Copied"); }, function () { done("Select and copy"); });
+    } catch (e) { done("Select and copy"); }
+  }
+  document.querySelectorAll("[data-copy]").forEach(function (b) {
+    b.addEventListener("click", function () { copyText(b.getAttribute("data-copy"), b); });
+  });
+
+  /* ---------- tabs ---------- */
+  var renderers = { p1: {}, p2: {} };
+  function openTab(group, name) {
+    var list = document.querySelector('.tabs[data-group="' + group + '"]');
+    list.querySelectorAll(".tab").forEach(function (t) {
+      var on = t.getAttribute("data-tab") === name;
+      t.setAttribute("aria-selected", on ? "true" : "false");
+      t.setAttribute("tabindex", on ? "0" : "-1");
+      $(t.getAttribute("aria-controls")).hidden = !on;
+    });
+    if (renderers[group][name]) renderers[group][name]();
+  }
+  document.querySelectorAll(".tabs").forEach(function (list) {
+    var group = list.getAttribute("data-group"), tabs = Array.prototype.slice.call(list.querySelectorAll(".tab"));
+    tabs.forEach(function (t, i) {
+      t.addEventListener("click", function () { openTab(group, t.getAttribute("data-tab")); });
+      t.addEventListener("keydown", function (e) {
+        var j = e.key === "ArrowRight" ? i + 1 : e.key === "ArrowLeft" ? i - 1 : null;
+        if (j === null) return;
+        j = (j + tabs.length) % tabs.length; tabs[j].focus(); openTab(group, tabs[j].getAttribute("data-tab"));
+      });
+    });
+  });
+  document.querySelectorAll("[data-open]").forEach(function (a) {
+    a.addEventListener("click", function () { openTab(a.getAttribute("data-open"), a.getAttribute("data-tab")); });
+  });
+
+  function codeViewer(prefix, files, lang, describe) {
+    var list = $(prefix + "-files"), pre = $(prefix + "-code"), name = $(prefix + "-fname"), copy = $(prefix + "-copy"), cur = null;
+    Object.keys(files).forEach(function (f, i) {
+      var b = document.createElement("button");
+      b.type = "button"; b.setAttribute("aria-pressed", i === 0 ? "true" : "false");
+      b.innerHTML = esc(f) + (describe[f] ? "<small>" + esc(describe[f]) + "</small>" : "");
+      b.addEventListener("click", function () { show(f); list.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); });
+      list.appendChild(b);
+    });
+    function show(f) { cur = f; name.textContent = lang === "sql" ? f : f + " · complaint_analysis.ipynb"; pre.innerHTML = hl(files[f], lang); }
+    copy.addEventListener("click", function () { copyText(files[cur], copy); });
+    show(Object.keys(files)[0]);
+  }
+
+  /* =================== PROJECT 1 =================== */
+  var st1 = { region: "All", cause: -1 };
+  var CAUSE_SHORT = ["Overdue", "Unbilled", "Short paid", "Under-billed", "Duplicate"];
+  var BUCKETS = [["1–30 days", 1, 30, "var(--age1)"], ["31–60 days", 31, 60, "var(--age2)"], ["61–90 days", 61, 90, "var(--age3)"], ["90+ days", 91, 1e9, "var(--age4)"]];
+
+  function segButtons(host, labels, current, onPick) {
+    host.innerHTML = "";
+    labels.forEach(function (lb, i) {
+      var b = document.createElement("button");
+      b.type = "button"; b.textContent = lb[0]; b.setAttribute("aria-pressed", lb[1] === current ? "true" : "false");
+      b.addEventListener("click", function () {
+        host.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+        onPick(lb[1]);
+      });
+      host.appendChild(b);
+    });
+  }
+  segButtons($("p1-region"), [["All", "All"]].concat(P1.regions.map(function (r) { return [r, r]; })), "All", function (v) { st1.region = v; renderP1(); });
+  segButtons($("p1-cause"), [["All", -1]].concat(CAUSE_SHORT.map(function (c, i) { return [c, i]; })), -1, function (v) { st1.cause = v; renderP1Table(); });
+
+  function p1Rows() {
+    var ri = P1.regions.indexOf(st1.region);
+    return P1.ex.filter(function (e) { return st1.region === "All" || e[3] === ri; });
+  }
+  function renderP1() {
+    var T = P1.totals[st1.region], rows = p1Rows();
+    var risk = rows.filter(function (e) { return e[0] !== 4; }), dup = rows.filter(function (e) { return e[0] === 4; });
+    var atRisk = sum(risk.map(function (e) { return e[5]; })), dupAmt = sum(dup.map(function (e) { return e[5]; }));
+    $("k1a").textContent = inr(T.delivered);
+    $("k1a-s").textContent = num(T.orders) + " delivered orders";
+    $("k1b").textContent = inr(T.collected);
+    $("k1b-s").textContent = pct(T.collected / T.billed, 0) + " of " + inr(T.billed) + " billed";
+    $("k1c").textContent = inr(atRisk);
+    $("k1c-s").textContent = pct(atRisk / T.delivered) + " of delivered order value";
+    $("k1d").textContent = num(risk.length);
+    $("k1d-s").textContent = "Plus " + dup.length + " duplicate invoices (" + inr(dupAmt) + ") to cancel";
+
+    var causeItems = [0, 1, 2, 3].map(function (c) {
+      var g = risk.filter(function (e) { return e[0] === c; }), v = sum(g.map(function (e) { return e[5]; }));
+      return { label: P1.causes[c], value: v, n: g.length, tip: "<b>" + P1.causes[c] + "</b><br>" + inr(v) + " · " + g.length + " records" };
+    });
+    var dupItem = { label: "Duplicate invoices", value: dupAmt, n: dup.length };
+    renderers.p1.dash = function () {
+      hbar($("c1-cause"), causeItems, inr);
+      var od = rows.filter(function (e) { return e[0] === 0; });
+      var ages = BUCKETS.map(function (b) {
+        var g = od.filter(function (e) { return e[6] >= b[1] && e[6] <= b[2]; }), v = sum(g.map(function (e) { return e[5]; }));
+        return { label: b[0], value: v, n: g.length, color: b[3], tip: "<b>" + b[0] + " overdue</b><br>" + inr(v) + " · " + g.length + " invoices" };
+      });
+      cols($("c1-age"), ages, { fmt: inr, axis: inrAxis, labelAll: true, h: 230 });
+      table($("c1-age-t"), ["Days overdue", "Invoices", "Amount"], ages.map(function (a) { return [a.label, a.n, inr(a.value)]; }), [1, 2]);
+      var months = P1.months.map(function (m, mi) {
+        var g = risk.filter(function (e) { return e[4] === mi; }), v = sum(g.map(function (e) { return e[5]; }));
+        return { label: monLabel(m), full: monFull(m), value: v, n: g.length, tip: "<b>" + monFull(m) + "</b><br>" + inr(v) + " at risk · " + g.length + " exceptions" };
+      });
+      cols($("c1-month"), months, { fmt: inr, axis: inrAxis, h: 230 });
+      table($("c1-month-t"), ["Month", "Exceptions", "Amount at risk"], months.map(function (a) { return [a.full, a.n, inr(a.value)]; }), [1, 2]);
+    };
+    table($("c1-cause-t"), ["Cause", "Records", "Amount"], causeItems.concat([dupItem]).map(function (a) { return [a.label, a.n, inr(a.value)]; }), [1, 2]);
+    if (!$("p1-dash").hidden) renderers.p1.dash();
+    renderP1Table();
+  }
+  function renderP1Table() {
+    var rows = p1Rows().filter(function (e) { return st1.cause === -1 || e[0] === st1.cause; }).sort(function (a, b) { return b[5] - a[5]; });
+    var dotc = ["var(--age4)", "var(--s2)", "var(--age2)", "var(--age1)", "var(--s-muted)"];
+    var shown = rows.slice(0, 12);
+    $("p1-tcount").textContent = "Showing " + shown.length + " of " + rows.length + " records" + (st1.region === "All" ? "" : " in " + st1.region) + ", largest first";
+    table($("p1-table"), ["Record", "Customer", "Region", "Cause", "Month", "Amount"], shown.map(function (e) {
+      var extra = e[6] != null ? " <span style=\"color:var(--ink-3)\">(" + e[6] + " days)</span>" : "";
+      return ['<span class="id">' + esc(e[1]) + "</span>", esc(e[2]), P1.regions[e[3]],
+        '<span class="pill"><i style="background:' + dotc[e[0]] + '"></i>' + P1.causes[e[0]] + "</span>" + extra,
+        monFull(P1.months[e[4]]), "<strong>" + inr(e[5]) + "</strong>"];
+    }), [5]);
+    $("p1-table").querySelectorAll("td:first-child").forEach(function (td) { td.className = "id"; });
+  }
+
+  var sqlDescribe = {
+    "01_create_tables.sql": "Tables and two helper views",
+    "02_unbilled_orders.sql": "Delivered, never invoiced",
+    "03_duplicate_invoices.sql": "Same order billed twice",
+    "04_under_billed_orders.sql": "Invoice below order value",
+    "05_short_payments.sql": "Part paid, past due",
+    "06_overdue_aging.sql": "Unpaid, by days overdue",
+    "07_leakage_summary.sql": "All exceptions in one table"
+  };
+  codeViewer("p1", P1.sql, "sql", sqlDescribe);
+  table($("p1-valid"), ["Check", "Planted", "Flagged", "Missed", "False alarms", "Result"], P1.validation.map(function (v) {
+    return ["<strong>" + v[0] + "</strong>", v[1], v[2], v[1] - v[2], 0, '<span class="pass">&#10003; Pass</span>'];
+  }), [1, 2, 3, 4]);
+  $("hero-sql").innerHTML = hl("SELECT o.order_id, o.order_amount\nFROM orders o\nLEFT JOIN invoices i\n       ON i.order_id = o.order_id\nWHERE o.status = 'Delivered'\n  AND i.invoice_id IS NULL;", "sql");
+
+  /* =================== PROJECT 2 =================== */
+  var st2 = { p: -1 };
+  var sel = $("p2-product");
+  sel.innerHTML = '<option value="-1">All products</option>' + P2.products.map(function (p, i) { return '<option value="' + i + '">' + esc(p) + "</option>"; }).join("");
+  sel.addEventListener("change", function () { st2.p = parseInt(sel.value, 10); renderP2(); });
+
+  function renderP2() {
+    var p = st2.p, ps = P2.pstats.filter(function (r) { return r[0] === p; })[0];
+    var cube = P2.cube.filter(function (r) { return p === -1 || r[1] === p; });
+    var nM = P2.months.length, vol = [], known = [], late = [];
+    for (var m = 0; m < nM; m++) { vol.push(0); known.push(0); late.push(0); }
+    cube.forEach(function (r) { vol[r[0]] += r[2]; known[r[0]] += r[3]; late[r[0]] += r[4]; });
+    var lateRate = sum(late) / sum(known);
+    $("k2a").textContent = num(ps[1]);
+    $("k2a-s").textContent = p === -1 ? "After removing 74 duplicates" : pct(ps[1] / P2.pstats[0][1]) + " of all complaints";
+    $("k2b").textContent = ps[2] + " days";
+    $("k2c").textContent = pct(lateRate);
+    $("k2c-s").textContent = num(sum(late)) + " complaints over 15 days" + (p === -1 ? "" : " · company 17.1%");
+    $("k2d").textContent = num(ps[3]);
+
+    var latePct = known.map(function (k, i) { return k ? +(100 * late[i] / k).toFixed(1) : 0; });
+    var labels = P2.months.map(monLabel);
+    var chan = P2.chan.filter(function (r) { return r[0] === p; }).map(function (r) {
+      var c = P2.channels[r[1]], lr = r[2] ? r[3] / r[2] : 0;
+      return { label: c, value: r[4] || 0, n: r[2], late: lr, tip: "<b>" + c + "</b><br>Median " + (r[4] == null ? "n/a" : r[4] + " days") + "<br>" + pct(lr) + " handled late · " + num(r[2]) + " complaints" };
+    }).sort(function (a, b) { return b.value - a.value; });
+    var pts = P2.issues.map(function (r) {
+      return { n: r[2], pct: r[4], hot: r[5] === "Fix first" ? 1 : 0, dim: p !== -1 && r[0] !== p,
+        tip: "<b>" + esc(r[1]) + "</b><br>" + esc(P2.products[r[0]]) + "<br>" + num(r[2]) + " complaints · " + r[4] + "% late<br>" + r[5] };
+    });
+    renderers.p2.dash = function () {
+      line($("c2-vol"), labels, vol, { color: "var(--s1)", fmt: num, axis: num, band: [7, 9],
+        tips: vol.map(function (v, i) { return "<b>" + monFull(P2.months[i]) + "</b><br>" + num(v) + " complaints"; }) });
+      line($("c2-late"), labels, latePct, { color: "var(--s2)", fmt: function (v) { return v + "%"; }, axis: function (v) { return v + "%"; }, ref: 17.1,
+        tips: latePct.map(function (v, i) { return "<b>" + monFull(P2.months[i]) + "</b><br>" + v + "% handled late<br>" + num(late[i]) + " of " + num(known[i]); }) });
+      hbar($("c2-chan"), chan, function (v) { return v + " days"; });
+      scatter($("c2-matrix"), pts, { volCut: P2.volCut, delayCut: P2.delayCut });
+    };
+    table($("c2-vol-t"), ["Month", "Complaints"], vol.map(function (v, i) { return [monFull(P2.months[i]), num(v)]; }), [1]);
+    table($("c2-late-t"), ["Month", "Late", "Timing known", "Late %"], latePct.map(function (v, i) { return [monFull(P2.months[i]), num(late[i]), num(known[i]), v + "%"]; }), [1, 2, 3]);
+    table($("c2-chan-t"), ["Channel", "Complaints", "Median days", "Late %"], chan.map(function (c) { return [c.label, num(c.n), c.value, pct(c.late)]; }), [1, 2, 3]);
+    if (!$("p2-dash").hidden) renderers.p2.dash();
+
+    var iss = P2.issues.filter(function (r) { return p === -1 || r[0] === p; }).slice(0, 8);
+    $("p2-tcount").textContent = "Top " + iss.length + (p === -1 ? " of all issues" : " for " + P2.products[p]) + ", by number of late replies";
+    table($("p2-table"), ["Issue", "Product", "Complaints", "Late", "Late %", "Action"], iss.map(function (r) {
+      var hot = r[5] === "Fix first";
+      return ["<strong>" + esc(r[1]) + "</strong>", esc(P2.products[r[0]]), num(r[2]), num(r[3]), r[4] + "%",
+        '<span class="pill"><i style="background:' + (hot ? "var(--s2)" : "var(--s-muted)") + '"></i>' + r[5] + "</span>"];
+    }), [2, 3, 4]);
+  }
+  var pyDescribe = {
+    "Load and check": "Read the CSV, count problems",
+    "Clean": "Fix duplicates, text and dates",
+    "Response time": "Headline numbers",
+    "Delay by product": "Late rate and chart",
+    "Priority matrix": "Score and rank issues"
+  };
+  codeViewer("p2", P2.code, "py", pyDescribe);
+
+  /* ---------- first render & resize ---------- */
+  renderP1();
+  renderP2();
+  var lastW = {};
+  if (window.ResizeObserver) {
+    var ro = new ResizeObserver(function (entries) {
+      entries.forEach(function (en) {
+        var id = en.target.id, w = Math.floor(en.contentRect.width);
+        if (lastW[id] === w || !w) return;
+        lastW[id] = w;
+        if (id === "p1-dash") renderers.p1.dash();
+        if (id === "p2-dash") renderers.p2.dash();
+      });
+    });
+    ro.observe($("p1-dash")); ro.observe($("p2-dash"));
+  }
+})();
+</script>
+
+
+<style>
+#edit-tools{position:fixed;right:18px;bottom:18px;z-index:9999;display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;background:var(--surface);border:1px solid var(--line);padding:10px;border-radius:14px;box-shadow:var(--shadow);max-width:calc(100vw - 36px)}
+#edit-tools button{border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:9px 12px;border-radius:8px;font:600 13px var(--f-body);cursor:pointer}
+#edit-tools button.primary{background:var(--navy);color:var(--paper);border-color:var(--navy)}
+#edit-status{font:12px var(--f-body);color:var(--ink-3);align-self:center;padding:0 4px}
+body.editing main [data-editable="no"]{outline:none!important}
+body.editing main h1,body.editing main h2,body.editing main h3,body.editing main p,body.editing main li,body.editing main dd,body.editing main dt,body.editing main span,body.editing main b,body.editing main strong,body.editing main a,body.editing main footer{outline:1px dashed #e0a52b;outline-offset:2px;cursor:text}
+@media print{#edit-tools{display:none!important}}
+</style>
+
+<script>
+(function(){
+ const main=document.querySelector('main');
+ const toggle=document.getElementById('edit-toggle');
+ const status=document.getElementById('edit-status');
+ const key='shivangi-portfolio-edit-v1';
+ let editing=false;
+ try{const saved=localStorage.getItem(key);if(saved){main.innerHTML=saved;status.textContent='Saved edits restored';}}catch(e){}
+ // Keep external LinkedIn links clickable even while the portfolio is in edit mode.
+ document.addEventListener('click',function(event){
+   const link=event.target.closest && event.target.closest('a[href]');
+   if(!link || !/^(https?:)?\/\/(www\.)?linkedin\.com\//i.test(link.href)) return;
+   event.preventDefault();
+   event.stopPropagation();
+   window.open(link.href,'_blank','noopener,noreferrer');
+ },true);
+ toggle.addEventListener('click',function(){
+   editing=!editing; main.contentEditable=editing?'true':'false';
+   main.spellcheck=editing; document.body.classList.toggle('editing',editing);
+   toggle.textContent=editing?'✓ Finish editing':'✎ Edit content';
+   status.textContent=editing?'Edit mode — click any text to change it':'View mode';
+ });
+ document.getElementById('edit-save').addEventListener('click',function(){
+   try{localStorage.setItem(key,main.innerHTML);status.textContent='Edits saved in this browser';}
+   catch(e){status.textContent='Could not save — download the HTML instead';}
+ });
+ document.getElementById('edit-reset').addEventListener('click',function(){
+   if(!confirm('Remove browser-saved edits and reload the original portfolio?'))return;
+   localStorage.removeItem(key);location.reload();
+ });
+ document.getElementById('edit-download').addEventListener('click',function(){
+   const clone=document.documentElement.cloneNode(true);
+   const m=clone.querySelector('main');
+   if(m){m.contentEditable='false';m.removeAttribute('spellcheck');}
+   clone.querySelector('body').classList.remove('editing');
+   const tools=clone.querySelector('#edit-tools');if(tools)tools.remove();
+   const style=clone.querySelector('style');
+   const blob=new Blob(['<!doctype html>\n'+clone.outerHTML],{type:'text/html;charset=utf-8'});
+   const url=URL.createObjectURL(blob);const a=document.createElement('a');
+   a.href=url;a.download='Shivangi_Srivastava_Portfolio_Edited.html';a.click();
+   setTimeout(()=>URL.revokeObjectURL(url),1000);status.textContent='Edited HTML downloaded';
+ });
+})();
+</script>
+
+
+<script>globalThis.__codexVisualizationInitialGlobals={"statePersistence":"none","stateModelContext":"none","visualizationStyleVariables":{"--accent":"rgb(232, 243, 254)","--accent-foreground":"rgb(44, 103, 197)","--background":"rgb(252, 252, 252)","--border":"rgba(0, 0, 0, 0.1)","--border-strong":"rgba(0, 0, 0, 0.15)","--card":"color-mix(in oklab, rgb(13, 13, 13) 5%, transparent)","--card-foreground":"rgb(13, 13, 13)","--corner-shape":"round","--control-spacing":"12px","--cursor-interaction":"pointer","--destructive":"rgb(146, 59, 15)","--font-mono":"ui-monospace, SFMono-Regular, \"SF Mono\", menlo, consolas, \"Liberation Mono\", monospace","--font-sans":"-apple-system-body, ui-sans-serif, -apple-system, system-ui, \"Segoe UI\", Helvetica, \"Apple Color Emoji\", Arial, sans-serif, \"Segoe UI Emoji\", \"Segoe UI Symbol\"","--font-size-base":"16px","--font-weight-normal":"400","--foreground":"rgb(13, 13, 13)","--input":"rgba(0, 0, 0, 0.15)","--muted":"color-mix(in srgb, rgb(13, 13, 13) 10%, transparent)","--muted-foreground":"rgb(143, 143, 143)","--popover":"rgb(255, 255, 255)","--popover-foreground":"rgb(13, 13, 13)","--primary":"rgb(44, 103, 197)","--primary-foreground":"rgb(255, 255, 255)","--radius":"8px","--radius-2xl":"16px","--radius-lg":"8px","--radius-md":"6px","--radius-sm":"4px","--ring":"rgb(1, 105, 204)","--secondary":"rgb(243, 243, 243)","--secondary-foreground":"rgb(13, 13, 13)","--blue":"rgb(2, 133, 255)","--orange":"rgb(251, 106, 34)","--green":"rgb(4, 184, 76)","--red":"rgb(250, 66, 62)","--purple":"rgb(146, 79, 247)","--yellow":"rgb(255, 195, 0)","--visualize-paint-gutter":"0px","--viz-series-1":"rgb(44, 103, 197)","--viz-series-2":"#f2893c","--viz-series-3":"#5ec978","--viz-series-4":"#ea77b0","--viz-series-5":"#9a7aeb","--viz-series-6":"#3db9b0"},"visualizationTheme":"light"};</script>
+<style id="codex-visualization-host-theme">
+:root {}
+</style>
+<script>
+(() => {
+  // Host colors are defaults; later authored styles can give the same names
+  // their own meaning (for example, --muted as a chart's label color).
+  const hostStyles = document.getElementById("codex-visualization-host-theme");
+  const hostStyle = hostStyles.sheet.cssRules[0].style;
+  // Typography, geometry and interaction cursors still follow the host.
+  const styleForProperty = (property) =>
+    /^--(?:font-|radius|corner-shape$|control-spacing$|cursor-interaction$|icon-size$|page-content-inline-inset$|page-header-clearance$|text-page-body$|visualize-paint-gutter$)/.test(property)
+      ? document.documentElement.style
+      : hostStyle;
+  const initialGlobals =
+    globalThis.__codexVisualizationInitialGlobals ?? globalThis.openai;
+  delete globalThis.__codexVisualizationInitialGlobals;
+  if (initialGlobals?.statePersistence != null) {
+    globalThis.openai ??= {};
+    globalThis.openai.statePersistence = initialGlobals.statePersistence;
+    globalThis.openai.stateModelContext = initialGlobals.stateModelContext ?? "none";
+  }
+  if (!false) {
+    return;
+  }
+  let appliedProperties = [];
+  const applyHostStyleVariables = (styleVariables) => {
+    if (styleVariables == null || typeof styleVariables !== "object") {
+      return;
+    }
+    document.documentElement.toggleAttribute(
+      "data-visualize-page-inline-inset", typeof styleVariables["--page-content-inline-inset"] === "string",
+    );
+    document.documentElement.toggleAttribute(
+      "data-visualize-page-header", typeof styleVariables["--page-header-clearance"] === "string",
+    );
+    document.documentElement.toggleAttribute(
+      "data-visualize-live", typeof styleVariables["--font-line-height-base"] === "string",
+    );
+    for (const property of appliedProperties) {
+      styleForProperty(property).removeProperty(property);
+    }
+    appliedProperties = [];
+    for (const [property, value] of Object.entries(styleVariables)) {
+      if (property.startsWith("--") && typeof value === "string") {
+        styleForProperty(property).setProperty(property, value);
+        appliedProperties.push(property);
+      }
+    }
+  };
+
+  const syncHostStyles = (globals) => {
+    applyHostStyleVariables(globals?.visualizationStyleVariables);
+    if (globals?.visualizationTheme != null) {
+      hostStyles.dataset.visualizationTheme = globals.visualizationTheme;
+    }
+    const sandboxDocument = globalThis.frameElement?.ownerDocument;
+    if (sandboxDocument != null && globals?.visualizationTheme != null) {
+      let colorSchemeMeta = sandboxDocument.querySelector(
+        'meta[name="color-scheme"]',
+      );
+      if (colorSchemeMeta == null) {
+        colorSchemeMeta = sandboxDocument.createElement("meta");
+        colorSchemeMeta.name = "color-scheme";
+        sandboxDocument.head.appendChild(colorSchemeMeta);
+      }
+      colorSchemeMeta.content = globals.visualizationTheme;
+      sandboxDocument.documentElement.style.colorScheme =
+        globals.visualizationTheme;
+      // Paint the host surface behind transparent saved visualization documents.
+      sandboxDocument.documentElement.style.backgroundColor =
+        hostStyle.getPropertyValue("--background");
+    }
+  };
+
+  syncHostStyles(initialGlobals);
+  globalThis.addEventListener("openai:set_globals", (event) => {
+    syncHostStyles(event.detail?.globals);
+  });
+})();
+</script>
+
+
+
+
+
+
+<script>
+(() => {
+  const reportEnvironmentError = (value) => {
+    globalThis[Symbol.for("openai.visualize.readiness")]?.onError?.();
+    const error = value instanceof Error ? value : new Error(String(value));
+    void globalThis.openai
+      .callTool(
+        "__codex_inline_visualization_error__",
+        {
+          message: error.message,
+          name: error.name,
+          stack: error.stack,
+        },
+      )
+      .catch(() => {});
+  };
+  const scriptSourceForRepair = (source) => {
+    if (!source) { return ""; }
+    try {
+      const base = new globalThis.URL("https://visualization.invalid/");
+      const url = new globalThis.URL(source, base);
+      if (url.protocol !== "http:" && url.protocol !== "https:") {
+        return url.protocol;
+      }
+      url.username = "";
+      url.password = "";
+      url.search = "";
+      url.hash = "";
+      if (url.origin === base.origin && !source.startsWith("//")) {
+        return url.pathname;
+      }
+      return url.href;
+    } catch {
+      return "";
+    }
+  };
+
+  globalThis.addEventListener("error", (event) => {
+    if (event.target?.localName === "script") {
+      // A script's own onerror may render a fallback or load an alternative.
+      // Let that handler run; failures it throws still reach the global error path.
+      const handlesError = typeof event.target.onerror === "function";
+      globalThis.queueMicrotask(() => {
+        if (!handlesError && !event.defaultPrevented) {
+          const source = scriptSourceForRepair(
+            event.target.getAttribute("src")?.trim().slice(0, 2048),
+          );
+          const error = new Error(source
+            ? "Visualization script could not be loaded: " + source
+            : "Visualization script could not be loaded");
+          error.name = "VisualizationScriptLoadError";
+          reportEnvironmentError(error);
+        }
+      });
+    } else if (event.target === globalThis) {
+      // The browser defers resize notifications to another frame; no script threw.
+      if (event.error == null && (
+        event.message === "ResizeObserver loop completed with undelivered notifications." ||
+        event.message === "ResizeObserver loop limit exceeded"
+      )) {
+        return;
+      }
+      reportEnvironmentError(event.error ?? event.message);
+    }
+  }, true);
+  globalThis.addEventListener("unhandledrejection", (event) => {
+    reportEnvironmentError(event.reason);
+  });
+})();
+</script>
+<script id="codex-visualization-variants">
+(() => {
+  let previousSnapshot = "[]";
+  let roots = [];
+  const report = () => {
+    roots = Array.from(
+      document.querySelectorAll(".viz-carousel[data-active-variant]"),
+    ).slice(0, 32);
+    const selectedVariants = roots.flatMap((root, carousel) => {
+      const variant = root.dataset.activeVariant;
+      const label = root.getAttribute("aria-label")?.slice(0, 256);
+      return variant ? [{
+        carousel,
+        ...(label == null ? {} : { label }),
+        variant: variant.slice(0, 256),
+      }] : [];
+    });
+    const snapshot = JSON.stringify(selectedVariants);
+    if (snapshot !== previousSnapshot) {
+      previousSnapshot = snapshot;
+      void globalThis.openai.callTool("__codex_visualization_annotations__", {
+        type: "variants",
+        selectedVariants,
+      }).catch(() => {});
+    }
+  };
+  const observer = new MutationObserver((records) => {
+    if (records.some((record) => record.type === "attributes") || roots.some((root) => !root.isConnected)) {
+      report();
+    }
+  });
+  observer.observe(document, {
+    childList: true,
+    subtree: true,
+    attributes: true,
+    attributeFilter: ["data-active-variant"],
+  });
+  report();
+  globalThis.addEventListener("pagehide", () => observer.disconnect(), { once: true });
+})();
+</script>
+<script>
+(() => {
+  const selectorInRoot = (target, root) => {
+    const parts = [];
+    for (let element = target; element != null && parts.length < 64; element = element.parentElement) {
+      const id = element.id && globalThis.CSS?.escape?.(element.id);
+      if (id && id.length <= 256) {
+        const selector = ["#" + id, ...parts].join(" > ");
+        const matches = root.querySelectorAll(selector);
+        if (matches.length === 1 && matches[0] === target) {
+          return selector;
+        }
+      }
+      let index = 1;
+      for (let sibling = element.previousElementSibling; sibling != null; sibling = sibling.previousElementSibling) {
+        if (sibling.localName === element.localName) { index += 1; }
+      }
+      const tag = globalThis.CSS?.escape?.(element.localName) ?? element.localName;
+      parts.unshift(tag + ":nth-of-type(" + index + ")");
+      if (parts.join(" > ").length > 1024) { return null; }
+      if (element.parentElement == null) {
+        const selector = parts.join(" > ");
+        const matches = root.querySelectorAll(selector);
+        return matches.length === 1 && matches[0] === target ? selector : null;
+      }
+    }
+    return null;
+  };
+  const describeTarget = (element) => {
+    if (element == null || !element.isConnected) { return undefined; }
+    const tagName = element.localName.toLowerCase();
+    if (!/^[a-z][a-z0-9-]{0,63}$/.test(tagName)) { return undefined; }
+    const parts = [];
+    let current = element;
+    for (let depth = 0; depth < 16; depth += 1) {
+      const root = current.getRootNode();
+      const selector = selectorInRoot(current, root);
+      if (selector == null) { return undefined; }
+      parts.unshift(selector);
+      if (root === document) {
+        const selector = parts.length === 1 ? parts[0] : "shadow:" + parts.join(">>>");
+        if (selector.length > 1024) { return undefined; }
+        const label = (element.getAttribute("aria-label") || element.getAttribute("title") || "")
+          .replace(/[\u0000-\u001f\u007f-\u009f\u061c\u200e\u200f\u2028-\u202e\u2066-\u2069]/gu, " ")
+          .replace(/\s+/g, " ").trim().slice(0, 160);
+        return { selector, tagName, ...(label ? { label } : {}) };
+      }
+      if (!(root instanceof ShadowRoot) || root.mode !== "open") { return undefined; }
+      current = root.host;
+    }
+    return undefined;
+  };
+  let previousSnapshot = JSON.stringify({ isHovering: false });
+  const reportHover = (event, isHovering, isTouch = false, target) => {
+    const report = isTouch
+      ? { isHovering: false, pointerType: "touch" }
+      : { isHovering, ...(isHovering && target != null ? { target } : {}) };
+    const snapshot = JSON.stringify(report);
+    if (snapshot === previousSnapshot) {
+      return;
+    }
+    previousSnapshot = snapshot;
+    void globalThis.openai
+      .callTool(
+        "__codex_inline_visualization_hover__",
+        { ...report, eventTime: globalThis.performance.timeOrigin + event.timeStamp },
+      )
+      .catch(() => {});
+  };
+
+  let hoveredElement;
+  let isTouchHover = false;
+  let latestHover = null;
+  let latestResetTime = 0;
+  const handlePointerHover = (event) => {
+    const isTouch = event.pointerType === "touch";
+    const element = isTouch ? undefined : event.composedPath().find((element) => element instanceof Element);
+    latestHover = { event, element, isTouch };
+    if (event.type === "pointermove" && element === hoveredElement && isTouch === isTouchHover) {
+      return;
+    }
+    hoveredElement = element;
+    isTouchHover = isTouch;
+    reportHover(event, !isTouch, isTouch, isTouch ? undefined : describeTarget(element));
+  };
+  const clearHover = (event) => {
+    hoveredElement = undefined;
+    isTouchHover = false;
+    latestHover = null;
+    reportHover(event, false);
+  };
+  globalThis.addEventListener("openai:set_globals", (event) => {
+    const resetTime = event.detail?.globals?.visualizationHoverReset;
+    if (typeof resetTime !== "number" || !Number.isFinite(resetTime) || resetTime <= latestResetTime) {
+      return;
+    }
+    latestResetTime = resetTime;
+    const latest = latestHover;
+    hoveredElement = undefined;
+    isTouchHover = false;
+    latestHover = null;
+    previousSnapshot = JSON.stringify({ isHovering: false });
+    // A host-observed exit can arrive after the pointer has already reentered.
+    if (latest != null && globalThis.performance.timeOrigin + latest.event.timeStamp > resetTime) {
+      latestHover = latest;
+      hoveredElement = latest.element;
+      isTouchHover = latest.isTouch;
+      reportHover(latest.event, !latest.isTouch, latest.isTouch,
+        latest.isTouch ? undefined : describeTarget(latest.element));
+    }
+  });
+  globalThis.addEventListener("pointerover", handlePointerHover, { capture: true });
+  // Moves between descendants in one shadow root do not emit pointerover outside
+  // that root. The identity guard avoids selector work while a target is unchanged.
+  globalThis.addEventListener("pointermove", handlePointerHover, { capture: true });
+  globalThis.addEventListener(
+    "pointerout",
+    (event) => {
+      if (event.pointerType !== "touch" && event.relatedTarget == null) {
+        clearHover(event);
+      }
+    },
+    { capture: true },
+  );
+  globalThis.addEventListener("pagehide", clearHover);
+})();
+</script>
+<script>
+(() => {
+  const report = (tool, args) => void globalThis.openai.callTool(tool, args).catch(() => {});
+  const reportInput = (method) => report("__codex_inline_visualization_input__", { method });
+  globalThis.addEventListener("pointerdown", () => reportInput("pointer"), { capture: true });
+  globalThis.addEventListener("keydown", (event) => {
+    if (!event.isComposing && event.key !== "Shift" && !event.altKey && !event.ctrlKey && !event.metaKey) {
+      reportInput(["Tab","ArrowLeft","ArrowRight","ArrowUp","ArrowDown"].includes(event.key) ? "keyboard-navigation" : "keyboard");
+    }
+  }, { capture: true });
+
+  const bubbledClicks = new WeakSet();
+  globalThis.addEventListener("click", (event) => bubbledClicks.add(event));
+  globalThis.addEventListener("click", (event) => {
+    if (false && (!event.isTrusted || event.button !== 0 || event.detail === 0 ||
+        event.metaKey || event.ctrlKey || event.altKey || event.shiftKey || globalThis.getSelection()?.isCollapsed === false)) return;
+    // Capture the path before a control can remove itself. Custom delegated
+    // controls can opt in with data-visualization-interactive.
+    const elements = event.composedPath().filter((target) => target instanceof Element);
+    const control = elements.find((element) => element.matches("button, input, select, textarea, label, summary, a[href],\naudio[controls], video[controls], [onclick], [data-visualization-interactive],\n[contenteditable]:not([contenteditable=\"false\"]), [role~=\"button\"], [role~=\"checkbox\"],\n[role~=\"combobox\"], [role~=\"gridcell\"], [role~=\"link\"], [role~=\"listbox\"], [role~=\"menuitem\"],\n[role~=\"menuitemcheckbox\"], [role~=\"menuitemradio\"], [role~=\"option\"], [role~=\"radio\"],\n[role~=\"scrollbar\"], [role~=\"searchbox\"], [role~=\"slider\"], [role~=\"spinbutton\"],\n[role~=\"switch\"], [role~=\"tab\"], [role~=\"textbox\"], [role~=\"treeitem\"]"));
+    const widgetControl = event.isTrusted && control != null &&
+      !control.matches('img, [role~="img"]') &&
+      !elements.some((element) => element.matches('a[href], [role~="link"]'));
+    const isInteractiveTarget = control != null || elements.some((element) =>
+      (element.hasAttribute("tabindex") && element.tabIndex >= 0) || (false && element.onclick != null)) ||
+      (elements[0] != null && getComputedStyle(elements[0]).cursor === "pointer");
+    // Picking a Design target cancels native focus and can leave Escape in the wrapper.
+    if (event.isTrusted && event.button === 0 && globalThis.openai?.visualizationAnnotation?.active &&
+      globalThis.frameElement?.ownerDocument.hasFocus() && !document.hasFocus()) {
+      globalThis.focus();
+    }
+    // Use a task, not a microtask: native dispatch can run microtasks between
+    // listeners. Propagation flags are reset when dispatch finishes:
+    // https://dom.spec.whatwg.org/#concept-event-dispatch
+    globalThis.setTimeout(() => report("__codex_inline_visualization_click__", {
+      ...(widgetControl ? {widgetControl: true} : {}),
+      isInteractive: isInteractiveTarget || event.defaultPrevented ||
+        (event.bubbles && !bubbledClicks.has(event)),
+    }), 0);
+  }, { capture: true });
+})();
+</script>
+<script>
+(() => {
+  const handlesArrows = (element) => element.matches('input, textarea, select, [role="slider"], [role="spinbutton"], [role="combobox"], [role="listbox"], [role="grid"], [role="tree"], [role="tablist"], [role="menu"]') ||
+    (element.scrollWidth > element.clientWidth && ["auto", "scroll"].includes(globalThis.getComputedStyle(element).overflowX));
+  globalThis.addEventListener("keydown", (event) => {
+    if (event.isComposing || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) {
+      return;
+    }
+    const arrow = event.key === "ArrowLeft" || event.key === "ArrowRight";
+    const shouldForward = () => globalThis.openai?.displayMode === "fullscreen" && (event.key === "Escape" || arrow);
+    if (!shouldForward()) return;
+    const elements = event.composedPath().filter((node) => node instanceof HTMLElement);
+    if (arrow && (elements[0]?.matches(":read-write") || elements.some(handlesArrows))) return;
+    // Let the widget handle the key before forwarding it across the sandbox.
+    globalThis.setTimeout(() => {
+      if (!event.defaultPrevented && shouldForward()) {
+        void globalThis.openai.callTool("__codex_inline_visualization_preview_key__", {
+          key: event.key,
+        }).catch(() => {});
+      }
+    }, 0);
+  });
+})();
+</script>
+
+<script>
+(() => {
+  const tickets = new WeakMap();
+  let hadError = false;
+  globalThis[Symbol.for("openai.visualize.readiness")] = {
+    onError() {
+      if (!false || hadError) return;
+      hadError = true;
+      this.onChange?.();
+    },
+    // A throwing script can leave another chart's ticket unfinished.
+    canRevealPartial(hosts) {
+      return hadError && hosts.some((host) => tickets.get(host)?.done &&
+        host.isConnected && host.clientWidth > 0 && host.clientHeight > 0 &&
+        host.checkVisibility({ visibilityProperty: true, opacityProperty: true }));
+    },
+    awaitReady(host) {
+      const ticket = { done: false };
+      tickets.set(host, ticket);
+      this.onChange?.();
+      return ticket;
+    },
+    ready(ticket) {
+      ticket.done = true;
+      this.onChange?.();
+    },
+    canReveal(host) {
+      const ticket = tickets.get(host);
+      if (ticket == null) return false;
+      if (ticket.done) return true;
+      // A closed disclosure can retain layout boxes but defer resize notifications.
+      let panel = host.closest("details:not([open])");
+      while (panel && host.checkVisibility) {
+        if (panel.checkVisibility?.() !== false) {
+          // The first summary stays visible. The browser supplies a control if omitted.
+          const summary = panel.querySelector(":scope > summary");
+          const opener = summary ?? panel;
+          // A nested control can gain height without resizing the chart.
+          if (opener.offsetHeight === 0 && this.onChange) {
+            this.openerObserver ??= new ResizeObserver(this.onChange);
+            this.openerObserver.observe(opener, { box: "border-box" });
+          }
+          return !summary?.contains(host) && !host.checkVisibility() &&
+            opener.offsetHeight > 0 && !opener.closest("[inert]") &&
+            opener.checkVisibility({ visibilityProperty: true, opacityProperty: true });
+        }
+        panel = panel.parentElement?.closest("details:not([open])");
+      }
+      // A closed panel needs its controls before it can draw.
+      return host.clientWidth === 0 &&
+        Array.from(document.querySelectorAll("button, input, select, textarea, label, summary, a[href],\naudio[controls], video[controls], [onclick], [data-visualization-interactive],\n[contenteditable]:not([contenteditable=\"false\"]), [role~=\"button\"], [role~=\"checkbox\"],\n[role~=\"combobox\"], [role~=\"gridcell\"], [role~=\"link\"], [role~=\"listbox\"], [role~=\"menuitem\"],\n[role~=\"menuitemcheckbox\"], [role~=\"menuitemradio\"], [role~=\"option\"], [role~=\"radio\"],\n[role~=\"scrollbar\"], [role~=\"searchbox\"], [role~=\"slider\"], [role~=\"spinbutton\"],\n[role~=\"switch\"], [role~=\"tab\"], [role~=\"textbox\"], [role~=\"treeitem\"]"))
+          .some((control) => control.offsetHeight > 0);
+    },
+  };
+})();
+</script>
+
+
+
+
+
+
+
+<script>
+(() => {
+  const contentRange = document.createRange();
+  let waitingForStreamRoot = false ? document.querySelector("main") : null;
+  const readiness = Symbol.for("openai.visualize.readiness");
+  const mounts = globalThis[readiness];
+  const hosts = Array.from(document.querySelectorAll("[data-visualize-await-ready]"));
+  let awaitingReady = mounts != null && hosts.length > 0;
+  if (!awaitingReady) delete globalThis[readiness];
+  const markStreamReady = () => {
+    waitingForStreamRoot = null;
+    globalThis.removeEventListener("openai:set_globals", onStreamGlobals);
+    void globalThis.openai.callTool("__codex_inline_visualization_ready__", {}).catch(() => {});
+  };
+  const onStreamGlobals = (event) => {
+    const update = event.detail?.globals?.__appBlockStream;
+    if (update?.isFinal) {
+      markStreamReady();
+    } else if (update != null) {
+      scheduleHeightReport();
+    }
+  };
+  const measureChild = (child, bodyStyle) => {
+    const rect = child.getBoundingClientRect();
+    // Child margins can collapse above the root without adding to its height.
+    // The host adds body padding separately.
+    return Math.max(child.scrollHeight, rect.height) + Math.max(
+      0,
+      rect.top - document.body.getBoundingClientRect().top - parseFloat(bodyStyle.paddingTop),
+    );
+  };
+  let previousMeasurement = null;
+  let lastReportedHeight;
+  let heightReportTimer = null;
+  const reportHeight = () => {
+    if (awaitingReady && hosts.some((host) => host.isConnected && !mounts.canReveal(host)) &&
+        !mounts.canRevealPartial(hosts)) return;
+    const bodyChildren = Array.from(document.body.children).filter(
+      (element) =>
+        element.tagName !== "SCRIPT" &&
+        element.tagName !== "STYLE" &&
+        element.getAttribute("role") !== "tooltip",
+    );
+    const bodyStyle = globalThis.getComputedStyle(document.body);
+    const viewportWidth = globalThis.innerWidth;
+    const gutter = 2 * parseFloat(bodyStyle.getPropertyValue("--visualize-paint-gutter"));
+    // Follow the host inset even when the guest adds its own body padding.
+    const pageInset = parseFloat(bodyStyle.getPropertyValue("--page-content-inline-inset"));
+    const inlinePadding = Number.isFinite(pageInset) ? 2 * pageInset : gutter;
+    const contentWidth = Math.max(0, Math.round(viewportWidth - (
+      Number.isFinite(inlinePadding) ? inlinePadding : parseFloat(bodyStyle.paddingLeft) + parseFloat(bodyStyle.paddingRight)
+    )));
+    // Keep the last usable layout while a retained chart has no viewport.
+    if (contentWidth === 0 && previousMeasurement?.contentWidth > 0) return;
+    let contentHeight;
+    if (bodyChildren.length === 0) {
+      contentRange.selectNodeContents(document.body);
+      contentHeight = contentRange.getBoundingClientRect().height;
+    } else if (bodyChildren.length === 1) {
+      contentHeight = measureChild(bodyChildren[0], bodyStyle);
+    } else {
+      const bodyTop = document.body.getBoundingClientRect().top;
+      contentHeight = Math.max(
+        ...bodyChildren.map(
+          (bodyChild) => bodyChild.getBoundingClientRect().bottom - bodyTop,
+        ),
+      );
+    }
+    if (awaitingReady && (contentHeight <= 0 || contentWidth <= 0)) return;
+    // A short first line is drawable before the chart is tall enough for a graphical preview.
+    // Check before deduplicating height: text can arrive inside a fixed-height empty box.
+    if (waitingForStreamRoot != null && contentWidth > 0 && (
+      contentHeight >= 32 ||
+      (contentHeight > 0 && waitingForStreamRoot.innerText.trim() !== "")
+    )) {
+      markStreamReady();
+    }
+    const viewportHeight = globalThis.innerHeight;
+    const previous = previousMeasurement;
+    const sameWidth = viewportWidth === previous?.viewportWidth && contentWidth === previous.contentWidth;
+    // At fractional zoom, innerHeight and CSS heights can round a pixel apart.
+    const matchesViewport = (height) => Math.abs(height - viewportHeight) <= 1;
+    const root = bodyChildren.length === 1 ? bodyChildren[0] : null;
+    const minimum = root && parseFloat(globalThis.getComputedStyle(root).minHeight);
+    let initialMinimum = matchesViewport(minimum) ? minimum : null;
+    let tracksViewportHeight = false;
+    if (
+      lastReportedHeight > 0 &&
+      initialMinimum != null &&
+      root === previous?.root &&
+      previous.initialMinimum != null
+    ) {
+      // Keep the same minimum while waiting for the host to resize the frame
+      // and when it acknowledges our height with the paint gutter added.
+      if (gutter > 0 && (
+        viewportHeight === previous.viewportHeight ||
+        matchesViewport(Math.ceil(lastReportedHeight) + gutter)
+      )) {
+        initialMinimum = previous.initialMinimum;
+        // A width-based minimum can match the viewport during a drag. Wait
+        // for a height-only resize before treating the match as feedback.
+        tracksViewportHeight = previous.tracksViewportHeight ||
+          (sameWidth && !matchesViewport(previous.viewportHeight));
+      }
+    }
+    previousMeasurement = {
+      contentHeight, contentWidth, viewportHeight, viewportWidth, root, initialMinimum, tracksViewportHeight,
+    };
+
+    // Measure wrapped content at the original minimum. Also correct any
+    // growth reported before the first height-only resize.
+    if (tracksViewportHeight && !matchesViewport(initialMinimum) && matchesViewport(contentHeight)) {
+      if (sameWidth && (previous.tracksViewportHeight || previous.viewportHeight === initialMinimum)) {
+        return;
+      }
+      const authoredStyle = root.getAttribute("style");
+      root.setAttribute("style", root.style.cssText + " min-height: " + initialMinimum + "px !important;");
+      try {
+        contentHeight = measureChild(root, bodyStyle);
+      } finally {
+        if (authoredStyle == null) {
+          root.removeAttribute("style");
+        } else {
+          root.setAttribute("style", authoredStyle);
+        }
+      }
+      if (sameWidth && contentHeight === lastReportedHeight) {
+        return;
+      }
+    } else if (
+      sameWidth &&
+      contentHeight - previous.contentHeight === viewportHeight - previous.viewportHeight
+    ) {
+      return;
+    }
+    lastReportedHeight = contentHeight;
+    // Close registration at the first complete measurement. Later mounts
+    // resize normally, including while this report is in flight.
+    const reveal = awaitingReady;
+    if (reveal) {
+      awaitingReady = false;
+      readinessObserver.disconnect();
+      mounts.openerObserver?.disconnect();
+      mounts.onChange = null;
+      delete globalThis[readiness];
+    }
+    void globalThis.openai
+      .callTool(
+        "__codex_inline_visualization_height__",
+        { height: contentHeight, width: contentWidth },
+      )
+      .then(() => {
+        // Both hosts reveal the last height they received.
+        if (reveal) {
+          return globalThis.openai.callTool("__codex_inline_visualization_ready__", {});
+        }
+      })
+      .catch(() => {});
+  };
+  const scheduleHeightReport = () => {
+    if (heightReportTimer != null) {
+      return;
+    }
+    // Offscreen frames can suspend animation callbacks while their content loads.
+    heightReportTimer = globalThis.setTimeout(() => {
+      heightReportTimer = null;
+      reportHeight();
+    }, 0);
+  };
+
+  // A nested panel or control can become visible without resizing the chart.
+  const readinessObserver = awaitingReady ? new MutationObserver(scheduleHeightReport) : null;
+  readinessObserver?.observe(document.body, { subtree: true, attributeFilter: ["hidden", "open", "inert"] });
+  if (awaitingReady) mounts.onChange = scheduleHeightReport;
+  const resizeObserver = new ResizeObserver(scheduleHeightReport);
+  const observeBodyChildren = () => {
+    for (const element of document.body.children) {
+      resizeObserver.observe(element);
+    }
+  };
+  resizeObserver.observe(document.body);
+  observeBodyChildren();
+  new MutationObserver(() => {
+    observeBodyChildren();
+    scheduleHeightReport();
+  }).observe(document.body, {
+    childList: true,
+    subtree: true,
+    attributes: true,
+    attributeFilter: ["style", "class", "height", "width"],
+  });
+  globalThis.addEventListener("resize", scheduleHeightReport);
+  if (waitingForStreamRoot != null) {
+    globalThis.addEventListener("openai:set_globals", onStreamGlobals);
+    if (globalThis.openai?.__appBlockStream?.isFinal) {
+      markStreamReady();
+    }
+  }
+  reportHeight();
+})();
+</script>
+<style>
+html, body {
+  scrollbar-width: none !important;
+  
+}
+html::-webkit-scrollbar, body::-webkit-scrollbar { display: none !important; }
+</style>
+</body></html>
